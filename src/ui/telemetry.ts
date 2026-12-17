@@ -30,6 +30,15 @@ export function analyticsEnabled(): boolean {
 function send(name: string, props: Record<string, string | number | boolean>): void {
   if (!analyticsEnabled()) return;
   try {
+    // The library drops an event sent before its queue exists, and the queue is only made when the
+    // analytics component mounts. The visit events are sent before that, so the queue is made here
+    // the same way the library makes it; the script drains it when it loads.
+    const w = window as unknown as { va?: (...params: unknown[]) => void; vaq?: unknown[][] };
+    if (!w.va) {
+      w.va = (...params: unknown[]) => {
+        (w.vaq ??= []).push(params);
+      };
+    }
     track(name, props);
   } catch {
     // Analytics must never be able to break the game.
