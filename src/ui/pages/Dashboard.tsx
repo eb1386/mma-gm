@@ -1,4 +1,4 @@
-import { Link, useNavigate } from 'react-router-dom';
+import { Link } from 'react-router-dom';
 import { GuideCard } from '../Guide';
 import { DIVISIONS, DIVISION_BY_ID } from '@core/config/divisions';
 import { daysBetween, formatDate, formatMoney } from '@core/types/common';
@@ -23,9 +23,6 @@ export function DashboardPage() {
   const save = useGame((s) => s.save)!;
   const report = useGame((s) => s.lastReport);
   const status = useCareerStatus();
-  const navigate = useNavigate();
-  const runAction = useGame((s) => s.runAction);
-  const busy = useGame((s) => s.busy);
   const fighter = save.player.fighterId ? save.fighters[save.player.fighterId] : null;
   const gym = save.player.gymId ? save.gyms[save.player.gymId] : null;
   const nextBout = fighter?.nextBoutId ? save.bouts[fighter.nextBoutId] : null;
@@ -51,11 +48,8 @@ export function DashboardPage() {
         <div className={`career-banner${status.advanceBlocked ? ' blocked' : ''}`}>
           <span className="state">{CAREER_STATE_LABEL[status.state]}</span>
           <span className="why">{status.reason}</span>
-          {status.action && (
-            <button className="primary" disabled={busy} onClick={() => void runAction(status.action!, navigate)}>
-              {busy ? 'Working...' : status.action.label}
-            </button>
-          )}
+          {/* No button here: the top bar and the phone dock already carry the next step, and a
+              second copy of the same red button a few lines below it only cost space. */}
         </div>
       )}
 

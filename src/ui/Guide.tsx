@@ -9,8 +9,8 @@ import { useGame } from './store';
  *
  * A new player used to land on a dense dashboard with nothing telling them what to do first, in a
  * game with offers, camps, fight week, weigh ins, contracts and a dozen other screens. The guide is
- * three small things: a welcome sheet the first time a career opens, a checklist on the dashboard
- * that ticks itself off from what the career has actually done, and a short note the first time
+ * three small things: a welcome sheet the first time a career opens, a one line hint on the dashboard
+ * that follows what the career has actually done, and a short note the first time
  * each key screen is visited. All of it can be dismissed, and all of it is remembered in the save,
  * so it never comes back once a player is done with it.
  */
@@ -65,24 +65,28 @@ function stepsFor(save: SaveGame): Step[] {
   const steps: Step[] = [
     {
       key: 'advance',
+     
       label: 'Press the red button',
       detail: 'It is always the next step of the career: advance to an offer, plan a camp, enter the fight. It stops by itself when something needs you.',
       done: save.date > save.startDate,
     },
     {
       key: 'offer',
+     
       label: 'Accept a fight',
       detail: 'Offers arrive in the inbox. Read who, where and for how much, ask for changes if you want, then accept or decline.',
       done: offers.some((o) => o.status === 'accepted') || fought,
     },
     {
       key: 'camp',
+     
       label: 'Plan the training camp',
       detail: 'Choose what to train and how hard, and pick a game plan for this opponent. A good camp is how fights are won.',
       done: Object.values(save.camps).some((c) => c.fighterId === pid) || fought,
     },
     {
       key: 'fightweek',
+     
       label: 'Get through fight week',
       detail: 'Press, the weigh in and the faceoff. Making weight matters: a miss costs part of the purse and can cost a title.',
       done: Object.values(save.fightWeek ?? {}).some((t) => t.status === 'complete') || fought,
@@ -92,6 +96,7 @@ function stepsFor(save: SaveGame): Step[] {
   if (me?.circuit) {
     steps.push({
       key: 'regional',
+     
       label: 'Watch the call up',
       detail: <>The <Link to="/regional">Regional page</Link> shows how close {PROMOTION_NAME} is to signing you, and why.</>,
       done: fought && (me.record.wins + me.record.losses >= 2),
@@ -134,6 +139,8 @@ export function WelcomeSheet() {
   return (
     <div className="guide-scrim" onClick={close}>
       <div className="guide-sheet" role="dialog" aria-modal="true" aria-label="Welcome" onClick={(e) => e.stopPropagation()}>
+        <div className="guide-sheet-head">{me ? (regional ? 'Regional career' : 'Fighter career') : save.player.mode === 'coach' ? 'Coach career' : 'New world'}</div>
+        <div className="guide-sheet-body">
         <h2>{me ? `Welcome, ${me.name}` : save.player.mode === 'coach' ? 'Welcome, coach' : 'Welcome'}</h2>
         {me ? (
           <ol className="guide-points">
@@ -155,47 +162,34 @@ export function WelcomeSheet() {
         ) : (
           <p>Time moves with the red button or by a set week, month or year. Everything in the world keeps happening without you.</p>
         )}
-        <p className="small dim">A short checklist on the dashboard follows your first fight. You can hide it at any time.</p>
+        <p className="small dim">The dashboard shows a hint for the next step until your first fight. You can hide it at any time.</p>
         <button className="primary guide-start" onClick={close}>
           {me ? 'Start the career' : 'Start'}
         </button>
+        </div>
       </div>
     </div>
   );
 }
 
-/** The dashboard checklist, until every step is done or the player hides it. */
+/**
+ * The dashboard hint: one line saying what to do next, until the first fight is done or the player
+ * hides it. It was a checklist with a step tracker, which players read as homework and which looked
+ * like nothing else on the page. The career already knows the next step, so the hint names only that.
+ */
 export function GuideCard() {
   const { save, guide, update } = useGuide();
   if (!save || guide.dismissed) return null;
-  const steps = stepsFor(save);
-  if (steps.every((s) => s.done)) return null;
-  const next = steps.find((s) => !s.done);
-  const doneCount = steps.filter((s) => s.done).length;
+  const next = stepsFor(save).find((s) => !s.done);
+  if (!next) return null;
   return (
-    <div className="guide-card">
-      <div className="guide-card-head">
-        <strong>Your first fight</strong>
-        <span className="small dim">
-          {doneCount} of {steps.length}
-        </span>
-        <button className="small ghost" onClick={() => update((g) => (g.dismissed = true))}>
-          Hide guide
-        </button>
+    <div className="page-tip" role="note">
+      <div>
+        <strong>{next.label}.</strong> <span className="dim">{next.detail}</span>
       </div>
-      <ol className="guide-steps">
-        {steps.map((s) => (
-          <li key={s.key} className={s.done ? 'done' : s === next ? 'next' : ''}>
-            <span className="guide-tick" aria-hidden="true">
-              {s.done ? '✓' : ''}
-            </span>
-            <span>
-              <strong>{s.label}</strong>
-              {s === next && <div className="small dim">{s.detail}</div>}
-            </span>
-          </li>
-        ))}
-      </ol>
+      <button className="small ghost" aria-label="Hide these hints" onClick={() => update((g) => (g.dismissed = true))}>
+        Hide hints
+      </button>
     </div>
   );
 }
