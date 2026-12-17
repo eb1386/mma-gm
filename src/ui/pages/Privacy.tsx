@@ -5,7 +5,7 @@ import { Panel } from '../components';
  * Privacy.
  *
  * Written for a free game that keeps every career on the player's own device. The website counts
- * page visits with Vercel Web Analytics (mounted in src/main.tsx, never in the iPhone app or on a
+ * page visits and anonymous milestones (src/ui/telemetry.ts) with Vercel Web Analytics (mounted in src/main.tsx, never in the iPhone app or on a
  * local build), and this page says so: it used to state there were no analytics at all, which was
  * untrue on the public site. No advertising code is present; this page describes what would change
  * if that ever alters. Keep it in step with main.tsx.
@@ -36,8 +36,11 @@ export function PrivacyPage() {
           <a href="https://vercel.com/docs/analytics/privacy-policy" target="_blank" rel="noreferrer">
             Vercel Web Analytics
           </a>{' '}
-          to count page visits. It sets no cookies and stores no personal identifiers. Anonymous visit counts are the
-          only thing the game sends anywhere. The iPhone app does not include it.
+          to count page visits and a few anonymous milestones: a first visit and the site it came from, a day the
+          game was opened, a career started, and a first fight finished. It sets no cookies and stores no personal
+          identifiers. To tell a returning player from a new one, your browser remembers the date it first opened the
+          game; that date stays on your device and only a rough bracket, such as "came back in the first week", is
+          sent. Nothing from your careers is sent beyond the game mode. The iPhone app does not include any of this.
         </p>
       </Panel>
 

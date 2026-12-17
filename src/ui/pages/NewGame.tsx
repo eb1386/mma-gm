@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
+import { recordCareerStarted } from '../telemetry';
 import { BUILDS, BUILD_LIST } from '@core/config/builds';
 import { DIVISIONS, DIVISION_BY_ID, type DivisionId } from '@core/config/divisions';
 import { NAME_BANKS } from '@core/data/names';
@@ -233,6 +234,7 @@ export function NewGamePage() {
       });
       await saveGame(save);
       setSave(save);
+      recordCareerStarted(save);
       navigate('/dashboard');
     } catch (e) {
       setError((e as Error).message);
