@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-10-02T15:35:37.291Z",
+  "generatedAt": "2026-12-18T20:29:29.458Z",
   "snapshots": [
     {
-      "snapshotId": "ufc-official-2026-10-01",
-      "snapshotDate": "2026-10-01",
-      "label": "Official UFC roster, 2026-10-01",
-      "file": "snapshot-2026-10-01.json",
-      "fighterCount": 664,
+      "snapshotId": "ufc-official-2026-12-17",
+      "snapshotDate": "2026-12-17",
+      "label": "Official UFC roster, 2026-12-17",
+      "file": "snapshot-2026-12-17.json",
+      "fighterCount": 673,
       "isLatest": true
     }
   ]

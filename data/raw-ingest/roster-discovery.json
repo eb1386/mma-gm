@@ -32,7 +32,7 @@
         "court-mcgee",
         "eric-nolan"
       ],
-      "done": false
+      "done": true
     },
     "ufc-fight-night-october-10-2026": {
       "date": "2026-10-11",
@@ -45,10 +45,10 @@
         "ketlen-souza",
         "andre-fili",
         "kai-kamaka",
-        "julius-walker",
-        "gerald-meerschaert",
         "malcolm-wellmaker",
         "otari-tanzilovi",
+        "julius-walker",
+        "gerald-meerschaert",
         "francisco-prado",
         "ismael-bonfim",
         "niko-price",
@@ -62,7 +62,7 @@
         "ernesta-kareckaite",
         "melissa-gatto"
       ],
-      "done": false
+      "done": true
     },
     "ufc-fight-night-october-17-2026": {
       "date": "2026-10-18",
@@ -76,17 +76,17 @@
         "marc-andre-barriault",
         "kyle-daukaus",
         "louis-jourdain",
-        "timothy-cuamba",
+        "timmy-cuamba",
         "mandel-nallo",
         "nate-landwehr",
         "tanner-boser",
         "jhonata-diniz",
         "julien-leblanc",
-        "kiruhato-uruhina",
+        "nick-galanti",
         "javad-mahjoub",
-        "louie-sutherland",
-        "jamey-lyn-horth",
+        "joel-faglier",
         "katlyn-chookagian",
+        "mackenzie-stiller",
         "meyson-dzhons-0",
         "steven-koslow",
         "melissa-croden",
@@ -94,7 +94,7 @@
         "cody-chovancek",
         "suyoung-you"
       ],
-      "done": false
+      "done": true
     },
     "ufc-333": {
       "date": "2026-10-24",
@@ -107,18 +107,28 @@
         "ramazan-temirov",
         "alexander-volkov",
         "rizvan-kuniev",
-        "arnold-allen",
         "aaron-pico",
+        "losene-keita",
         "azamat-murzakanov",
         "dominick-reyes",
         "nikita-krylov",
         "abdulrakhman-yakhyaev",
         "abus-magomedov",
-        "cameron-rowston",
+        "cam-rowston",
         "grant-dawson",
-        "nurullo-aliev"
+        "nurullo-aliev",
+        "colby-thicknesse",
+        "asaf-chopurov",
+        "abubakar-vagaev",
+        "jacob-malkoun",
+        "bolaji-oki",
+        "daniel-santos",
+        "kody-steele",
+        "noah-gugnon",
+        "iasmin-lucindo",
+        "nicolle-caliari"
       ],
-      "done": false
+      "done": true
     },
     "ufc-fight-night-october-31-2026": {
       "date": "2026-11-01",
@@ -126,59 +136,63 @@
         "renato-moicano",
         "tom-nolan",
         "randy-brown",
-        "carlos-leal",
-        "lucia-szabova",
-        "tainara-lisboa",
+        "jacobe-smith",
+        "ode-osbourne",
+        "cody-durden",
         "yana-santos",
         "luana-santos",
-        "talita-alencar",
-        "piera-rodriguez",
-        "nick-klein",
-        "joseph-kropschot",
-        "rodrigo-sezinando",
-        "theodor-berggren",
         "jean-paul-lebosnoyani",
         "farman-hasanov",
-        "azamat-bekoev",
-        "andre-petroski",
+        "francis-marshall",
+        "dakota-hope",
+        "rodrigo-sezinando",
+        "theodor-berggren",
         "julian-erosa",
         "jeongyeong-lee",
-        "francis-marshall",
-        "gaston-bolanos"
+        "zachary-reese",
+        "mickey-gall",
+        "nick-klein",
+        "joseph-kropschot",
+        "talita-alencar",
+        "piera-rodriguez",
+        "lucia-szabova",
+        "tainara-lisboa"
       ],
-      "done": false
+      "done": true
     },
     "ufc-fight-night-november-07-2026": {
-      "date": "2026-11-07",
+      "date": "2026-11-08",
       "fighters": [
-        "gabriel-bonfim",
-        "sean-brady",
+        "waldo-cortes-acosta",
+        "johnny-walker",
         "tatiana-suarez",
         "virna-jandiroba",
-        "mantas-kondratavicius",
-        "wes-schultz",
+        "davey-grant",
+        "elijah-smith",
         "billy-elekana",
         "lucas-fernando",
-        "austin-bashi",
-        "lucas-brennan",
-        "karine-silva",
-        "gabriella-fernandes",
         "priscila-cachoeira",
         "nina-milosevic",
+        "mitch-raposo",
+        "marcos-degli",
         "keiichiro-nakamura-0",
         "ollie-schmid",
+        "gabriel-lorenco",
+        "thomas-petersen",
+        "karine-silva",
+        "gabriella-fernandes",
+        "jose-delano",
+        "murtazali-magomedov",
+        "austin-bashi",
+        "carlos-calderon",
+        "mantas-kondratavicius",
+        "andre-petroski",
         "seokhyeon-ko",
         "wellington-turman",
         "norma-dyumont-viana-3",
-        "jose-henrique",
-        "davey-grant",
-        "elijah-smith",
-        "jose-delano",
-        "murtazali-magomedov",
-        "gabriel-lorenco",
-        "alvin-hines"
+        "jose-souza"
       ],
-      "done": false
+      "done": true
     },
     "ufc-334": {
       "date": "2026-11-15",
@@ -193,22 +207,24 @@
         "kevin-holland",
         "bilal-hasan",
         "luis-gurule",
-        "drew-dober",
-        "chris-duncan",
         "stephen-thompson",
         "charles-radtke",
-        "donte-johnson",
-        "baisangur-susurkaev",
+        "drew-dober",
+        "chris-duncan",
         "jim-miller",
         "terrance-mckinney",
+        "donte-johnson",
+        "cesar-almeida",
+        "jared-gordon",
+        "melquizael-costa",
         "macy-chiasson",
         "bia-mesquita",
-        "adrian-yanez",
+        "heili-alateng",
         "juan-diaz",
-        "nazim-sadykhov",
-        "jefferson-nascimento"
+        "evan-elder",
+        "samuel-sanches"
       ],
-      "done": false
+      "done": true
     },
     "ufc-fight-night-november-21-2026": {
       "date": "2026-11-21",
@@ -219,20 +235,26 @@
         "kevin-vallejos",
         "dan-hooker",
         "brian-ortega",
+        "kyoji-horiguchi",
+        "asu-almabayev",
         "jared-cannonier",
         "ikram-aliskerov",
-        "shamil-gaziev",
-        "tallison-teixeira",
-        "jake-matthews",
-        "tahir-abdullayev",
         "aleksandre-topuria",
         "santiago-luna",
-        "asu-almabayev",
-        "kyoji-horiguchi",
+        "shamil-gaziev",
+        "tallison-teixeira",
         "amir-albazi",
-        "alessandro-costa"
+        "alessandro-costa",
+        "jake-matthews",
+        "tahir-abdullayev",
+        "nikolas-motta",
+        "dom-mar-fan",
+        "diyar-nurgozhay",
+        "alik-lorenz",
+        "shoaib-yousaf",
+        "john-mitchell"
       ],
-      "done": false
+      "done": true
     },
     "ufc-fight-night-september-26-2026": {
       "date": "2026-09-27",
@@ -466,12 +488,56 @@
     },
     "ufc-335": {
       "date": "2026-12-13",
-      "fighters": [],
-      "done": false
+      "fighters": [
+        "charles-oliveira",
+        "diego-lopes",
+        "alex-pereira",
+        "sergei-pavlovich",
+        "brandon-moreno",
+        "charles-johnson",
+        "king-green",
+        "jared-gordon",
+        "damian-pinas",
+        "christopher-ewert",
+        "kyler-phillips",
+        "ethyn-ewing",
+        "chase-hooper",
+        "chris-padilla",
+        "chris-gutierrez",
+        "cody-haddon",
+        "quentin-pasley",
+        "shiyunia-tafua",
+        "jacqueline-cavalcanti",
+        "michelle-montague",
+        "malcolm-wellmaker",
+        "john-yannis",
+        "angela-hill",
+        "shanelle-dyer",
+        "roque-conceicao",
+        "nilson-rojas"
+      ],
+      "done": true
     },
     "ufc-fight-night-february-06-2027": {
-      "date": "2027-02-06",
-      "fighters": [],
+      "date": "2027-02-07",
+      "fighters": [
+        "quillan-salkilld",
+        "benoit-saint-denis",
+        "bogdan-guskov",
+        "robert-whittaker",
+        "modestas-bukauskas",
+        "jim-crute",
+        "nina-milosevic",
+        "josiane-nunes",
+        "benjamin-johnston",
+        "preston-la-grange",
+        "jonathan-micallef",
+        "sam-patterson",
+        "marwan-rahiki",
+        "joosang-yoo",
+        "kaan-ofli",
+        "joanderson-brito"
+      ],
       "done": false
     },
     "ufc-fight-night-august-08-2026": {
@@ -3400,6 +3466,196 @@
         "veronica-macedo"
       ],
       "done": true
+    },
+    "ufc-fight-night-january-16-2027": {
+      "date": "2027-01-17",
+      "fighters": [
+        "yair-rodriguez",
+        "steve-garcia",
+        "daniel-rodriguez",
+        "roberto-soldic",
+        "bruno-korea-0",
+        "ignacio-bahamondes",
+        "geoff-neal",
+        "chris-curtis",
+        "diego-ferreira",
+        "marquel-mederos",
+        "magomed-zaynukov",
+        "piero-guaylupo",
+        "steven-asplund",
+        "gokhan-saricam",
+        "kiruhato-uruhina",
+        "robert-valentin-frey",
+        "ryan-spann",
+        "louie-sutherland",
+        "alden-coria",
+        "michael-aljarouj",
+        "kennedy-nzechukwu",
+        "elisha-ellison",
+        "samu-hiyusu",
+        "karolina-kowalkiewicz",
+        "john-garza",
+        "toshiomi-kazama"
+      ],
+      "done": false
+    },
+    "ufc-fight-night-january-23-2027": {
+      "date": "2027-01-24",
+      "fighters": [
+        "sean-brady",
+        "gabriel-bonfim",
+        "pat-sabatini",
+        "vinicius-oliveira",
+        "neil-magny",
+        "daniil-donchenko",
+        "azamat-bekoev",
+        "eric-mcconico",
+        "yadier-del-valle",
+        "ezra-elliot",
+        "damian-piwowarczyk",
+        "felipe-franco",
+        "trent-miller",
+        "nick-klein",
+        "ramon-taveras",
+        "roman-puga",
+        "jamall-emmers",
+        "ramiro-jimenez",
+        "anna-melisano",
+        "marina-spasic",
+        "ty-miller",
+        "christopher-alvidrez",
+        "smilla-sundell",
+        "melissa-mullins"
+      ],
+      "done": false
+    },
+    "ufc-336": {
+      "date": "2027-01-31",
+      "fighters": [
+        "joshua-van",
+        "manel-kape",
+        "carlos-prates",
+        "michael-morales",
+        "gable-steveson",
+        "terrance-chatman",
+        "lance-gibson-jr",
+        "michael-johnson",
+        "marc-andre-barriault",
+        "tresean-gore",
+        "serhiy-sidey",
+        "louis-lee-scott",
+        "tanner-boser",
+        "jose-montanha-da-silva",
+        "cam-nelson",
+        "sean-clancy-jr",
+        "julien-leblanc",
+        "vlasto-cepo"
+      ],
+      "done": false
+    },
+    "ufc-fight-night-february-13-2027": {
+      "date": "2027-02-14",
+      "fighters": [
+        "joe-pyfer",
+        "bo-nickal",
+        "cody-garbrandt",
+        "carlos-vera",
+        "manon-fiorot",
+        "wang-cong",
+        "jovan-leka",
+        "thomas-petersen",
+        "taner-trembley",
+        "manolo-zecchini",
+        "mitch-raposo",
+        "alex-perez",
+        "sean-king-iii",
+        "ollie-schmid",
+        "cezary-oleksiejczuk",
+        "ryan-loder"
+      ],
+      "done": false
+    },
+    "ufc-337": {
+      "date": "2027-02-21",
+      "fighters": [
+        "sean-strickland",
+        "nassourdine-imavov",
+        "jorge-masvidal",
+        "mike-perry",
+        "caio-borralho",
+        "gregory-rodrigues",
+        "anthony-wint",
+        "allen-frye-jr",
+        "charles-jourdain",
+        "rob-font",
+        "maycee-barber",
+        "carli-judice",
+        "ryan-gandra",
+        "brunno-ferreira",
+        "jessica-andrade",
+        "valesca-machado",
+        "luis-hernandez",
+        "mickey-gall",
+        "billy-quarantillo",
+        "adam-livingston",
+        "maiku-teihisu",
+        "richie-miranda"
+      ],
+      "done": false
+    },
+    "ufc-fight-night-february-27-2027": {
+      "date": "2027-02-28",
+      "fighters": [],
+      "done": false
+    },
+    "ufc-fight-night-march-06-2027": {
+      "date": "2027-03-07",
+      "fighters": [],
+      "done": false
+    },
+    "ufc-fight-night-december-05-2026": {
+      "date": "2026-12-05",
+      "fighters": [
+        "israel-adesanya",
+        "roman-kopylov",
+        "ian-machado-garry",
+        "yaroslav-amosov",
+        "luke-riley",
+        "gabriel-santos",
+        "levan-chokheli",
+        "islam-dulatov",
+        "mairon-santos-alves",
+        "akbar-abdullaev",
+        "magomed-tuchalov",
+        "ion-cutelaba",
+        "uran-satybaldiev",
+        "ivan-gnizditskiy",
+        "abdul-hussein",
+        "hecher-sosa",
+        "mateusz-rebecki",
+        "elves-brener",
+        "modestino-rodrigues",
+        "matthieu-letho-duclos",
+        "bruno-silva",
+        "jafel-filho",
+        "pavel-andrusca",
+        "mahammadali-osmanli",
+        "marco-tulio",
+        "junyong-park",
+        "anvarbek-daniyalbekov",
+        "robert-bryczek"
+      ],
+      "done": true
+    },
+    "ufc-fight-night-march-20-2027": {
+      "date": "2027-03-20",
+      "fighters": [],
+      "done": false
+    },
+    "ufc-fight-night-march-27-2027": {
+      "date": "2027-03-28",
+      "fighters": [],
+      "done": false
     }
   },
   "athletes": {
@@ -3409,8 +3665,8 @@
       "upcoming": true
     },
     "wang-cong": {
-      "lastEventDate": "2026-10-04",
-      "lastEvent": "ufc-332",
+      "lastEventDate": "2027-02-14",
+      "lastEvent": "ufc-fight-night-february-13-2027",
       "upcoming": true
     },
     "deiveson-figueiredo": {
@@ -3424,8 +3680,8 @@
       "upcoming": true
     },
     "king-green": {
-      "lastEventDate": "2026-10-04",
-      "lastEvent": "ufc-332",
+      "lastEventDate": "2026-12-13",
+      "lastEvent": "ufc-335",
       "upcoming": true
     },
     "esteban-ribovics": {
@@ -3434,8 +3690,8 @@
       "upcoming": true
     },
     "roberto-soldic": {
-      "lastEventDate": "2026-10-04",
-      "lastEvent": "ufc-332",
+      "lastEventDate": "2027-01-17",
+      "lastEvent": "ufc-fight-night-january-16-2027",
       "upcoming": true
     },
     "khaos-williams": {
@@ -3449,8 +3705,8 @@
       "upcoming": true
     },
     "roman-kopylov": {
-      "lastEventDate": "2026-10-04",
-      "lastEvent": "ufc-332",
+      "lastEventDate": "2026-12-05",
+      "lastEvent": "ufc-fight-night-december-05-2026",
       "upcoming": true
     },
     "imanol-rodriguez": {
@@ -3459,13 +3715,13 @@
       "upcoming": true
     },
     "alden-coria": {
-      "lastEventDate": "2026-10-04",
-      "lastEvent": "ufc-332",
+      "lastEventDate": "2027-01-17",
+      "lastEvent": "ufc-fight-night-january-16-2027",
       "upcoming": true
     },
     "damian-pinas": {
-      "lastEventDate": "2026-10-04",
-      "lastEvent": "ufc-332",
+      "lastEventDate": "2026-12-13",
+      "lastEvent": "ufc-335",
       "upcoming": true
     },
     "andrey-pulyaev": {
@@ -3484,8 +3740,8 @@
       "upcoming": true
     },
     "anthony-wint": {
-      "lastEventDate": "2026-10-04",
-      "lastEvent": "ufc-332",
+      "lastEventDate": "2027-02-21",
+      "lastEvent": "ufc-337",
       "upcoming": true
     },
     "lucas-armand": {
@@ -3494,8 +3750,8 @@
       "upcoming": true
     },
     "johnny-walker": {
-      "lastEventDate": "2026-10-04",
-      "lastEvent": "ufc-332",
+      "lastEventDate": "2026-11-08",
+      "lastEvent": "ufc-fight-night-november-07-2026",
       "upcoming": true
     },
     "mick-parkin": {
@@ -3504,8 +3760,8 @@
       "upcoming": true
     },
     "jacobe-smith": {
-      "lastEventDate": "2026-10-04",
-      "lastEvent": "ufc-332",
+      "lastEventDate": "2026-11-01",
+      "lastEvent": "ufc-fight-night-october-31-2026",
       "upcoming": true
     },
     "bruce-whitehead": {
@@ -3594,8 +3850,8 @@
       "upcoming": true
     },
     "malcolm-wellmaker": {
-      "lastEventDate": "2026-10-11",
-      "lastEvent": "ufc-fight-night-october-10-2026",
+      "lastEventDate": "2026-12-13",
+      "lastEvent": "ufc-335",
       "upcoming": true
     },
     "otari-tanzilovi": {
@@ -3624,8 +3880,8 @@
       "upcoming": true
     },
     "felipe-franco": {
-      "lastEventDate": "2026-10-11",
-      "lastEvent": "ufc-fight-night-october-10-2026",
+      "lastEventDate": "2027-01-24",
+      "lastEvent": "ufc-fight-night-january-23-2027",
       "upcoming": true
     },
     "brendson-ribeiro": {
@@ -3634,8 +3890,8 @@
       "upcoming": true
     },
     "allen-frye-jr": {
-      "lastEventDate": "2026-10-11",
-      "lastEvent": "ufc-fight-night-october-10-2026",
+      "lastEventDate": "2027-02-21",
+      "lastEvent": "ufc-337",
       "upcoming": true
     },
     "rj-harris": {
@@ -3694,8 +3950,8 @@
       "upcoming": true
     },
     "marc-andre-barriault": {
-      "lastEventDate": "2026-10-18",
-      "lastEvent": "ufc-fight-night-october-17-2026",
+      "lastEventDate": "2027-01-31",
+      "lastEvent": "ufc-336",
       "upcoming": true
     },
     "kyle-daukaus": {
@@ -3724,8 +3980,8 @@
       "upcoming": true
     },
     "tanner-boser": {
-      "lastEventDate": "2026-10-18",
-      "lastEvent": "ufc-fight-night-october-17-2026",
+      "lastEventDate": "2027-01-31",
+      "lastEvent": "ufc-336",
       "upcoming": true
     },
     "jhonata-diniz": {
@@ -3734,13 +3990,13 @@
       "upcoming": true
     },
     "julien-leblanc": {
-      "lastEventDate": "2026-10-18",
-      "lastEvent": "ufc-fight-night-october-17-2026",
+      "lastEventDate": "2027-01-31",
+      "lastEvent": "ufc-336",
       "upcoming": true
     },
     "kiruhato-uruhina": {
-      "lastEventDate": "2026-10-18",
-      "lastEvent": "ufc-fight-night-october-17-2026",
+      "lastEventDate": "2027-01-17",
+      "lastEvent": "ufc-fight-night-january-16-2027",
       "upcoming": true
     },
     "javad-mahjoub": {
@@ -3749,8 +4005,8 @@
       "upcoming": true
     },
     "louie-sutherland": {
-      "lastEventDate": "2026-10-18",
-      "lastEvent": "ufc-fight-night-october-17-2026",
+      "lastEventDate": "2027-01-17",
+      "lastEvent": "ufc-fight-night-january-16-2027",
       "upcoming": true
     },
     "jamey-lyn-horth": {
@@ -3934,8 +4190,8 @@
       "upcoming": true
     },
     "nick-klein": {
-      "lastEventDate": "2026-11-01",
-      "lastEvent": "ufc-fight-night-october-31-2026",
+      "lastEventDate": "2027-01-24",
+      "lastEvent": "ufc-fight-night-january-23-2027",
       "upcoming": true
     },
     "joseph-kropschot": {
@@ -3964,13 +4220,13 @@
       "upcoming": true
     },
     "azamat-bekoev": {
-      "lastEventDate": "2026-11-01",
-      "lastEvent": "ufc-fight-night-october-31-2026",
+      "lastEventDate": "2027-01-24",
+      "lastEvent": "ufc-fight-night-january-23-2027",
       "upcoming": true
     },
     "andre-petroski": {
-      "lastEventDate": "2026-11-01",
-      "lastEvent": "ufc-fight-night-october-31-2026",
+      "lastEventDate": "2026-11-08",
+      "lastEvent": "ufc-fight-night-november-07-2026",
       "upcoming": true
     },
     "julian-erosa": {
@@ -3994,27 +4250,27 @@
       "upcoming": true
     },
     "gabriel-bonfim": {
-      "lastEventDate": "2026-11-07",
-      "lastEvent": "ufc-fight-night-november-07-2026",
+      "lastEventDate": "2027-01-24",
+      "lastEvent": "ufc-fight-night-january-23-2027",
       "upcoming": true
     },
     "sean-brady": {
-      "lastEventDate": "2026-11-07",
-      "lastEvent": "ufc-fight-night-november-07-2026",
+      "lastEventDate": "2027-01-24",
+      "lastEvent": "ufc-fight-night-january-23-2027",
       "upcoming": true
     },
     "tatiana-suarez": {
-      "lastEventDate": "2026-11-07",
+      "lastEventDate": "2026-11-08",
       "lastEvent": "ufc-fight-night-november-07-2026",
       "upcoming": true
     },
     "virna-jandiroba": {
-      "lastEventDate": "2026-11-07",
+      "lastEventDate": "2026-11-08",
       "lastEvent": "ufc-fight-night-november-07-2026",
       "upcoming": true
     },
     "mantas-kondratavicius": {
-      "lastEventDate": "2026-11-07",
+      "lastEventDate": "2026-11-08",
       "lastEvent": "ufc-fight-night-november-07-2026",
       "upcoming": true
     },
@@ -4024,17 +4280,17 @@
       "upcoming": true
     },
     "billy-elekana": {
-      "lastEventDate": "2026-11-07",
+      "lastEventDate": "2026-11-08",
       "lastEvent": "ufc-fight-night-november-07-2026",
       "upcoming": true
     },
     "lucas-fernando": {
-      "lastEventDate": "2026-11-07",
+      "lastEventDate": "2026-11-08",
       "lastEvent": "ufc-fight-night-november-07-2026",
       "upcoming": true
     },
     "austin-bashi": {
-      "lastEventDate": "2026-11-07",
+      "lastEventDate": "2026-11-08",
       "lastEvent": "ufc-fight-night-november-07-2026",
       "upcoming": true
     },
@@ -4044,47 +4300,47 @@
       "upcoming": true
     },
     "karine-silva": {
-      "lastEventDate": "2026-11-07",
+      "lastEventDate": "2026-11-08",
       "lastEvent": "ufc-fight-night-november-07-2026",
       "upcoming": true
     },
     "gabriella-fernandes": {
-      "lastEventDate": "2026-11-07",
+      "lastEventDate": "2026-11-08",
       "lastEvent": "ufc-fight-night-november-07-2026",
       "upcoming": true
     },
     "priscila-cachoeira": {
-      "lastEventDate": "2026-11-07",
+      "lastEventDate": "2026-11-08",
       "lastEvent": "ufc-fight-night-november-07-2026",
       "upcoming": true
     },
     "nina-milosevic": {
-      "lastEventDate": "2026-11-07",
-      "lastEvent": "ufc-fight-night-november-07-2026",
+      "lastEventDate": "2027-02-07",
+      "lastEvent": "ufc-fight-night-february-06-2027",
       "upcoming": true
     },
     "keiichiro-nakamura-0": {
-      "lastEventDate": "2026-11-07",
+      "lastEventDate": "2026-11-08",
       "lastEvent": "ufc-fight-night-november-07-2026",
       "upcoming": true
     },
     "ollie-schmid": {
-      "lastEventDate": "2026-11-07",
-      "lastEvent": "ufc-fight-night-november-07-2026",
+      "lastEventDate": "2027-02-14",
+      "lastEvent": "ufc-fight-night-february-13-2027",
       "upcoming": true
     },
     "seokhyeon-ko": {
-      "lastEventDate": "2026-11-07",
+      "lastEventDate": "2026-11-08",
       "lastEvent": "ufc-fight-night-november-07-2026",
       "upcoming": true
     },
     "wellington-turman": {
-      "lastEventDate": "2026-11-07",
+      "lastEventDate": "2026-11-08",
       "lastEvent": "ufc-fight-night-november-07-2026",
       "upcoming": true
     },
     "norma-dyumont-viana-3": {
-      "lastEventDate": "2026-11-07",
+      "lastEventDate": "2026-11-08",
       "lastEvent": "ufc-fight-night-november-07-2026",
       "upcoming": true
     },
@@ -4094,27 +4350,27 @@
       "upcoming": true
     },
     "davey-grant": {
-      "lastEventDate": "2026-11-07",
+      "lastEventDate": "2026-11-08",
       "lastEvent": "ufc-fight-night-november-07-2026",
       "upcoming": true
     },
     "elijah-smith": {
-      "lastEventDate": "2026-11-07",
+      "lastEventDate": "2026-11-08",
       "lastEvent": "ufc-fight-night-november-07-2026",
       "upcoming": true
     },
     "jose-delano": {
-      "lastEventDate": "2026-11-07",
+      "lastEventDate": "2026-11-08",
       "lastEvent": "ufc-fight-night-november-07-2026",
       "upcoming": true
     },
     "murtazali-magomedov": {
-      "lastEventDate": "2026-11-07",
+      "lastEventDate": "2026-11-08",
       "lastEvent": "ufc-fight-night-november-07-2026",
       "upcoming": true
     },
     "gabriel-lorenco": {
-      "lastEventDate": "2026-11-07",
+      "lastEventDate": "2026-11-08",
       "lastEvent": "ufc-fight-night-november-07-2026",
       "upcoming": true
     },
@@ -4144,8 +4400,8 @@
       "upcoming": true
     },
     "caio-borralho": {
-      "lastEventDate": "2026-11-15",
-      "lastEvent": "ufc-334",
+      "lastEventDate": "2027-02-21",
+      "lastEvent": "ufc-337",
       "upcoming": true
     },
     "yousri-belgaroui": {
@@ -4354,9 +4610,9 @@
       "upcoming": false
     },
     "luis-hernandez": {
-      "lastEventDate": "2026-09-27",
-      "lastEvent": "ufc-fight-night-september-26-2026",
-      "upcoming": false
+      "lastEventDate": "2027-02-21",
+      "lastEvent": "ufc-337",
+      "upcoming": true
     },
     "sedriques-dumas": {
       "lastEventDate": "2026-09-27",
@@ -4364,8 +4620,8 @@
       "upcoming": false
     },
     "mahammadali-osmanli": {
-      "lastEventDate": "2026-09-27",
-      "lastEvent": "ufc-fight-night-september-26-2026",
+      "lastEventDate": "2026-12-05",
+      "lastEvent": "ufc-fight-night-december-05-2026",
       "upcoming": false
     },
     "ilimbek-akylbek": {
@@ -4379,9 +4635,9 @@
       "upcoming": false
     },
     "valesca-machado": {
-      "lastEventDate": "2026-09-27",
-      "lastEvent": "ufc-fight-night-september-26-2026",
-      "upcoming": false
+      "lastEventDate": "2027-02-21",
+      "lastEvent": "ufc-337",
+      "upcoming": true
     },
     "brady-hiestand": {
       "lastEventDate": "2026-09-27",
@@ -4399,8 +4655,8 @@
       "upcoming": false
     },
     "robert-bryczek": {
-      "lastEventDate": "2026-09-27",
-      "lastEvent": "ufc-fight-night-september-26-2026",
+      "lastEventDate": "2026-12-05",
+      "lastEvent": "ufc-fight-night-december-05-2026",
       "upcoming": false
     },
     "rodolfo-bellato": {
@@ -4414,8 +4670,8 @@
       "upcoming": false
     },
     "elves-brener": {
-      "lastEventDate": "2026-09-27",
-      "lastEvent": "ufc-fight-night-september-26-2026",
+      "lastEventDate": "2026-12-05",
+      "lastEvent": "ufc-fight-night-december-05-2026",
       "upcoming": false
     },
     "josiah-harrell": {
@@ -4439,8 +4695,8 @@
       "upcoming": false
     },
     "heili-alateng": {
-      "lastEventDate": "2026-09-27",
-      "lastEvent": "ufc-fight-night-september-26-2026",
+      "lastEventDate": "2026-11-15",
+      "lastEvent": "ufc-334",
       "upcoming": false
     },
     "vanessa-demopulos": {
@@ -4454,9 +4710,9 @@
       "upcoming": false
     },
     "joshua-van": {
-      "lastEventDate": "2026-09-20",
-      "lastEvent": "cryptocom-ufc-331",
-      "upcoming": false
+      "lastEventDate": "2027-01-31",
+      "lastEvent": "ufc-336",
+      "upcoming": true
     },
     "alexandre-pantoja": {
       "lastEventDate": "2026-09-20",
@@ -4484,9 +4740,9 @@
       "upcoming": false
     },
     "gable-steveson": {
-      "lastEventDate": "2026-09-20",
-      "lastEvent": "cryptocom-ufc-331",
-      "upcoming": false
+      "lastEventDate": "2027-01-31",
+      "lastEvent": "ufc-336",
+      "upcoming": true
     },
     "sean-sharaf": {
       "lastEventDate": "2026-09-20",
@@ -4509,9 +4765,9 @@
       "upcoming": false
     },
     "charles-jourdain": {
-      "lastEventDate": "2026-09-20",
-      "lastEvent": "cryptocom-ufc-331",
-      "upcoming": false
+      "lastEventDate": "2027-02-21",
+      "lastEvent": "ufc-337",
+      "upcoming": true
     },
     "tai-tuivasa": {
       "lastEventDate": "2026-09-20",
@@ -4529,14 +4785,14 @@
       "upcoming": false
     },
     "joosang-yoo": {
-      "lastEventDate": "2026-09-20",
-      "lastEvent": "cryptocom-ufc-331",
-      "upcoming": false
+      "lastEventDate": "2027-02-07",
+      "lastEvent": "ufc-fight-night-february-06-2027",
+      "upcoming": true
     },
     "ryan-gandra": {
-      "lastEventDate": "2026-09-20",
-      "lastEvent": "cryptocom-ufc-331",
-      "upcoming": false
+      "lastEventDate": "2027-02-21",
+      "lastEvent": "ufc-337",
+      "upcoming": true
     },
     "ozzy-diaz": {
       "lastEventDate": "2026-09-20",
@@ -4549,9 +4805,9 @@
       "upcoming": false
     },
     "brunno-ferreira": {
-      "lastEventDate": "2026-09-20",
-      "lastEvent": "cryptocom-ufc-331",
-      "upcoming": false
+      "lastEventDate": "2027-02-21",
+      "lastEvent": "ufc-337",
+      "upcoming": true
     },
     "casey-oneill": {
       "lastEventDate": "2026-09-20",
@@ -4569,9 +4825,9 @@
       "upcoming": false
     },
     "joanderson-brito": {
-      "lastEventDate": "2026-09-20",
-      "lastEvent": "cryptocom-ufc-331",
-      "upcoming": false
+      "lastEventDate": "2027-02-07",
+      "lastEvent": "ufc-fight-night-february-06-2027",
+      "upcoming": true
     },
     "jean-silva": {
       "lastEventDate": "2026-09-12",
@@ -4584,8 +4840,8 @@
       "upcoming": false
     },
     "brandon-moreno": {
-      "lastEventDate": "2026-09-12",
-      "lastEvent": "ufc-fight-night-september-12-2026",
+      "lastEventDate": "2026-12-13",
+      "lastEvent": "ufc-335",
       "upcoming": false
     },
     "joseph-morales": {
@@ -4599,14 +4855,14 @@
       "upcoming": false
     },
     "marwan-rahiki": {
-      "lastEventDate": "2026-09-12",
-      "lastEvent": "ufc-fight-night-september-12-2026",
-      "upcoming": false
+      "lastEventDate": "2027-02-07",
+      "lastEvent": "ufc-fight-night-february-06-2027",
+      "upcoming": true
     },
     "manon-fiorot": {
-      "lastEventDate": "2026-09-12",
-      "lastEvent": "ufc-fight-night-september-12-2026",
-      "upcoming": false
+      "lastEventDate": "2027-02-14",
+      "lastEvent": "ufc-fight-night-february-13-2027",
+      "upcoming": true
     },
     "alexa-grasso": {
       "lastEventDate": "2026-09-12",
@@ -4614,8 +4870,8 @@
       "upcoming": false
     },
     "waldo-cortes-acosta": {
-      "lastEventDate": "2026-09-12",
-      "lastEvent": "ufc-fight-night-september-12-2026",
+      "lastEventDate": "2026-11-08",
+      "lastEvent": "ufc-fight-night-november-07-2026",
       "upcoming": false
     },
     "curtis-blaydes": {
@@ -4644,9 +4900,9 @@
       "upcoming": false
     },
     "ignacio-bahamondes": {
-      "lastEventDate": "2026-09-12",
-      "lastEvent": "ufc-fight-night-september-12-2026",
-      "upcoming": false
+      "lastEventDate": "2027-01-17",
+      "lastEvent": "ufc-fight-night-january-16-2027",
+      "upcoming": true
     },
     "muslim-salikhov": {
       "lastEventDate": "2026-09-12",
@@ -4679,9 +4935,9 @@
       "upcoming": false
     },
     "sean-king-iii": {
-      "lastEventDate": "2026-09-12",
-      "lastEvent": "ufc-fight-night-september-12-2026",
-      "upcoming": false
+      "lastEventDate": "2027-02-14",
+      "lastEvent": "ufc-fight-night-february-13-2027",
+      "upcoming": true
     },
     "jessie-rosas": {
       "lastEventDate": "2026-09-12",
@@ -4724,9 +4980,9 @@
       "upcoming": false
     },
     "daniil-donchenko": {
-      "lastEventDate": "2026-09-05",
-      "lastEvent": "ufc-fight-night-september-05-2026",
-      "upcoming": false
+      "lastEventDate": "2027-01-24",
+      "lastEvent": "ufc-fight-night-january-23-2027",
+      "upcoming": true
     },
     "punahele-soriano": {
       "lastEventDate": "2026-09-05",
@@ -4744,8 +5000,8 @@
       "upcoming": false
     },
     "losene-keita": {
-      "lastEventDate": "2026-09-05",
-      "lastEvent": "ufc-fight-night-september-05-2026",
+      "lastEventDate": "2026-10-24",
+      "lastEvent": "ufc-333",
       "upcoming": false
     },
     "muhammad-naimov": {
@@ -4769,9 +5025,9 @@
       "upcoming": false
     },
     "ryan-spann": {
-      "lastEventDate": "2026-09-05",
-      "lastEvent": "ufc-fight-night-september-05-2026",
-      "upcoming": false
+      "lastEventDate": "2027-01-17",
+      "lastEvent": "ufc-fight-night-january-16-2027",
+      "upcoming": true
     },
     "oumar-sy": {
       "lastEventDate": "2026-09-05",
@@ -4779,9 +5035,9 @@
       "upcoming": false
     },
     "modestas-bukauskas": {
-      "lastEventDate": "2026-09-05",
-      "lastEvent": "ufc-fight-night-september-05-2026",
-      "upcoming": false
+      "lastEventDate": "2027-02-07",
+      "lastEvent": "ufc-fight-night-february-06-2027",
+      "upcoming": true
     },
     "nathaniel-wood": {
       "lastEventDate": "2026-09-05",
@@ -4789,14 +5045,14 @@
       "upcoming": false
     },
     "pavel-andrusca": {
-      "lastEventDate": "2026-09-05",
-      "lastEvent": "ufc-fight-night-september-05-2026",
+      "lastEventDate": "2026-12-05",
+      "lastEvent": "ufc-fight-night-december-05-2026",
       "upcoming": false
     },
     "michael-aljarouj": {
-      "lastEventDate": "2026-09-05",
-      "lastEvent": "ufc-fight-night-september-05-2026",
-      "upcoming": false
+      "lastEventDate": "2027-01-17",
+      "lastEvent": "ufc-fight-night-january-16-2027",
+      "upcoming": true
     },
     "fabia-sintes": {
       "lastEventDate": "2026-09-05",
@@ -4814,8 +5070,8 @@
       "upcoming": false
     },
     "matthieu-letho-duclos": {
-      "lastEventDate": "2026-09-05",
-      "lastEvent": "ufc-fight-night-september-05-2026",
+      "lastEventDate": "2026-12-05",
+      "lastEvent": "ufc-fight-night-december-05-2026",
       "upcoming": false
     },
     "luis-felipe-dias": {
@@ -4864,9 +5120,9 @@
       "upcoming": false
     },
     "alex-perez": {
-      "lastEventDate": "2026-08-29",
-      "lastEvent": "ufc-fight-night-august-29-2026",
-      "upcoming": false
+      "lastEventDate": "2027-02-14",
+      "lastEvent": "ufc-fight-night-february-13-2027",
+      "upcoming": true
     },
     "sumudaerji": {
       "lastEventDate": "2026-08-29",
@@ -4884,8 +5140,8 @@
       "upcoming": false
     },
     "nilson-rojas": {
-      "lastEventDate": "2026-08-29",
-      "lastEvent": "ufc-fight-night-august-29-2026",
+      "lastEventDate": "2026-12-13",
+      "lastEvent": "ufc-335",
       "upcoming": false
     },
     "namsrai-batbayar": {
@@ -4954,9 +5210,9 @@
       "upcoming": false
     },
     "cam-nelson": {
-      "lastEventDate": "2026-08-29",
-      "lastEvent": "ufc-fight-night-august-29-2026",
-      "upcoming": false
+      "lastEventDate": "2027-01-31",
+      "lastEvent": "ufc-336",
+      "upcoming": true
     },
     "filipe-lins-3": {
       "lastEventDate": "2026-08-28",
@@ -4984,9 +5240,9 @@
       "upcoming": false
     },
     "gregory-rodrigues": {
-      "lastEventDate": "2026-08-23",
-      "lastEvent": "ufc-fight-night-august-22-2026",
-      "upcoming": false
+      "lastEventDate": "2027-02-21",
+      "lastEvent": "ufc-337",
+      "upcoming": true
     },
     "serghei-spivac": {
       "lastEventDate": "2026-08-23",
@@ -5009,9 +5265,9 @@
       "upcoming": false
     },
     "marquel-mederos": {
-      "lastEventDate": "2026-08-23",
-      "lastEvent": "ufc-fight-night-august-22-2026",
-      "upcoming": false
+      "lastEventDate": "2027-01-17",
+      "lastEvent": "ufc-fight-night-january-16-2027",
+      "upcoming": true
     },
     "mason-jones": {
       "lastEventDate": "2026-08-23",
@@ -5019,9 +5275,9 @@
       "upcoming": false
     },
     "carli-judice": {
-      "lastEventDate": "2026-08-23",
-      "lastEvent": "ufc-fight-night-august-22-2026",
-      "upcoming": false
+      "lastEventDate": "2027-02-21",
+      "lastEvent": "ufc-337",
+      "upcoming": true
     },
     "jeisla-chaves": {
       "lastEventDate": "2026-08-23",
@@ -5029,14 +5285,14 @@
       "upcoming": false
     },
     "terrance-chatman": {
-      "lastEventDate": "2026-08-23",
-      "lastEvent": "ufc-fight-night-august-22-2026",
-      "upcoming": false
+      "lastEventDate": "2027-01-31",
+      "lastEvent": "ufc-336",
+      "upcoming": true
     },
     "jamall-emmers": {
-      "lastEventDate": "2026-08-23",
-      "lastEvent": "ufc-fight-night-august-22-2026",
-      "upcoming": false
+      "lastEventDate": "2027-01-24",
+      "lastEvent": "ufc-fight-night-january-23-2027",
+      "upcoming": true
     },
     "lerryan-douglas": {
       "lastEventDate": "2026-08-23",
@@ -5044,13 +5300,13 @@
       "upcoming": false
     },
     "kennedy-nzechukwu": {
-      "lastEventDate": "2026-08-23",
-      "lastEvent": "ufc-fight-night-august-22-2026",
-      "upcoming": false
+      "lastEventDate": "2027-01-17",
+      "lastEvent": "ufc-fight-night-january-16-2027",
+      "upcoming": true
     },
     "chris-padilla": {
-      "lastEventDate": "2026-08-23",
-      "lastEvent": "ufc-fight-night-august-22-2026",
+      "lastEventDate": "2026-12-13",
+      "lastEvent": "ufc-335",
       "upcoming": false
     },
     "nasrat-haqparast": {
@@ -5084,8 +5340,8 @@
       "upcoming": false
     },
     "shanelle-dyer": {
-      "lastEventDate": "2026-08-23",
-      "lastEvent": "ufc-fight-night-august-22-2026",
+      "lastEventDate": "2026-12-13",
+      "lastEvent": "ufc-335",
       "upcoming": false
     },
     "karlos-olberg-3": {
@@ -5099,8 +5355,8 @@
       "upcoming": false
     },
     "ian-machado-garry": {
-      "lastEventDate": "2026-08-16",
-      "lastEvent": "ufc-330",
+      "lastEventDate": "2026-12-05",
+      "lastEvent": "ufc-fight-night-december-05-2026",
       "upcoming": false
     },
     "mackenzie-dern": {
@@ -5139,9 +5395,9 @@
       "upcoming": false
     },
     "bruno-korea-0": {
-      "lastEventDate": "2026-08-16",
-      "lastEvent": "ufc-330",
-      "upcoming": false
+      "lastEventDate": "2027-01-17",
+      "lastEvent": "ufc-fight-night-january-16-2027",
+      "upcoming": true
     },
     "joel-alvarez": {
       "lastEventDate": "2026-08-16",
@@ -5149,8 +5405,8 @@
       "upcoming": false
     },
     "charles-johnson": {
-      "lastEventDate": "2026-08-16",
-      "lastEvent": "ufc-330",
+      "lastEventDate": "2026-12-13",
+      "lastEvent": "ufc-335",
       "upcoming": false
     },
     "eduardo-chapolin": {
@@ -5159,9 +5415,9 @@
       "upcoming": false
     },
     "eric-mcconico": {
-      "lastEventDate": "2026-08-16",
-      "lastEvent": "ufc-330",
-      "upcoming": false
+      "lastEventDate": "2027-01-24",
+      "lastEvent": "ufc-fight-night-january-23-2027",
+      "upcoming": true
     },
     "vicente-luque": {
       "lastEventDate": "2026-08-16",
@@ -5169,9 +5425,9 @@
       "upcoming": false
     },
     "tresean-gore": {
-      "lastEventDate": "2026-08-16",
-      "lastEvent": "ufc-330",
-      "upcoming": false
+      "lastEventDate": "2027-01-31",
+      "lastEvent": "ufc-336",
+      "upcoming": true
     },
     "rafael-tobias": {
       "lastEventDate": "2026-08-16",
@@ -5179,9 +5435,9 @@
       "upcoming": false
     },
     "neil-magny": {
-      "lastEventDate": "2026-08-16",
-      "lastEvent": "ufc-330",
-      "upcoming": false
+      "lastEventDate": "2027-01-24",
+      "lastEvent": "ufc-fight-night-january-23-2027",
+      "upcoming": true
     },
     "ramiz-brahimaj": {
       "lastEventDate": "2026-08-16",
@@ -5204,19 +5460,19 @@
       "upcoming": false
     },
     "quillan-salkilld": {
-      "lastEventDate": "2026-08-09",
-      "lastEvent": "ufc-fight-night-august-08-2026",
-      "upcoming": false
+      "lastEventDate": "2027-02-07",
+      "lastEvent": "ufc-fight-night-february-06-2027",
+      "upcoming": true
     },
     "diego-ferreira": {
-      "lastEventDate": "2026-08-09",
-      "lastEvent": "ufc-fight-night-august-08-2026",
-      "upcoming": false
+      "lastEventDate": "2027-01-17",
+      "lastEvent": "ufc-fight-night-january-16-2027",
+      "upcoming": true
     },
     "billy-quarantillo": {
-      "lastEventDate": "2026-08-09",
-      "lastEvent": "ufc-fight-night-august-08-2026",
-      "upcoming": false
+      "lastEventDate": "2027-02-21",
+      "lastEvent": "ufc-337",
+      "upcoming": true
     },
     "darren-elkins": {
       "lastEventDate": "2026-08-09",
@@ -5224,9 +5480,9 @@
       "upcoming": false
     },
     "yadier-del-valle": {
-      "lastEventDate": "2026-08-09",
-      "lastEvent": "ufc-fight-night-august-08-2026",
-      "upcoming": false
+      "lastEventDate": "2027-01-24",
+      "lastEvent": "ufc-fight-night-january-23-2027",
+      "upcoming": true
     },
     "amanda-lemos": {
       "lastEventDate": "2026-08-09",
@@ -5244,14 +5500,14 @@
       "upcoming": false
     },
     "ty-miller": {
-      "lastEventDate": "2026-08-09",
-      "lastEvent": "ufc-fight-night-august-08-2026",
-      "upcoming": false
+      "lastEventDate": "2027-01-24",
+      "lastEvent": "ufc-fight-night-january-23-2027",
+      "upcoming": true
     },
     "steven-asplund": {
-      "lastEventDate": "2026-08-09",
-      "lastEvent": "ufc-fight-night-august-08-2026",
-      "upcoming": false
+      "lastEventDate": "2027-01-17",
+      "lastEvent": "ufc-fight-night-january-16-2027",
+      "upcoming": true
     },
     "guilherme-pat": {
       "lastEventDate": "2026-08-09",
@@ -5259,8 +5515,8 @@
       "upcoming": false
     },
     "diyar-nurgozhay": {
-      "lastEventDate": "2026-08-09",
-      "lastEvent": "ufc-fight-night-august-08-2026",
+      "lastEventDate": "2026-11-21",
+      "lastEvent": "ufc-fight-night-november-21-2026",
       "upcoming": false
     },
     "bruno-lopes": {
@@ -5269,9 +5525,9 @@
       "upcoming": false
     },
     "jose-montanha-da-silva": {
-      "lastEventDate": "2026-08-09",
-      "lastEvent": "ufc-fight-night-august-08-2026",
-      "upcoming": false
+      "lastEventDate": "2027-01-31",
+      "lastEvent": "ufc-336",
+      "upcoming": true
     },
     "manoel-sousa": {
       "lastEventDate": "2026-08-09",
@@ -5279,9 +5535,9 @@
       "upcoming": false
     },
     "richie-miranda": {
-      "lastEventDate": "2026-08-09",
-      "lastEvent": "ufc-fight-night-august-08-2026",
-      "upcoming": false
+      "lastEventDate": "2027-02-21",
+      "lastEvent": "ufc-337",
+      "upcoming": true
     },
     "miles-johns": {
       "lastEventDate": "2026-08-09",
@@ -5314,9 +5570,9 @@
       "upcoming": false
     },
     "daniel-rodriguez": {
-      "lastEventDate": "2026-08-01",
-      "lastEvent": "ufc-fight-night-august-01-2026",
-      "upcoming": false
+      "lastEventDate": "2027-01-17",
+      "lastEvent": "ufc-fight-night-january-16-2027",
+      "upcoming": true
     },
     "jan-blachowicz": {
       "lastEventDate": "2026-08-01",
@@ -5339,14 +5595,14 @@
       "upcoming": false
     },
     "robert-valentin-frey": {
-      "lastEventDate": "2026-08-01",
-      "lastEvent": "ufc-fight-night-august-01-2026",
-      "upcoming": false
+      "lastEventDate": "2027-01-17",
+      "lastEvent": "ufc-fight-night-january-16-2027",
+      "upcoming": true
     },
     "vlasto-cepo": {
-      "lastEventDate": "2026-08-01",
-      "lastEvent": "ufc-fight-night-august-01-2026",
-      "upcoming": false
+      "lastEventDate": "2027-01-31",
+      "lastEvent": "ufc-336",
+      "upcoming": true
     },
     "milos-janicic": {
       "lastEventDate": "2026-08-01",
@@ -5354,8 +5610,8 @@
       "upcoming": false
     },
     "noah-gugnon": {
-      "lastEventDate": "2026-08-01",
-      "lastEvent": "ufc-fight-night-august-01-2026",
+      "lastEventDate": "2026-10-24",
+      "lastEvent": "ufc-333",
       "upcoming": false
     },
     "rutohito-kurain": {
@@ -5399,8 +5655,8 @@
       "upcoming": false
     },
     "mateusz-rebecki": {
-      "lastEventDate": "2026-08-01",
-      "lastEvent": "ufc-fight-night-august-01-2026",
+      "lastEventDate": "2026-12-05",
+      "lastEvent": "ufc-fight-night-december-05-2026",
       "upcoming": false
     },
     "kyle-prepolec": {
@@ -5414,9 +5670,9 @@
       "upcoming": false
     },
     "jovan-leka": {
-      "lastEventDate": "2026-08-01",
-      "lastEvent": "ufc-fight-night-august-01-2026",
-      "upcoming": false
+      "lastEventDate": "2027-02-14",
+      "lastEvent": "ufc-fight-night-february-13-2027",
+      "upcoming": true
     },
     "alexander-poppeck": {
       "lastEventDate": "2026-08-01",
@@ -5424,9 +5680,9 @@
       "upcoming": false
     },
     "marina-spasic": {
-      "lastEventDate": "2026-08-01",
-      "lastEvent": "ufc-fight-night-august-01-2026",
-      "upcoming": false
+      "lastEventDate": "2027-01-24",
+      "lastEvent": "ufc-fight-night-january-23-2027",
+      "upcoming": true
     },
     "stephanie-bruna-luciano": {
       "lastEventDate": "2026-08-01",
@@ -5439,9 +5695,9 @@
       "upcoming": false
     },
     "bogdan-guskov": {
-      "lastEventDate": "2026-07-25",
-      "lastEvent": "ufc-fight-night-july-25-2026",
-      "upcoming": false
+      "lastEventDate": "2027-02-07",
+      "lastEvent": "ufc-fight-night-february-06-2027",
+      "upcoming": true
     },
     "steve-erceg": {
       "lastEventDate": "2026-07-25",
@@ -5449,9 +5705,9 @@
       "upcoming": false
     },
     "magomed-zaynukov": {
-      "lastEventDate": "2026-07-25",
-      "lastEvent": "ufc-fight-night-july-25-2026",
-      "upcoming": false
+      "lastEventDate": "2027-01-17",
+      "lastEvent": "ufc-fight-night-january-16-2027",
+      "upcoming": true
     },
     "damian-rzepecki": {
       "lastEventDate": "2026-07-25",
@@ -5464,8 +5720,8 @@
       "upcoming": false
     },
     "abubakar-vagaev": {
-      "lastEventDate": "2026-07-25",
-      "lastEvent": "ufc-fight-night-july-25-2026",
+      "lastEventDate": "2026-10-24",
+      "lastEvent": "ufc-333",
       "upcoming": false
     },
     "saygid-izagakhmaev": {
@@ -5479,9 +5735,9 @@
       "upcoming": false
     },
     "thomas-petersen": {
-      "lastEventDate": "2026-07-25",
-      "lastEvent": "ufc-fight-night-july-25-2026",
-      "upcoming": false
+      "lastEventDate": "2027-02-14",
+      "lastEvent": "ufc-fight-night-february-13-2027",
+      "upcoming": true
     },
     "dustin-jacoby": {
       "lastEventDate": "2026-07-25",
@@ -5499,19 +5755,19 @@
       "upcoming": false
     },
     "sam-patterson": {
-      "lastEventDate": "2026-07-25",
-      "lastEvent": "ufc-fight-night-july-25-2026",
-      "upcoming": false
+      "lastEventDate": "2027-02-07",
+      "lastEvent": "ufc-fight-night-february-06-2027",
+      "upcoming": true
     },
     "magomed-tuchalov": {
-      "lastEventDate": "2026-07-25",
-      "lastEvent": "ufc-fight-night-july-25-2026",
+      "lastEventDate": "2026-12-05",
+      "lastEvent": "ufc-fight-night-december-05-2026",
       "upcoming": false
     },
     "maiku-teihisu": {
-      "lastEventDate": "2026-07-25",
-      "lastEvent": "ufc-fight-night-july-25-2026",
-      "upcoming": false
+      "lastEventDate": "2027-02-21",
+      "lastEvent": "ufc-337",
+      "upcoming": true
     },
     "cody-gibson": {
       "lastEventDate": "2026-07-25",
@@ -5519,8 +5775,8 @@
       "upcoming": false
     },
     "abdul-hussein": {
-      "lastEventDate": "2026-07-25",
-      "lastEvent": "ufc-fight-night-july-25-2026",
+      "lastEventDate": "2026-12-05",
+      "lastEvent": "ufc-fight-night-december-05-2026",
       "upcoming": false
     },
     "dricus-du-plessis": {
@@ -5534,8 +5790,8 @@
       "upcoming": false
     },
     "chase-hooper": {
-      "lastEventDate": "2026-07-19",
-      "lastEvent": "ufc-fight-night-july-18-2026",
+      "lastEventDate": "2026-12-13",
+      "lastEvent": "ufc-335",
       "upcoming": false
     },
     "mitch-ramirez": {
@@ -5559,9 +5815,9 @@
       "upcoming": false
     },
     "ezra-elliot": {
-      "lastEventDate": "2026-07-19",
-      "lastEvent": "ufc-fight-night-july-18-2026",
-      "upcoming": false
+      "lastEventDate": "2027-01-24",
+      "lastEvent": "ufc-fight-night-january-23-2027",
+      "upcoming": true
     },
     "damien-anderson": {
       "lastEventDate": "2026-07-19",
@@ -5574,9 +5830,9 @@
       "upcoming": false
     },
     "anna-melisano": {
-      "lastEventDate": "2026-07-19",
-      "lastEvent": "ufc-fight-night-july-18-2026",
-      "upcoming": false
+      "lastEventDate": "2027-01-24",
+      "lastEvent": "ufc-fight-night-january-23-2027",
+      "upcoming": true
     },
     "dione-barbosa": {
       "lastEventDate": "2026-07-19",
@@ -5594,9 +5850,9 @@
       "upcoming": false
     },
     "benoit-saint-denis": {
-      "lastEventDate": "2026-07-12",
-      "lastEvent": "ufc-329",
-      "upcoming": false
+      "lastEventDate": "2027-02-07",
+      "lastEvent": "ufc-fight-night-february-06-2027",
+      "upcoming": true
     },
     "paddy-pimblett": {
       "lastEventDate": "2026-07-12",
@@ -5619,23 +5875,23 @@
       "upcoming": false
     },
     "robert-whittaker": {
-      "lastEventDate": "2026-07-12",
-      "lastEvent": "ufc-329",
-      "upcoming": false
+      "lastEventDate": "2027-02-07",
+      "lastEvent": "ufc-fight-night-february-06-2027",
+      "upcoming": true
     },
     "elisha-ellison": {
-      "lastEventDate": "2026-07-12",
-      "lastEvent": "ufc-329",
-      "upcoming": false
+      "lastEventDate": "2027-01-17",
+      "lastEvent": "ufc-fight-night-january-16-2027",
+      "upcoming": true
     },
     "cody-garbrandt": {
-      "lastEventDate": "2026-07-12",
-      "lastEvent": "ufc-329",
-      "upcoming": false
+      "lastEventDate": "2027-02-14",
+      "lastEvent": "ufc-fight-night-february-13-2027",
+      "upcoming": true
     },
     "luke-riley": {
-      "lastEventDate": "2026-07-12",
-      "lastEvent": "ufc-329",
+      "lastEventDate": "2026-12-05",
+      "lastEvent": "ufc-fight-night-december-05-2026",
       "upcoming": false
     },
     "tracy-cortez": {
@@ -5644,8 +5900,8 @@
       "upcoming": false
     },
     "cesar-almeida": {
-      "lastEventDate": "2026-07-12",
-      "lastEvent": "ufc-329",
+      "lastEventDate": "2026-11-15",
+      "lastEvent": "ufc-334",
       "upcoming": false
     },
     "farid-basharat": {
@@ -5654,18 +5910,18 @@
       "upcoming": false
     },
     "john-garza": {
-      "lastEventDate": "2026-07-12",
-      "lastEvent": "ufc-329",
-      "upcoming": false
+      "lastEventDate": "2027-01-17",
+      "lastEvent": "ufc-fight-night-january-16-2027",
+      "upcoming": true
     },
     "zachary-reese": {
-      "lastEventDate": "2026-07-12",
-      "lastEvent": "ufc-329",
+      "lastEventDate": "2026-11-01",
+      "lastEvent": "ufc-fight-night-october-31-2026",
       "upcoming": false
     },
     "cody-durden": {
-      "lastEventDate": "2026-07-12",
-      "lastEvent": "ufc-329",
+      "lastEventDate": "2026-11-01",
+      "lastEvent": "ufc-fight-night-october-31-2026",
       "upcoming": false
     },
     "rafael-fiziev": {
@@ -5694,9 +5950,9 @@
       "upcoming": false
     },
     "kaan-ofli": {
-      "lastEventDate": "2026-06-27",
-      "lastEvent": "ufc-fight-night-june-27-2026",
-      "upcoming": false
+      "lastEventDate": "2027-02-07",
+      "lastEvent": "ufc-fight-night-february-06-2027",
+      "upcoming": true
     },
     "javier-reyes": {
       "lastEventDate": "2026-06-27",
@@ -5714,13 +5970,13 @@
       "upcoming": false
     },
     "manel-kape": {
-      "lastEventDate": "2026-06-21",
-      "lastEvent": "ufc-fight-night-june-20-2026",
-      "upcoming": false
+      "lastEventDate": "2027-01-31",
+      "lastEvent": "ufc-336",
+      "upcoming": true
     },
     "ion-cutelaba": {
-      "lastEventDate": "2026-06-21",
-      "lastEvent": "ufc-fight-night-june-20-2026",
+      "lastEventDate": "2026-12-05",
+      "lastEvent": "ufc-fight-night-december-05-2026",
       "upcoming": false
     },
     "hyder-amil": {
@@ -5739,14 +5995,14 @@
       "upcoming": false
     },
     "vinicius-oliveira": {
-      "lastEventDate": "2026-06-21",
-      "lastEvent": "ufc-fight-night-june-20-2026",
-      "upcoming": false
+      "lastEventDate": "2027-01-24",
+      "lastEvent": "ufc-fight-night-january-23-2027",
+      "upcoming": true
     },
     "melissa-mullins": {
-      "lastEventDate": "2026-06-21",
-      "lastEvent": "ufc-fight-night-june-20-2026",
-      "upcoming": false
+      "lastEventDate": "2027-01-24",
+      "lastEvent": "ufc-fight-night-january-23-2027",
+      "upcoming": true
     },
     "allan-nascimento": {
       "lastEventDate": "2026-06-21",
@@ -5754,13 +6010,13 @@
       "upcoming": false
     },
     "mitch-raposo": {
-      "lastEventDate": "2026-06-21",
-      "lastEvent": "ufc-fight-night-june-20-2026",
-      "upcoming": false
+      "lastEventDate": "2027-02-14",
+      "lastEvent": "ufc-fight-night-february-13-2027",
+      "upcoming": true
     },
     "levan-chokheli": {
-      "lastEventDate": "2026-06-21",
-      "lastEvent": "ufc-fight-night-june-20-2026",
+      "lastEventDate": "2026-12-05",
+      "lastEvent": "ufc-fight-night-december-05-2026",
       "upcoming": false
     },
     "karol-rosa": {
@@ -5784,8 +6040,8 @@
       "upcoming": false
     },
     "alex-pereira": {
-      "lastEventDate": "2026-06-15",
-      "lastEvent": "ufc-freedom-250",
+      "lastEventDate": "2026-12-13",
+      "lastEvent": "ufc-335",
       "upcoming": false
     },
     "sean-omalley": {
@@ -5809,19 +6065,19 @@
       "upcoming": false
     },
     "bo-nickal": {
-      "lastEventDate": "2026-06-15",
-      "lastEvent": "ufc-freedom-250",
-      "upcoming": false
+      "lastEventDate": "2027-02-14",
+      "lastEvent": "ufc-fight-night-february-13-2027",
+      "upcoming": true
     },
     "diego-lopes": {
-      "lastEventDate": "2026-06-15",
-      "lastEvent": "ufc-freedom-250",
+      "lastEventDate": "2026-12-13",
+      "lastEvent": "ufc-335",
       "upcoming": false
     },
     "steve-garcia": {
-      "lastEventDate": "2026-06-15",
-      "lastEvent": "ufc-freedom-250",
-      "upcoming": false
+      "lastEventDate": "2027-01-17",
+      "lastEvent": "ufc-fight-night-january-16-2027",
+      "upcoming": true
     },
     "belal-muhammad": {
       "lastEventDate": "2026-06-07",
@@ -5834,8 +6090,8 @@
       "upcoming": false
     },
     "shiyunia-tafua": {
-      "lastEventDate": "2026-06-07",
-      "lastEvent": "ufc-fight-night-june-06-2026",
+      "lastEventDate": "2026-12-13",
+      "lastEvent": "ufc-335",
       "upcoming": false
     },
     "matt-schnell": {
@@ -5844,13 +6100,13 @@
       "upcoming": false
     },
     "john-yannis": {
-      "lastEventDate": "2026-06-07",
-      "lastEvent": "ufc-fight-night-june-06-2026",
+      "lastEventDate": "2026-12-13",
+      "lastEvent": "ufc-335",
       "upcoming": false
     },
     "bruno-silva": {
-      "lastEventDate": "2026-06-07",
-      "lastEvent": "ufc-fight-night-june-06-2026",
+      "lastEventDate": "2026-12-05",
+      "lastEvent": "ufc-fight-night-december-05-2026",
       "upcoming": false
     },
     "jordan-leavitt": {
@@ -5874,8 +6130,8 @@
       "upcoming": false
     },
     "sergei-pavlovich": {
-      "lastEventDate": "2026-05-30",
-      "lastEvent": "ufc-fight-night-may-30-2026",
+      "lastEventDate": "2026-12-13",
+      "lastEvent": "ufc-335",
       "upcoming": false
     },
     "cameron-smotherman": {
@@ -5894,13 +6150,13 @@
       "upcoming": false
     },
     "cody-haddon": {
-      "lastEventDate": "2026-05-30",
-      "lastEvent": "ufc-fight-night-may-30-2026",
+      "lastEventDate": "2026-12-13",
+      "lastEvent": "ufc-335",
       "upcoming": false
     },
     "angela-hill": {
-      "lastEventDate": "2026-05-30",
-      "lastEvent": "ufc-fight-night-may-30-2026",
+      "lastEventDate": "2026-12-13",
+      "lastEvent": "ufc-335",
       "upcoming": false
     },
     "zhu-kangjie": {
@@ -5924,13 +6180,13 @@
       "upcoming": false
     },
     "melquizael-costa": {
-      "lastEventDate": "2026-05-17",
-      "lastEvent": "ufc-fight-night-may-16-2026",
+      "lastEventDate": "2026-11-15",
+      "lastEvent": "ufc-334",
       "upcoming": false
     },
     "daniel-santos": {
-      "lastEventDate": "2026-05-17",
-      "lastEvent": "ufc-fight-night-may-16-2026",
+      "lastEventDate": "2026-10-24",
+      "lastEvent": "ufc-333",
       "upcoming": false
     },
     "benardo-sopaj": {
@@ -5964,8 +6220,8 @@
       "upcoming": false
     },
     "jacqueline-cavalcanti": {
-      "lastEventDate": "2026-05-17",
-      "lastEvent": "ufc-fight-night-may-16-2026",
+      "lastEventDate": "2026-12-13",
+      "lastEvent": "ufc-335",
       "upcoming": false
     },
     "dzhonatan-pirs-1": {
@@ -5994,8 +6250,8 @@
       "upcoming": false
     },
     "nicolle-caliari": {
-      "lastEventDate": "2026-05-17",
-      "lastEvent": "ufc-fight-night-may-16-2026",
+      "lastEventDate": "2026-10-24",
+      "lastEvent": "ufc-333",
       "upcoming": false
     },
     "khamzat-chimaev": {
@@ -6004,9 +6260,9 @@
       "upcoming": false
     },
     "sean-strickland": {
-      "lastEventDate": "2026-05-10",
-      "lastEvent": "ufc-328",
-      "upcoming": false
+      "lastEventDate": "2027-02-21",
+      "lastEvent": "ufc-337",
+      "upcoming": true
     },
     "tatsuro-taira": {
       "lastEventDate": "2026-05-10",
@@ -6019,24 +6275,24 @@
       "upcoming": false
     },
     "yaroslav-amosov": {
-      "lastEventDate": "2026-05-10",
-      "lastEvent": "ufc-328",
+      "lastEventDate": "2026-12-05",
+      "lastEvent": "ufc-fight-night-december-05-2026",
       "upcoming": false
     },
     "jared-gordon": {
-      "lastEventDate": "2026-05-10",
-      "lastEvent": "ufc-328",
+      "lastEventDate": "2026-12-13",
+      "lastEvent": "ufc-335",
       "upcoming": false
     },
     "marco-tulio": {
-      "lastEventDate": "2026-05-10",
-      "lastEvent": "ufc-328",
+      "lastEventDate": "2026-12-05",
+      "lastEvent": "ufc-fight-night-december-05-2026",
       "upcoming": false
     },
     "pat-sabatini": {
-      "lastEventDate": "2026-05-10",
-      "lastEvent": "ufc-328",
-      "upcoming": false
+      "lastEventDate": "2027-01-24",
+      "lastEvent": "ufc-fight-night-january-23-2027",
+      "upcoming": true
     },
     "william-gomis": {
       "lastEventDate": "2026-05-10",
@@ -6059,9 +6315,9 @@
       "upcoming": false
     },
     "carlos-prates": {
-      "lastEventDate": "2026-05-02",
-      "lastEvent": "ufc-fight-night-may-02-2026",
-      "upcoming": false
+      "lastEventDate": "2027-01-31",
+      "lastEvent": "ufc-336",
+      "upcoming": true
     },
     "beneil-dariush": {
       "lastEventDate": "2026-05-02",
@@ -6079,13 +6335,13 @@
       "upcoming": false
     },
     "jacob-malkoun": {
-      "lastEventDate": "2026-05-02",
-      "lastEvent": "ufc-fight-night-may-02-2026",
+      "lastEventDate": "2026-10-24",
+      "lastEvent": "ufc-333",
       "upcoming": false
     },
     "colby-thicknesse": {
-      "lastEventDate": "2026-05-02",
-      "lastEvent": "ufc-fight-night-may-02-2026",
+      "lastEventDate": "2026-10-24",
+      "lastEvent": "ufc-333",
       "upcoming": false
     },
     "vince-morales": {
@@ -6094,14 +6350,14 @@
       "upcoming": false
     },
     "benjamin-johnston": {
-      "lastEventDate": "2026-05-02",
-      "lastEvent": "ufc-fight-night-may-02-2026",
-      "upcoming": false
+      "lastEventDate": "2027-02-07",
+      "lastEvent": "ufc-fight-night-february-06-2027",
+      "upcoming": true
     },
     "jonathan-micallef": {
-      "lastEventDate": "2026-05-02",
-      "lastEvent": "ufc-fight-night-may-02-2026",
-      "upcoming": false
+      "lastEventDate": "2027-02-07",
+      "lastEvent": "ufc-fight-night-february-06-2027",
+      "upcoming": true
     },
     "themba-gorimbo": {
       "lastEventDate": "2026-05-02",
@@ -6109,13 +6365,13 @@
       "upcoming": false
     },
     "dom-mar-fan": {
-      "lastEventDate": "2026-05-02",
-      "lastEvent": "ufc-fight-night-may-02-2026",
+      "lastEventDate": "2026-11-21",
+      "lastEvent": "ufc-fight-night-november-21-2026",
       "upcoming": false
     },
     "kody-steele": {
-      "lastEventDate": "2026-05-02",
-      "lastEvent": "ufc-fight-night-may-02-2026",
+      "lastEventDate": "2026-10-24",
+      "lastEvent": "ufc-333",
       "upcoming": false
     },
     "youssef-zalal": {
@@ -6144,13 +6400,13 @@
       "upcoming": false
     },
     "michelle-montague": {
-      "lastEventDate": "2026-04-26",
-      "lastEvent": "ufc-fight-night-april-25-2026",
+      "lastEventDate": "2026-12-13",
+      "lastEvent": "ufc-335",
       "upcoming": false
     },
     "jafel-filho": {
-      "lastEventDate": "2026-04-26",
-      "lastEvent": "ufc-fight-night-april-25-2026",
+      "lastEventDate": "2026-12-05",
+      "lastEvent": "ufc-fight-night-december-05-2026",
       "upcoming": false
     },
     "max-griffin": {
@@ -6169,8 +6425,8 @@
       "upcoming": false
     },
     "kyler-phillips": {
-      "lastEventDate": "2026-04-19",
-      "lastEvent": "ufc-fight-night-april-18-2026",
+      "lastEventDate": "2026-12-13",
+      "lastEvent": "ufc-335",
       "upcoming": false
     },
     "thiago-moises": {
@@ -6179,9 +6435,9 @@
       "upcoming": false
     },
     "gokhan-saricam": {
-      "lastEventDate": "2026-04-19",
-      "lastEvent": "ufc-fight-night-april-18-2026",
-      "upcoming": false
+      "lastEventDate": "2027-01-17",
+      "lastEvent": "ufc-fight-night-january-16-2027",
+      "upcoming": true
     },
     "jamie-siraj": {
       "lastEventDate": "2026-04-19",
@@ -6209,8 +6465,8 @@
       "upcoming": false
     },
     "ethyn-ewing": {
-      "lastEventDate": "2026-04-05",
-      "lastEvent": "ufc-fight-night-april-04-2026",
+      "lastEventDate": "2026-12-13",
+      "lastEvent": "ufc-335",
       "upcoming": false
     },
     "rafael-estevam": {
@@ -6219,9 +6475,9 @@
       "upcoming": false
     },
     "manolo-zecchini": {
-      "lastEventDate": "2026-04-05",
-      "lastEvent": "ufc-fight-night-april-04-2026",
-      "upcoming": false
+      "lastEventDate": "2027-02-14",
+      "lastEvent": "ufc-fight-night-february-13-2027",
+      "upcoming": true
     },
     "robert-ruchala": {
       "lastEventDate": "2026-04-05",
@@ -6234,24 +6490,24 @@
       "upcoming": false
     },
     "dakota-hope": {
-      "lastEventDate": "2026-04-05",
-      "lastEvent": "ufc-fight-night-april-04-2026",
+      "lastEventDate": "2026-11-01",
+      "lastEvent": "ufc-fight-night-october-31-2026",
       "upcoming": false
     },
     "israel-adesanya": {
-      "lastEventDate": "2026-03-29",
-      "lastEvent": "ufc-fight-night-march-28-2026",
+      "lastEventDate": "2026-12-05",
+      "lastEvent": "ufc-fight-night-december-05-2026",
       "upcoming": false
     },
     "joe-pyfer": {
-      "lastEventDate": "2026-03-29",
-      "lastEvent": "ufc-fight-night-march-28-2026",
-      "upcoming": false
+      "lastEventDate": "2027-02-14",
+      "lastEvent": "ufc-fight-night-february-13-2027",
+      "upcoming": true
     },
     "maycee-barber": {
-      "lastEventDate": "2026-03-29",
-      "lastEvent": "ufc-fight-night-march-28-2026",
-      "upcoming": false
+      "lastEventDate": "2027-02-21",
+      "lastEvent": "ufc-337",
+      "upcoming": true
     },
     "michael-chiesa": {
       "lastEventDate": "2026-03-29",
@@ -6259,9 +6515,9 @@
       "upcoming": false
     },
     "lance-gibson-jr": {
-      "lastEventDate": "2026-03-29",
-      "lastEvent": "ufc-fight-night-march-28-2026",
-      "upcoming": false
+      "lastEventDate": "2027-01-31",
+      "lastEvent": "ufc-336",
+      "upcoming": true
     },
     "bruna-brasil": {
       "lastEventDate": "2026-03-29",
@@ -6309,13 +6565,13 @@
       "upcoming": false
     },
     "chris-curtis": {
-      "lastEventDate": "2026-03-15",
-      "lastEvent": "ufc-fight-night-march-14-2026",
-      "upcoming": false
+      "lastEventDate": "2027-01-17",
+      "lastEvent": "ufc-fight-night-january-16-2027",
+      "upcoming": true
     },
     "bolaji-oki": {
-      "lastEventDate": "2026-03-15",
-      "lastEvent": "ufc-fight-night-march-14-2026",
+      "lastEventDate": "2026-10-24",
+      "lastEvent": "ufc-333",
       "upcoming": false
     },
     "brad-tavares": {
@@ -6339,29 +6595,29 @@
       "upcoming": false
     },
     "hecher-sosa": {
-      "lastEventDate": "2026-03-15",
-      "lastEvent": "ufc-fight-night-march-14-2026",
+      "lastEventDate": "2026-12-05",
+      "lastEvent": "ufc-fight-night-december-05-2026",
       "upcoming": false
     },
     "samu-hiyusu": {
-      "lastEventDate": "2026-03-15",
-      "lastEvent": "ufc-fight-night-march-14-2026",
-      "upcoming": false
+      "lastEventDate": "2027-01-17",
+      "lastEvent": "ufc-fight-night-january-16-2027",
+      "upcoming": true
     },
     "charles-oliveira": {
-      "lastEventDate": "2026-03-08",
-      "lastEvent": "ufc-326",
+      "lastEventDate": "2026-12-13",
+      "lastEvent": "ufc-335",
       "upcoming": false
     },
     "rob-font": {
-      "lastEventDate": "2026-03-08",
-      "lastEvent": "ufc-326",
-      "upcoming": false
+      "lastEventDate": "2027-02-21",
+      "lastEvent": "ufc-337",
+      "upcoming": true
     },
     "michael-johnson": {
-      "lastEventDate": "2026-03-08",
-      "lastEvent": "ufc-326",
-      "upcoming": false
+      "lastEventDate": "2027-01-31",
+      "lastEvent": "ufc-336",
+      "upcoming": true
     },
     "ricky-turcios": {
       "lastEventDate": "2026-03-08",
@@ -6424,9 +6680,9 @@
       "upcoming": false
     },
     "geoff-neal": {
-      "lastEventDate": "2026-02-22",
-      "lastEvent": "ufc-fight-night-february-21-2026",
-      "upcoming": false
+      "lastEventDate": "2027-01-17",
+      "lastEvent": "ufc-fight-night-january-16-2027",
+      "upcoming": true
     },
     "ante-delija": {
       "lastEventDate": "2026-02-22",
@@ -6434,8 +6690,8 @@
       "upcoming": false
     },
     "ode-osbourne": {
-      "lastEventDate": "2026-02-22",
-      "lastEvent": "ufc-fight-night-february-21-2026",
+      "lastEventDate": "2026-11-01",
+      "lastEvent": "ufc-fight-night-october-31-2026",
       "upcoming": false
     },
     "alibi-idiris": {
@@ -6524,9 +6780,9 @@
       "upcoming": false
     },
     "cezary-oleksiejczuk": {
-      "lastEventDate": "2025-12-14",
-      "lastEvent": "ufc-fight-night-december-13-2025",
-      "upcoming": false
+      "lastEventDate": "2027-02-14",
+      "lastEvent": "ufc-fight-night-february-13-2027",
+      "upcoming": true
     },
     "isaac-thomson": {
       "lastEventDate": "2025-12-14",
@@ -6549,8 +6805,8 @@
       "upcoming": false
     },
     "mairon-santos-alves": {
-      "lastEventDate": "2025-12-07",
-      "lastEvent": "ufc-323",
+      "lastEventDate": "2026-12-05",
+      "lastEvent": "ufc-fight-night-december-05-2026",
       "upcoming": false
     },
     "volkan-oezdemir": {
@@ -6579,9 +6835,9 @@
       "upcoming": false
     },
     "ryan-loder": {
-      "lastEventDate": "2025-11-22",
-      "lastEvent": "ufc-fight-night-november-22-2025",
-      "upcoming": false
+      "lastEventDate": "2027-02-14",
+      "lastEvent": "ufc-fight-night-february-13-2027",
+      "upcoming": true
     },
     "marek-bujlo": {
       "lastEventDate": "2025-11-22",
@@ -6599,9 +6855,9 @@
       "upcoming": false
     },
     "michael-morales": {
-      "lastEventDate": "2025-11-16",
-      "lastEvent": "ufc-322",
-      "upcoming": false
+      "lastEventDate": "2027-01-31",
+      "lastEvent": "ufc-336",
+      "upcoming": true
     },
     "leon-edwards": {
       "lastEventDate": "2025-11-16",
@@ -6724,9 +6980,9 @@
       "upcoming": false
     },
     "karolina-kowalkiewicz": {
-      "lastEventDate": "2025-10-11",
-      "lastEvent": "ufc-fight-night-october-11-2025",
-      "upcoming": false
+      "lastEventDate": "2027-01-17",
+      "lastEvent": "ufc-fight-night-january-16-2027",
+      "upcoming": true
     },
     "liana-dzhodzhua-1": {
       "lastEventDate": "2025-10-11",
@@ -6749,8 +7005,8 @@
       "upcoming": false
     },
     "chris-gutierrez": {
-      "lastEventDate": "2025-10-05",
-      "lastEvent": "ufc-320",
+      "lastEventDate": "2026-12-13",
+      "lastEvent": "ufc-335",
       "upcoming": false
     },
     "austin-vanderford": {
@@ -6769,14 +7025,14 @@
       "upcoming": false
     },
     "jim-crute": {
-      "lastEventDate": "2025-09-28",
-      "lastEvent": "ufc-fight-night-september-27-2025",
-      "upcoming": false
+      "lastEventDate": "2027-02-07",
+      "lastEvent": "ufc-fight-night-february-06-2027",
+      "upcoming": true
     },
     "ramon-taveras": {
-      "lastEventDate": "2025-09-28",
-      "lastEvent": "ufc-fight-night-september-27-2025",
-      "upcoming": false
+      "lastEventDate": "2027-01-24",
+      "lastEvent": "ufc-fight-night-january-23-2027",
+      "upcoming": true
     },
     "charlie-campbell": {
       "lastEventDate": "2025-09-28",
@@ -6814,9 +7070,9 @@
       "upcoming": false
     },
     "nassourdine-imavov": {
-      "lastEventDate": "2025-09-06",
-      "lastEvent": "ufc-fight-night-september-06-2025",
-      "upcoming": false
+      "lastEventDate": "2027-02-21",
+      "lastEvent": "ufc-337",
+      "upcoming": true
     },
     "paul-craig": {
       "lastEventDate": "2025-09-06",
@@ -6864,8 +7120,8 @@
       "upcoming": false
     },
     "uran-satybaldiev": {
-      "lastEventDate": "2025-08-23",
-      "lastEvent": "ufc-fight-night-august-23-2025",
+      "lastEventDate": "2026-12-05",
+      "lastEvent": "ufc-fight-night-december-05-2026",
       "upcoming": false
     },
     "ming-shi": {
@@ -6879,19 +7135,19 @@
       "upcoming": false
     },
     "jessica-andrade": {
-      "lastEventDate": "2025-08-17",
-      "lastEvent": "ufc-319",
-      "upcoming": false
+      "lastEventDate": "2027-02-21",
+      "lastEvent": "ufc-337",
+      "upcoming": true
     },
     "iasmin-lucindo": {
-      "lastEventDate": "2025-08-09",
-      "lastEvent": "ufc-fight-night-august-09-2025",
+      "lastEventDate": "2026-10-24",
+      "lastEvent": "ufc-333",
       "upcoming": false
     },
     "toshiomi-kazama": {
-      "lastEventDate": "2025-08-09",
-      "lastEvent": "ufc-fight-night-august-09-2025",
-      "upcoming": false
+      "lastEventDate": "2027-01-17",
+      "lastEvent": "ufc-fight-night-january-16-2027",
+      "upcoming": true
     },
     "julija-stoliarenko": {
       "lastEventDate": "2025-08-09",
@@ -6944,8 +7200,8 @@
       "upcoming": false
     },
     "islam-dulatov": {
-      "lastEventDate": "2025-07-20",
-      "lastEvent": "ufc-318",
+      "lastEventDate": "2026-12-05",
+      "lastEvent": "ufc-fight-night-december-05-2026",
       "upcoming": false
     },
     "marcin-prachnio": {
@@ -6989,8 +7245,8 @@
       "upcoming": false
     },
     "nikolas-motta": {
-      "lastEventDate": "2025-06-21",
-      "lastEvent": "ufc-fight-night-june-21-2025",
+      "lastEventDate": "2026-11-21",
+      "lastEvent": "ufc-fight-night-november-21-2026",
       "upcoming": false
     },
     "mohammed-usman": {
@@ -7084,9 +7340,9 @@
       "upcoming": false
     },
     "serhiy-sidey": {
-      "lastEventDate": "2025-05-04",
-      "lastEvent": "ufc-fight-night-may-03-2025",
-      "upcoming": false
+      "lastEventDate": "2027-01-31",
+      "lastEvent": "ufc-336",
+      "upcoming": true
     },
     "miesha-tate": {
       "lastEventDate": "2025-05-04",
@@ -7119,8 +7375,8 @@
       "upcoming": false
     },
     "evan-elder": {
-      "lastEventDate": "2025-04-27",
-      "lastEvent": "ufc-fight-night-april-26-2025",
+      "lastEventDate": "2026-11-15",
+      "lastEvent": "ufc-334",
       "upcoming": false
     },
     "cameron-saaiman": {
@@ -7134,9 +7390,9 @@
       "upcoming": false
     },
     "yair-rodriguez": {
-      "lastEventDate": "2025-04-13",
-      "lastEvent": "ufc-314",
-      "upcoming": false
+      "lastEventDate": "2027-01-17",
+      "lastEvent": "ufc-fight-night-january-16-2027",
+      "upcoming": true
     },
     "cortavious-romious": {
       "lastEventDate": "2025-04-06",
@@ -7229,14 +7485,14 @@
       "upcoming": false
     },
     "carlos-vera": {
-      "lastEventDate": "2025-03-15",
-      "lastEvent": "ufc-fight-night-march-15-2025",
-      "upcoming": false
+      "lastEventDate": "2027-02-14",
+      "lastEvent": "ufc-fight-night-february-13-2027",
+      "upcoming": true
     },
     "josiane-nunes": {
-      "lastEventDate": "2025-03-15",
-      "lastEvent": "ufc-fight-night-march-15-2025",
-      "upcoming": false
+      "lastEventDate": "2027-02-07",
+      "lastEvent": "ufc-fight-night-february-06-2027",
+      "upcoming": true
     },
     "karlos-olberg-4": {
       "lastEventDate": "2025-03-09",
@@ -7269,8 +7525,8 @@
       "upcoming": false
     },
     "gabriel-santos": {
-      "lastEventDate": "2025-02-09",
-      "lastEvent": "ufc-312",
+      "lastEventDate": "2026-12-05",
+      "lastEvent": "ufc-fight-night-december-05-2026",
       "upcoming": false
     },
     "kevin-jousset": {
@@ -7439,9 +7695,9 @@
       "upcoming": false
     },
     "mickey-gall": {
-      "lastEventDate": "2024-11-17",
-      "lastEvent": "ufc-309",
-      "upcoming": false
+      "lastEventDate": "2027-02-21",
+      "lastEvent": "ufc-337",
+      "upcoming": true
     },
     "bassil-hafez": {
       "lastEventDate": "2024-11-17",
@@ -7776,6 +8032,181 @@
     "alex-caceres": {
       "lastEventDate": "2024-05-11",
       "lastEvent": "ufc-fight-night-may-11-2024",
+      "upcoming": false
+    },
+    "christopher-ewert": {
+      "lastEventDate": "2026-12-13",
+      "lastEvent": "ufc-335",
+      "upcoming": false
+    },
+    "quentin-pasley": {
+      "lastEventDate": "2026-12-13",
+      "lastEvent": "ufc-335",
+      "upcoming": false
+    },
+    "roque-conceicao": {
+      "lastEventDate": "2026-12-13",
+      "lastEvent": "ufc-335",
+      "upcoming": false
+    },
+    "piero-guaylupo": {
+      "lastEventDate": "2027-01-17",
+      "lastEvent": "ufc-fight-night-january-16-2027",
+      "upcoming": true
+    },
+    "damian-piwowarczyk": {
+      "lastEventDate": "2027-01-24",
+      "lastEvent": "ufc-fight-night-january-23-2027",
+      "upcoming": true
+    },
+    "trent-miller": {
+      "lastEventDate": "2027-01-24",
+      "lastEvent": "ufc-fight-night-january-23-2027",
+      "upcoming": true
+    },
+    "roman-puga": {
+      "lastEventDate": "2027-01-24",
+      "lastEvent": "ufc-fight-night-january-23-2027",
+      "upcoming": true
+    },
+    "ramiro-jimenez": {
+      "lastEventDate": "2027-01-24",
+      "lastEvent": "ufc-fight-night-january-23-2027",
+      "upcoming": true
+    },
+    "christopher-alvidrez": {
+      "lastEventDate": "2027-01-24",
+      "lastEvent": "ufc-fight-night-january-23-2027",
+      "upcoming": true
+    },
+    "smilla-sundell": {
+      "lastEventDate": "2027-01-24",
+      "lastEvent": "ufc-fight-night-january-23-2027",
+      "upcoming": true
+    },
+    "louis-lee-scott": {
+      "lastEventDate": "2027-01-31",
+      "lastEvent": "ufc-336",
+      "upcoming": true
+    },
+    "sean-clancy-jr": {
+      "lastEventDate": "2027-01-31",
+      "lastEvent": "ufc-336",
+      "upcoming": true
+    },
+    "preston-la-grange": {
+      "lastEventDate": "2027-02-07",
+      "lastEvent": "ufc-fight-night-february-06-2027",
+      "upcoming": true
+    },
+    "taner-trembley": {
+      "lastEventDate": "2027-02-14",
+      "lastEvent": "ufc-fight-night-february-13-2027",
+      "upcoming": true
+    },
+    "jorge-masvidal": {
+      "lastEventDate": "2027-02-21",
+      "lastEvent": "ufc-337",
+      "upcoming": true
+    },
+    "mike-perry": {
+      "lastEventDate": "2027-02-21",
+      "lastEvent": "ufc-337",
+      "upcoming": true
+    },
+    "adam-livingston": {
+      "lastEventDate": "2027-02-21",
+      "lastEvent": "ufc-337",
+      "upcoming": true
+    },
+    "akbar-abdullaev": {
+      "lastEventDate": "2026-12-05",
+      "lastEvent": "ufc-fight-night-december-05-2026",
+      "upcoming": false
+    },
+    "ivan-gnizditskiy": {
+      "lastEventDate": "2026-12-05",
+      "lastEvent": "ufc-fight-night-december-05-2026",
+      "upcoming": false
+    },
+    "modestino-rodrigues": {
+      "lastEventDate": "2026-12-05",
+      "lastEvent": "ufc-fight-night-december-05-2026",
+      "upcoming": false
+    },
+    "junyong-park": {
+      "lastEventDate": "2026-12-05",
+      "lastEvent": "ufc-fight-night-december-05-2026",
+      "upcoming": false
+    },
+    "anvarbek-daniyalbekov": {
+      "lastEventDate": "2026-12-05",
+      "lastEvent": "ufc-fight-night-december-05-2026",
+      "upcoming": false
+    },
+    "alik-lorenz": {
+      "lastEventDate": "2026-11-21",
+      "lastEvent": "ufc-fight-night-november-21-2026",
+      "upcoming": false
+    },
+    "shoaib-yousaf": {
+      "lastEventDate": "2026-11-21",
+      "lastEvent": "ufc-fight-night-november-21-2026",
+      "upcoming": false
+    },
+    "john-mitchell": {
+      "lastEventDate": "2026-11-21",
+      "lastEvent": "ufc-fight-night-november-21-2026",
+      "upcoming": false
+    },
+    "samuel-sanches": {
+      "lastEventDate": "2026-11-15",
+      "lastEvent": "ufc-334",
+      "upcoming": false
+    },
+    "marcos-degli": {
+      "lastEventDate": "2026-11-08",
+      "lastEvent": "ufc-fight-night-november-07-2026",
+      "upcoming": false
+    },
+    "carlos-calderon": {
+      "lastEventDate": "2026-11-08",
+      "lastEvent": "ufc-fight-night-november-07-2026",
+      "upcoming": false
+    },
+    "jose-souza": {
+      "lastEventDate": "2026-11-08",
+      "lastEvent": "ufc-fight-night-november-07-2026",
+      "upcoming": false
+    },
+    "cam-rowston": {
+      "lastEventDate": "2026-10-24",
+      "lastEvent": "ufc-333",
+      "upcoming": false
+    },
+    "asaf-chopurov": {
+      "lastEventDate": "2026-10-24",
+      "lastEvent": "ufc-333",
+      "upcoming": false
+    },
+    "timmy-cuamba": {
+      "lastEventDate": "2026-10-18",
+      "lastEvent": "ufc-fight-night-october-17-2026",
+      "upcoming": false
+    },
+    "nick-galanti": {
+      "lastEventDate": "2026-10-18",
+      "lastEvent": "ufc-fight-night-october-17-2026",
+      "upcoming": false
+    },
+    "joel-faglier": {
+      "lastEventDate": "2026-10-18",
+      "lastEvent": "ufc-fight-night-october-17-2026",
+      "upcoming": false
+    },
+    "mackenzie-stiller": {
+      "lastEventDate": "2026-10-18",
+      "lastEvent": "ufc-fight-night-october-17-2026",
       "upcoming": false
     }
   }

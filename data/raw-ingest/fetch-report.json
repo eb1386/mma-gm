@@ -1,6 +1,6 @@
 {
-  "startedAt": "2026-10-01T20:46:11.545Z",
-  "finishedAt": "2026-10-01T21:30:13.732Z",
+  "startedAt": "2026-12-17T20:16:07.338Z",
+  "finishedAt": "2026-12-17T20:59:39.850Z",
   "crawlDelayMs": 15000,
   "robotsCompliance": {
     "crawlDelayHonored": true,
@@ -8,12 +8,12 @@
     "note": "ufc.com robots.txt disallows /athletes/all?* so the full historical directory is not crawled. Roster membership comes from /rankings only."
   },
   "requests": {
-    "network": 177,
+    "network": 175,
     "cache": 0,
     "failed": 0,
     "disallowed": 0
   },
-  "athleteCount": 186,
+  "athleteCount": 874,
   "gapCount": 0,
   "gaps": []
 }

@@ -167,6 +167,10 @@ const COUNTRY_SPELLING: Record<string, string> = {
   'Bosnia &amp; Herzegovina': 'Bosnia and Herzegovina',
   USA: 'United States',
   UK: 'United Kingdom',
+  // A few profiles end the place of birth with a region instead of the country.
+  'Rio de Janeiro': 'Brazil',
+  Connecticut: 'United States',
+  Osh: 'Kyrgyzstan',
 };
 
 export function canonicalCountry(name: string): string {

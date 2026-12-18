@@ -29,6 +29,10 @@ const arg = (name, fallback) => {
 const MAX_PAGES = Number(arg('pages', 14));
 const SINCE = arg('since', '2024-07-01');
 const MAX_ATHLETES = Number(arg('max-athletes', 900));
+// --refresh re-reads every profile already in the store as well, so records, ages, gyms and status
+// catch up with fights since the last crawl. Without it only newly discovered fighters are fetched.
+const REFRESH = process.argv.includes('--refresh');
+const FRESH_MS = 6 * 24 * 3600 * 1000;
 
 function log(msg) {
   console.log(`[${new Date().toISOString().slice(11, 19)}] ${msg}`);
@@ -97,6 +101,18 @@ async function main() {
   const gaps = store.gaps || [];
   const todo = Object.entries(discovery.athletes)
     .filter(([slug]) => !athletes[slug])
+    .concat(
+      REFRESH
+        ? Object.entries(athletes)
+            // A profile the ranked crawl has just read is already current.
+            .filter(([, a]) => !a.fetchedAt || Date.now() - Date.parse(a.fetchedAt) > FRESH_MS)
+            .map(([slug, a]) => {
+              const seen = discovery.athletes[slug];
+              const lastEventDate = seen?.lastEventDate && (!a.lastEventDate || seen.lastEventDate > a.lastEventDate) ? seen.lastEventDate : (a.lastEventDate ?? null);
+              return [slug, { lastEventDate, lastEvent: seen?.lastEvent ?? a.discoveredFrom ?? null }];
+            })
+        : []
+    )
     .sort((a, b) => ((a[1].lastEventDate ?? '') < (b[1].lastEventDate ?? '') ? 1 : -1))
     .slice(0, MAX_ATHLETES);
   log(`discovered ${Object.keys(discovery.athletes).length} fighters, ${todo.length} profiles to fetch, about ${Math.round((todo.length * DEFAULT_DELAY_MS) / 60000)} min`);
@@ -112,13 +128,15 @@ async function main() {
     }
     const parsed = parseAthlete(res.body, slug);
     const missing = Object.entries(parsed).filter(([, v]) => v === null || v === undefined).map(([k]) => k);
+    const before = athletes[slug];
     athletes[slug] = {
       ...parsed,
-      rankingDivision: null,
-      rankingRank: null,
-      rankingName: parsed.name,
-      pfpOnly: false,
-      discoveredFrom: seen.lastEvent,
+      // A refreshed profile keeps what the ranked crawl recorded about it.
+      rankingDivision: before?.rankingDivision ?? null,
+      rankingRank: before?.rankingRank ?? null,
+      rankingName: before?.rankingName ?? parsed.name,
+      pfpOnly: before?.pfpOnly ?? false,
+      discoveredFrom: before?.discoveredFrom ?? seen.lastEvent,
       lastEventDate: seen.lastEventDate,
       sourceUrl: url,
       fetchedAt: res.fetchedAt || new Date().toISOString(),

@@ -52,6 +52,17 @@ function divisionRoster(save: SaveGame, divisionId: string): Fighter[] {
     .sort((a, b) => (a.ranking ?? 99) - (b.ranking ?? 99));
 }
 
+/**
+ * True when the matchmaker would let these two be matched on rank. A callout across more than six
+ * places is blocked as unearned, and which rank the fixture's player holds moves with every roster
+ * update, so a test that wants an ordinary opponent takes the highest ranked one within reach
+ * rather than assuming the number one contender is.
+ */
+function inReach(other: Fighter, me: Fighter): boolean {
+  if (other.ranking === null || me.ranking === null) return true;
+  return Math.abs(other.ranking - me.ranking) <= 6;
+}
+
 /** Makes a fighter unambiguously available so a test is not defeated by an unrelated block. */
 function makeAvailable(f: Fighter): Fighter {
   f.retired = false;
@@ -306,7 +317,7 @@ describe('callouts', () => {
   it('creates a persistent matchmaking record when the answer is favourable', () => {
     const f = newCareer(4301);
     const me = makeAvailable(playerOf(f.save));
-    const target = makeAvailable(divisionRoster(f.save, me.divisionId).find((x) => x.id !== me.id)!);
+    const target = makeAvailable(divisionRoster(f.save, me.divisionId).find((x) => x.id !== me.id && inReach(x, me))!);
 
     const callout = makeCallout(f.save, me.id, target.id, 'confident', new Rng(11))!;
     expect(callout).toBeTruthy();
@@ -331,7 +342,7 @@ describe('callouts', () => {
   it('produces a high priority candidate when the target accepts', () => {
     const f = newCareer(4302);
     const me = makeAvailable(playerOf(f.save));
-    const target = makeAvailable(divisionRoster(f.save, me.divisionId).find((x) => x.id !== me.id)!);
+    const target = makeAvailable(divisionRoster(f.save, me.divisionId).find((x) => x.id !== me.id && inReach(x, me))!);
 
     const interest = recordMatchupInterest(f.save, {
       source: 'callout',
@@ -352,7 +363,7 @@ describe('callouts', () => {
   it('keeps a blocked callout alive with a stated reason instead of deleting it', () => {
     const f = newCareer(4303);
     const me = makeAvailable(playerOf(f.save));
-    const target = makeAvailable(divisionRoster(f.save, me.divisionId).find((x) => x.id !== me.id)!);
+    const target = makeAvailable(divisionRoster(f.save, me.divisionId).find((x) => x.id !== me.id && inReach(x, me))!);
     const interest = recordMatchupInterest(f.save, {
       source: 'callout',
       caller: me,
@@ -382,7 +393,7 @@ describe('callouts', () => {
   it('turns an eligible interest into a real fight offer with the callout as the reason', () => {
     const f = newCareer(4304);
     const me = makeAvailable(playerOf(f.save));
-    const target = makeAvailable(divisionRoster(f.save, me.divisionId).find((x) => x.id !== me.id)!);
+    const target = makeAvailable(divisionRoster(f.save, me.divisionId).find((x) => x.id !== me.id && inReach(x, me))!);
     createEvent(f.save, addDays(f.save.date, 63));
 
     recordMatchupInterest(f.save, {
@@ -414,7 +425,7 @@ describe('callouts', () => {
   it('does not book while the caller is already fighting, and does not lose the interest', () => {
     const f = newCareer(4305);
     const me = makeAvailable(playerOf(f.save));
-    const target = makeAvailable(divisionRoster(f.save, me.divisionId).find((x) => x.id !== me.id)!);
+    const target = makeAvailable(divisionRoster(f.save, me.divisionId).find((x) => x.id !== me.id && inReach(x, me))!);
     createEvent(f.save, addDays(f.save.date, 63));
     recordMatchupInterest(f.save, {
       source: 'callout',
@@ -436,7 +447,7 @@ describe('callouts', () => {
   it('survives a save round trip', () => {
     const f = newCareer(4306);
     const me = makeAvailable(playerOf(f.save));
-    const target = makeAvailable(divisionRoster(f.save, me.divisionId).find((x) => x.id !== me.id)!);
+    const target = makeAvailable(divisionRoster(f.save, me.divisionId).find((x) => x.id !== me.id && inReach(x, me))!);
     recordMatchupInterest(f.save, {
       source: 'callout',
       caller: me,
@@ -462,7 +473,7 @@ describe('rivalries', () => {
   it('pulls the matchmaker toward a heated rival with no callout at all', () => {
     const f = newCareer(4401);
     const me = makeAvailable(playerOf(f.save));
-    const rival = makeAvailable(divisionRoster(f.save, me.divisionId).find((x) => x.id !== me.id)!);
+    const rival = makeAvailable(divisionRoster(f.save, me.divisionId).find((x) => x.id !== me.id && inReach(x, me))!);
     const neutral = makeAvailable(divisionRoster(f.save, me.divisionId).find((x) => x.id !== me.id && x.id !== rival.id)!);
 
     expect(matchupPull(f.save, me.id, rival.id).pull).toBe(0);
@@ -474,7 +485,7 @@ describe('rivalries', () => {
   it('pushes the matchmaker away from a training partner', () => {
     const f = newCareer(4402);
     const me = makeAvailable(playerOf(f.save));
-    const teammate = makeAvailable(divisionRoster(f.save, me.divisionId).find((x) => x.id !== me.id)!);
+    const teammate = makeAvailable(divisionRoster(f.save, me.divisionId).find((x) => x.id !== me.id && inReach(x, me))!);
     applyRelationship(f.save, me.id, teammate.id, { teammateBond: 80, friendship: 60 }, 'teammate', 'Same gym.');
     expect(matchupPull(f.save, me.id, teammate.id).pull).toBeLessThan(0);
   });
@@ -482,7 +493,7 @@ describe('rivalries', () => {
   it('survives export, import and migration with its history intact', () => {
     const f = newCareer(4403);
     const me = playerOf(f.save);
-    const rival = divisionRoster(f.save, me.divisionId).find((x) => x.id !== me.id)!;
+    const rival = divisionRoster(f.save, me.divisionId).find((x) => x.id !== me.id && inReach(x, me))!;
     applyRelationship(f.save, me.id, rival.id, { rivalry: 55, publicHostility: 40 }, 'callout', 'He called me out.');
 
     const exported = JSON.stringify({ format: 'mma-gm-save', schemaVersion: f.save.schemaVersion, save: f.save });
@@ -499,7 +510,7 @@ describe('rivalries', () => {
   it('records a completed fight in the rivalry history', async () => {
     const f = newCareer(4404);
     const me = playerOf(f.save);
-    const rival = divisionRoster(f.save, me.divisionId).find((x) => x.id !== me.id)!;
+    const rival = divisionRoster(f.save, me.divisionId).find((x) => x.id !== me.id && inReach(x, me))!;
     applyRelationship(f.save, me.id, rival.id, { rivalry: 50 }, 'callout', 'Called out.');
 
     const { recordFightBetween } = await importRelationships();
@@ -546,7 +557,7 @@ describe('changing weight class', () => {
     const f = newCareer(4502);
     const me = makeAvailable(playerOf(f.save));
     const from = me.divisionId;
-    const opponent = makeAvailable(divisionRoster(f.save, from).find((x) => x.id !== me.id)!);
+    const opponent = makeAvailable(divisionRoster(f.save, from).find((x) => x.id !== me.id && inReach(x, me))!);
     const event = createEvent(f.save, addDays(f.save.date, 70));
 
     const offer = createFightOffer(f.save, me, opponent, event, new Rng(3), {
@@ -574,7 +585,7 @@ describe('changing weight class', () => {
     const f = newCareer(4503);
     const me = makeAvailable(playerOf(f.save));
     const from = me.divisionId;
-    const oldOpponent = makeAvailable(divisionRoster(f.save, from).find((x) => x.id !== me.id)!);
+    const oldOpponent = makeAvailable(divisionRoster(f.save, from).find((x) => x.id !== me.id && inReach(x, me))!);
     const event = createEvent(f.save, addDays(f.save.date, 70));
 
     const target = Object.values(DIVISION_BY_ID).find(
@@ -918,7 +929,7 @@ describe('matchmaking quality', () => {
     expect(withoutInterest).not.toBeNull();
 
     // Pick somebody the matchmaker did not choose, and create a strong interest in them.
-    const wanted = roster.find((x) => x.id !== withoutInterest!.opponent.id)!;
+    const wanted = roster.find((x) => x.id !== withoutInterest!.opponent.id && inReach(x, me))!;
     recordMatchupInterest(f.save, {
       source: 'callout',
       caller: me,
@@ -985,7 +996,7 @@ describe('migrating an existing save', () => {
   it('revives an answered callout as a live matchmaking record', () => {
     const f = newCareer(4803);
     const me = makeAvailable(playerOf(f.save));
-    const target = makeAvailable(divisionRoster(f.save, me.divisionId).find((x) => x.id !== me.id)!);
+    const target = makeAvailable(divisionRoster(f.save, me.divisionId).find((x) => x.id !== me.id && inReach(x, me))!);
 
     const legacy = JSON.parse(JSON.stringify(f.save)) as SaveGame;
     legacy.schemaVersion = 11;
@@ -1018,7 +1029,7 @@ describe('migrating an existing save', () => {
   it('keeps rivalry state through the migration', () => {
     const f = newCareer(4804);
     const me = playerOf(f.save);
-    const rival = divisionRoster(f.save, me.divisionId).find((x) => x.id !== me.id)!;
+    const rival = divisionRoster(f.save, me.divisionId).find((x) => x.id !== me.id && inReach(x, me))!;
     applyRelationship(f.save, me.id, rival.id, { rivalry: 70, resentment: 50 }, 'insult', 'Heated.');
     const key = [me.id, rival.id].sort().join('|');
 
@@ -1092,7 +1103,7 @@ describe('the systems running together over time', () => {
   it('keeps evaluated interests consistent with the world', () => {
     const f = newCareer(4902);
     const me = makeAvailable(playerOf(f.save));
-    const target = makeAvailable(divisionRoster(f.save, me.divisionId).find((x) => x.id !== me.id)!);
+    const target = makeAvailable(divisionRoster(f.save, me.divisionId).find((x) => x.id !== me.id && inReach(x, me))!);
     recordMatchupInterest(f.save, {
       source: 'rivalry',
       caller: me,
@@ -1203,7 +1214,7 @@ describe('being out of contract', () => {
   it('blocks every offer, which is why it has to be stated plainly', () => {
     const f = newCareer(5201);
     const me = makeAvailable(playerOf(f.save));
-    const opponent = makeAvailable(divisionRoster(f.save, me.divisionId).find((x) => x.id !== me.id)!);
+    const opponent = makeAvailable(divisionRoster(f.save, me.divisionId).find((x) => x.id !== me.id && inReach(x, me))!);
     const event = createEvent(f.save, addDays(f.save.date, 70));
 
     const contract = f.save.contracts[me.contractId!];
@@ -1230,7 +1241,7 @@ describe('being out of contract', () => {
   it('signing a new deal makes the fighter bookable again', () => {
     const f = newCareer(5202);
     const me = makeAvailable(playerOf(f.save));
-    const opponent = makeAvailable(divisionRoster(f.save, me.divisionId).find((x) => x.id !== me.id)!);
+    const opponent = makeAvailable(divisionRoster(f.save, me.divisionId).find((x) => x.id !== me.id && inReach(x, me))!);
     const event = createEvent(f.save, addDays(f.save.date, 70));
 
     const contract = f.save.contracts[me.contractId!];
