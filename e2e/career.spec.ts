@@ -69,8 +69,10 @@ test('direct route loads do not 404', async ({ page }) => {
 test('the landing screen never destroys a career on its own', async ({ page }) => {
   await page.goto('/home');
   await expect(page.getByRole('heading', { name: 'MMA GM' })).toBeVisible();
-  // Opening the landing screen must not create a world.
-  await expect(page.getByRole('button', { name: /create a new world/i })).toBeVisible();
+  // Opening the landing screen must not create a world: a first visit is offered a start, and no
+  // career exists until that is pressed.
+  await expect(page.getByRole('button', { name: /^start a career$/i })).toBeVisible();
+  await expect(page.getByRole('link', { name: /browse the fighters/i })).toBeVisible();
 });
 
 test('the new game screen offers the three modes', async ({ page }) => {

@@ -17,6 +17,7 @@
       content="MMA GM is a free browser based MMA career and management simulator. Play as a fighter or run a gym, with a deterministic fight engine, real divisions and decades of career to play through."
     />
 
+    <link rel="canonical" href="https://mma-gm.vercel.app/" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
     <link rel="manifest" href="/manifest.webmanifest" />
@@ -27,7 +28,8 @@
       property="og:description"
       content="Play a full MMA career in the browser. Deterministic fight engine, six ratings, real divisions, fight week, and decades of simulated history. Free to play."
     />
-    <meta property="og:image" content="/og-image.svg" />
+    <meta property="og:image" content="https://mma-gm.vercel.app/og-image.png" />
+    <meta property="og:url" content="https://mma-gm.vercel.app/" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta property="og:site_name" content="MMA GM" />
@@ -38,7 +40,7 @@
       name="twitter:description"
       content="A free browser based MMA career and management simulator with a deterministic fight engine."
     />
-    <meta name="twitter:image" content="/og-image.svg" />
+    <meta name="twitter:image" content="https://mma-gm.vercel.app/og-image.png" />
 
     <script type="application/ld+json">
       {
@@ -55,7 +57,10 @@
   </head>
   <body>
     <div id="root"></div>
-    <noscript>MMA GM is a browser game and needs JavaScript enabled to run.</noscript>
+    <noscript>
+      MMA GM is a free MMA career and management simulator that runs in the browser and needs JavaScript enabled.
+      <a href="/fighters">Browse the fighters and their ratings</a>.
+    </noscript>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

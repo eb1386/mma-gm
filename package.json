@@ -9,7 +9,7 @@
   },
   "scripts": {
     "dev": "vite",
-    "build": "tsc -b && vite build",
+    "build": "tsc -b && vite build && vite-node tools/build-pages.ts",
     "preview": "vite preview",
     "test": "vitest run",
     "test:fast": "VITEST_TIER=fast vitest run",

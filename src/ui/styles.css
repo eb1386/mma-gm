@@ -1075,6 +1075,12 @@ td.wrap {
 .landing-head h1 { margin: 0; }
 .landing-head p { margin: 2px 0 0; }
 .landing-actions { margin-bottom: 16px; flex-wrap: wrap; }
+.landing-pitch { border-left: 3px solid var(--accent); padding: 2px 0 2px 14px; margin: 4px 0 16px; }
+.landing-pitch h2 { font-size: 20px; margin: 0 0 6px; }
+.landing-pitch p { max-width: 62ch; margin: 0 0 12px; color: var(--text-dim); font-size: 13px; line-height: 1.55; }
+.landing-pitch .landing-actions { margin-bottom: 0; }
+.landing-start { padding: 7px 16px; font-size: 13px; }
+.landing-points .panel-body { color: var(--text-dim); line-height: 1.5; }
 
 /* The track never asks for more than the screen has. A fixed 280px minimum on a phone with 16px
    gutters made a card wider than its column, and the long value cells ran off the right edge. */

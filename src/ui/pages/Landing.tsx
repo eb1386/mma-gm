@@ -6,7 +6,8 @@ import type { SaveGame, SaveIndexEntry } from '@core/types/save';
 import { summarizeCareer, type CareerSummary } from '@core/save/summary';
 import { CAREER_STATE_LABEL, careerStatus } from '@core/world/career';
 import { Notice, OctagonMark, Panel } from '../components';
-import { GAME_NAME } from '@core/config/branding';
+import { GAME_NAME, GAME_TAGLINE, PROMOTION_ABBREVIATION } from '@core/config/branding';
+import { isNativeApp } from '../native';
 import { deleteCareer, useGame } from '../store';
 import { StorageNotice } from '../StorageNotice';
 
@@ -32,6 +33,9 @@ export function LandingPage() {
   const persist = useGame((s) => s.persist);
   const showToast = useGame((s) => s.showToast);
   const [entries, setEntries] = useState<SaveIndexEntry[]>([]);
+  // Until the list has been read nobody knows whether this is a new visitor, and showing the
+  // pitch for a moment to a returning player with five careers would be wrong.
+  const [loaded, setLoaded] = useState(false);
   const [summaries, setSummaries] = useState<Record<string, CareerSummary>>({});
   const [busyId, setBusyId] = useState<string | null>(null);
   const [confirmDelete, setConfirmDelete] = useState<string | null>(null);
@@ -80,6 +84,8 @@ export function LandingPage() {
       }
     } catch (err) {
       setError(err instanceof Error ? err.message : String(err));
+    } finally {
+      setLoaded(true);
     }
   };
 
@@ -173,173 +179,214 @@ export function LandingPage() {
         <OctagonMark size={44} />
         <div>
           <h1>{GAME_NAME}</h1>
-          <p className="dim">Your careers and worlds.</p>
+          <p className="dim">{entries.length === 0 ? GAME_TAGLINE : 'Your careers and worlds.'}</p>
         </div>
       </div>
 
       {error && <Notice kind="bad">{error}</Notice>}
-      <StorageNotice />
+      {/* Not on a first visit: there is nothing stored yet to warn about, and it sat above the pitch. */}
+      {entries.length > 0 && <StorageNotice />}
 
-      <div className="row landing-actions">
-        {mostRecent && (
-          <button className="primary" disabled={busyId !== null} onClick={() => void resume(mostRecent.saveId)}>
-            Resume {mostRecent.saveName}
-          </button>
-        )}
-        <button onClick={() => navigate('/new')}>Create a New World</button>
-        <button onClick={() => navigate('/load')}>Import a Career</button>
-        {activeSave && <button onClick={() => navigate('/dashboard')}>Back to the Current Career</button>}
-      </div>
-
-      <Panel title={entries.length === 0 ? 'No careers yet' : `${entries.length} career${entries.length === 1 ? '' : 's'}`}>
-        {entries.length === 0 ? (
-          <p className="dim">
-            Nothing is saved yet. Creating a new world will not overwrite anything, because there is nothing to
-            overwrite.
-          </p>
-        ) : (
-          <div className="save-grid">
-            {entries.map((entry) => {
-              const isActive = activeSave?.saveId === entry.saveId;
-              // The loaded career is described from memory, so its card is never behind the game.
-              const summary = isActive && activeSave ? summarizeCareer(activeSave) : summaries[entry.saveId];
-              const name = isActive && activeSave ? activeSave.saveName : entry.saveName;
-              const isRenaming = renaming === entry.saveId;
-              const fighterCareer = entry.mode === 'fighter';
-              return (
-                <div key={entry.saveId} className={`save-card${isActive ? ' active' : ''}`}>
-                  <div className="save-card-head">
-                    {isRenaming ? (
-                      <input
-                        ref={renameInput}
-                        className="save-card-rename"
-                        aria-label="Career name"
-                        value={renameValue}
-                        maxLength={60}
-                        enterKeyHint="done"
-                        onChange={(e) => setRenameValue(e.target.value)}
-                        onKeyDown={(e) => {
-                          if (e.key === 'Enter') void rename(entry.saveId);
-                          if (e.key === 'Escape') setRenaming(null);
-                        }}
-                      />
-                    ) : (
-                      <strong>{name}</strong>
-                    )}
-                    <span className="tag">{MODE_LABEL[entry.mode] ?? entry.mode}</span>
-                  </div>
-                  <table className="save-card-table">
-                    <tbody>
-                      <tr>
-                        <td>{fighterCareer ? 'Fighter' : entry.mode === 'coach' ? 'Gym' : 'Playing as'}</td>
-                        <td>{entry.fighterName ?? entry.gymName ?? 'Spectator'}</td>
-                      </tr>
-                      <tr>
-                        <td>In game date</td>
-                        <td>{formatDate(isActive && activeSave ? activeSave.date : entry.date)}</td>
-                      </tr>
-                      <tr>
-                        <td>Last played</td>
-                        <td>{new Date(entry.updatedAt).toLocaleDateString()}</td>
-                      </tr>
-                      {summary && (
+      {loaded && entries.length === 0 ? (
+        <>
+          {/* A first visit. The screen used to say only "No careers yet" above three grey buttons,
+              which told someone arriving from a search or a shared link nothing about the game. */}
+          <div className="landing-pitch">
+            <h2>Take a fighter from the first offer to the belt.</h2>
+            <p>
+              A full MMA career in your browser. Accept or turn down fights, plan every training camp, make weight, pick a game
+              plan and watch the fight unfold round by round. Free, no account, and your careers stay on your device.
+            </p>
+            <div className="row landing-actions">
+              <button className="primary landing-start" onClick={() => navigate('/new')}>
+                Start a career
+              </button>
+              <button onClick={() => navigate('/load')}>Import a Career</button>
+              {!isNativeApp() && (
+                <a className="btn" href="/fighters">
+                  Browse the fighters
+                </a>
+              )}
+            </div>
+          </div>
+          <div className="grid c3 landing-points">
+            <Panel title="Fighter career">
+              Play a real fighter or create your own. Start at sixteen on a regional circuit, win the local belt and earn the
+              call up to {PROMOTION_ABBREVIATION}, or begin on the main roster.
+            </Panel>
+            <Panel title="Coach and gym">
+              Run a gym instead: recruit fighters, hire staff, advise on fights and contracts, and keep the money in order.
+            </Panel>
+            <Panel title="A living world">
+              More than 600 real fighters across eleven divisions, with rankings, title pictures, rivalries, injuries and
+              retirements that keep moving for decades.
+            </Panel>
+          </div>
+        </>
+      ) : (
+        <>
+        <div className="row landing-actions">
+          {mostRecent && (
+            <button className="primary" disabled={busyId !== null} onClick={() => void resume(mostRecent.saveId)}>
+              Resume {mostRecent.saveName}
+            </button>
+          )}
+          <button onClick={() => navigate('/new')}>Create a New World</button>
+          <button onClick={() => navigate('/load')}>Import a Career</button>
+          {activeSave && <button onClick={() => navigate('/dashboard')}>Back to the Current Career</button>}
+        </div>
+  
+        <Panel title={entries.length === 0 ? 'No careers yet' : `${entries.length} career${entries.length === 1 ? '' : 's'}`}>
+          {entries.length === 0 ? (
+            <p className="dim">
+              Nothing is saved yet. Creating a new world will not overwrite anything, because there is nothing to
+              overwrite.
+            </p>
+          ) : (
+            <div className="save-grid">
+              {entries.map((entry) => {
+                const isActive = activeSave?.saveId === entry.saveId;
+                // The loaded career is described from memory, so its card is never behind the game.
+                const summary = isActive && activeSave ? summarizeCareer(activeSave) : summaries[entry.saveId];
+                const name = isActive && activeSave ? activeSave.saveName : entry.saveName;
+                const isRenaming = renaming === entry.saveId;
+                const fighterCareer = entry.mode === 'fighter';
+                return (
+                  <div key={entry.saveId} className={`save-card${isActive ? ' active' : ''}`}>
+                    <div className="save-card-head">
+                      {isRenaming ? (
+                        <input
+                          ref={renameInput}
+                          className="save-card-rename"
+                          aria-label="Career name"
+                          value={renameValue}
+                          maxLength={60}
+                          enterKeyHint="done"
+                          onChange={(e) => setRenameValue(e.target.value)}
+                          onKeyDown={(e) => {
+                            if (e.key === 'Enter') void rename(entry.saveId);
+                            if (e.key === 'Escape') setRenaming(null);
+                          }}
+                        />
+                      ) : (
+                        <strong>{name}</strong>
+                      )}
+                      <span className="tag">{MODE_LABEL[entry.mode] ?? entry.mode}</span>
+                    </div>
+                    <table className="save-card-table">
+                      <tbody>
+                        <tr>
+                          <td>{fighterCareer ? 'Fighter' : entry.mode === 'coach' ? 'Gym' : 'Playing as'}</td>
+                          <td>{entry.fighterName ?? entry.gymName ?? 'Spectator'}</td>
+                        </tr>
+                        <tr>
+                          <td>In game date</td>
+                          <td>{formatDate(isActive && activeSave ? activeSave.date : entry.date)}</td>
+                        </tr>
+                        <tr>
+                          <td>Last played</td>
+                          <td>{new Date(entry.updatedAt).toLocaleDateString()}</td>
+                        </tr>
+                        {summary && (
+                          <>
+                            <tr>
+                              <td>Career state</td>
+                              <td>
+                                {CAREER_STATE_LABEL[summary.state]}
+                                {summary.stateSince ? ` since ${formatDate(summary.stateSince)}` : ''}
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>Situation</td>
+                              <td>{summary.reason ?? 'Not recorded'}</td>
+                            </tr>
+                            <tr>
+                              <td>Next action</td>
+                              <td>{summary.nextAction ?? 'Nothing outstanding'}</td>
+                            </tr>
+                            {/* A coach or spectator career has no booked fight, injury or division of
+                                its own, so these rows only said 'Nobody' and 'Not applicable'. */}
+                            {fighterCareer && (
+                              <>
+                                <tr>
+                                  <td>Booked opponent</td>
+                                  <td>{summary.opponent ?? 'Nobody'}</td>
+                                </tr>
+                                <tr>
+                                  <td>Fight date</td>
+                                  <td>{summary.fightDate ? formatDate(summary.fightDate) : 'None'}</td>
+                                </tr>
+                                <tr>
+                                  <td>Injury</td>
+                                  <td>{summary.injury ?? 'None'}</td>
+                                </tr>
+                                <tr>
+                                  <td>Suspension</td>
+                                  <td>{summary.suspensionUntil ? `Until ${formatDate(summary.suspensionUntil)}` : 'None'}</td>
+                                </tr>
+                                <tr>
+                                  <td>Division</td>
+                                  <td>{summary.division ?? 'Not recorded'}</td>
+                                </tr>
+                              </>
+                            )}
+                          </>
+                        )}
+                      </tbody>
+                    </table>
+                    <div className="row tight save-card-actions">
+                      {isRenaming ? (
+                        // Explicit buttons, because a phone has no Escape key and the field gave no
+                        // other way out. Leaving the field does not commit: tapping Cancel leaves it.
                         <>
-                          <tr>
-                            <td>Career state</td>
-                            <td>
-                              {CAREER_STATE_LABEL[summary.state]}
-                              {summary.stateSince ? ` since ${formatDate(summary.stateSince)}` : ''}
-                            </td>
-                          </tr>
-                          <tr>
-                            <td>Situation</td>
-                            <td>{summary.reason ?? 'Not recorded'}</td>
-                          </tr>
-                          <tr>
-                            <td>Next action</td>
-                            <td>{summary.nextAction ?? 'Nothing outstanding'}</td>
-                          </tr>
-                          {/* A coach or spectator career has no booked fight, injury or division of
-                              its own, so these rows only said 'Nobody' and 'Not applicable'. */}
-                          {fighterCareer && (
+                          <button className="primary" disabled={busyId !== null || !renameValue.trim()} onClick={() => void rename(entry.saveId)}>
+                            Save
+                          </button>
+                          <button disabled={busyId !== null} onClick={() => setRenaming(null)}>
+                            Cancel
+                          </button>
+                        </>
+                      ) : (
+                        <>
+                          <button className="primary" disabled={busyId !== null} onClick={() => void resume(entry.saveId)}>
+                            Resume
+                          </button>
+                          <button
+                            disabled={busyId !== null}
+                            onClick={() => {
+                              setConfirmDelete(null);
+                              setRenaming(entry.saveId);
+                              setRenameValue(name);
+                            }}
+                          >
+                            Rename
+                          </button>
+                          <button disabled={busyId !== null} onClick={() => void duplicate(entry.saveId)}>
+                            Duplicate
+                          </button>
+                          {confirmDelete === entry.saveId ? (
                             <>
-                              <tr>
-                                <td>Booked opponent</td>
-                                <td>{summary.opponent ?? 'Nobody'}</td>
-                              </tr>
-                              <tr>
-                                <td>Fight date</td>
-                                <td>{summary.fightDate ? formatDate(summary.fightDate) : 'None'}</td>
-                              </tr>
-                              <tr>
-                                <td>Injury</td>
-                                <td>{summary.injury ?? 'None'}</td>
-                              </tr>
-                              <tr>
-                                <td>Suspension</td>
-                                <td>{summary.suspensionUntil ? `Until ${formatDate(summary.suspensionUntil)}` : 'None'}</td>
-                              </tr>
-                              <tr>
-                                <td>Division</td>
-                                <td>{summary.division ?? 'Not recorded'}</td>
-                              </tr>
+                              <button className="danger" disabled={busyId !== null} onClick={() => void remove(entry.saveId)}>
+                                Delete permanently
+                              </button>
+                              <button onClick={() => setConfirmDelete(null)}>Keep it</button>
                             </>
+                          ) : (
+                            <button className="danger" disabled={busyId !== null} onClick={() => setConfirmDelete(entry.saveId)}>
+                              Delete
+                            </button>
                           )}
                         </>
                       )}
-                    </tbody>
-                  </table>
-                  <div className="row tight save-card-actions">
-                    {isRenaming ? (
-                      // Explicit buttons, because a phone has no Escape key and the field gave no
-                      // other way out. Leaving the field does not commit: tapping Cancel leaves it.
-                      <>
-                        <button className="primary" disabled={busyId !== null || !renameValue.trim()} onClick={() => void rename(entry.saveId)}>
-                          Save
-                        </button>
-                        <button disabled={busyId !== null} onClick={() => setRenaming(null)}>
-                          Cancel
-                        </button>
-                      </>
-                    ) : (
-                      <>
-                        <button className="primary" disabled={busyId !== null} onClick={() => void resume(entry.saveId)}>
-                          Resume
-                        </button>
-                        <button
-                          disabled={busyId !== null}
-                          onClick={() => {
-                            setConfirmDelete(null);
-                            setRenaming(entry.saveId);
-                            setRenameValue(name);
-                          }}
-                        >
-                          Rename
-                        </button>
-                        <button disabled={busyId !== null} onClick={() => void duplicate(entry.saveId)}>
-                          Duplicate
-                        </button>
-                        {confirmDelete === entry.saveId ? (
-                          <>
-                            <button className="danger" disabled={busyId !== null} onClick={() => void remove(entry.saveId)}>
-                              Delete permanently
-                            </button>
-                            <button onClick={() => setConfirmDelete(null)}>Keep it</button>
-                          </>
-                        ) : (
-                          <button className="danger" disabled={busyId !== null} onClick={() => setConfirmDelete(entry.saveId)}>
-                            Delete
-                          </button>
-                        )}
-                      </>
-                    )}
+                    </div>
                   </div>
-                </div>
-              );
-            })}
-          </div>
-        )}
-      </Panel>
+                );
+              })}
+            </div>
+          )}
+        </Panel>
+        </>
+      )}
     </div>
   );
 }

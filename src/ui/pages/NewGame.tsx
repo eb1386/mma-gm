@@ -125,7 +125,21 @@ export function NewGamePage() {
         const idx = await loadSnapshotIndex();
         setIndex(idx.snapshots);
         const latest = idx.snapshots.find((s) => s.isLatest) ?? idx.snapshots[0];
-        if (latest) setSnapshot(await loadSnapshot(latest.file));
+        if (latest) {
+          const loaded = await loadSnapshot(latest.file);
+          setSnapshot(loaded);
+          // A fighter page links here with its fighter named, so "Play as" lands on that fighter
+          // already chosen and in view rather than on an unfiltered list of hundreds.
+          const wanted = new URLSearchParams(window.location.search).get('fighter');
+          const match = wanted ? loaded.fighters.find((f) => f.id === wanted && !f.retired) : null;
+          if (match) {
+            setMode('fighter');
+            setFighterSource('real');
+            setSelectedFighterId(match.id);
+            setNameFilter(match.name);
+            setSaveName(`${match.name} career`);
+          }
+        }
       } catch (e) {
         setError(
           `Could not load the roster snapshot. Build it first with "npx vite-node tools/build-snapshot.ts". ${(e as Error).message}`
