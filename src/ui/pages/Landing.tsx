@@ -1,13 +1,16 @@
 import { useEffect, useRef, useState } from 'react';
-import { useNavigate } from 'react-router-dom';
+import { Link, useNavigate } from 'react-router-dom';
 import { formatDate } from '@core/types/common';
 import { listSaves, loadGame, renameSave, saveGame, updateIndexEntry } from '@core/save/store';
 import type { SaveGame, SaveIndexEntry } from '@core/types/save';
 import { summarizeCareer, type CareerSummary } from '@core/save/summary';
 import { CAREER_STATE_LABEL, careerStatus } from '@core/world/career';
 import { Notice, OctagonMark, Panel } from '../components';
-import { GAME_NAME, GAME_TAGLINE, PROMOTION_ABBREVIATION } from '@core/config/branding';
+import { GAME_NAME, PROMOTION_ABBREVIATION } from '@core/config/branding';
+import { useI18n } from '../i18n';
+import { LanguagePicker } from './Predictions';
 import { isNativeApp } from '../native';
+import { loadCards, nextCard, type SimulatedCard } from '../../core/data/cards';
 import { deleteCareer, useGame } from '../store';
 import { StorageNotice } from '../StorageNotice';
 
@@ -27,6 +30,7 @@ export const MODE_LABEL: Record<SaveIndexEntry['mode'], string> = {
  */
 export function LandingPage() {
   const navigate = useNavigate();
+  const { t } = useI18n();
   const setSave = useGame((s) => s.setSave);
   const activeSave = useGame((s) => s.save);
   const mutate = useGame((s) => s.mutate);
@@ -46,6 +50,19 @@ export function LandingPage() {
 
   useEffect(() => {
     void refresh();
+  }, []);
+
+  // The next real card, predicted.
+  const [card, setCard] = useState<SimulatedCard | null>(null);
+  useEffect(() => {
+    let live = true;
+    void loadCards().then((file) => {
+      const today = new Date().toLocaleDateString('en-CA', { timeZone: 'America/New_York' });
+      if (live) setCard(nextCard(file, today));
+    });
+    return () => {
+      live = false;
+    };
   }, []);
 
   // The field opens where the browser decides to scroll it, which on a phone was under the fixed
@@ -179,7 +196,7 @@ export function LandingPage() {
         <OctagonMark size={44} />
         <div>
           <h1>{GAME_NAME}</h1>
-          <p className="dim">{entries.length === 0 ? GAME_TAGLINE : 'Your careers and worlds.'}</p>
+          <p className="dim">{entries.length === 0 ? t('tagline') : t('landing.yours')}</p>
         </div>
       </div>
 
@@ -187,40 +204,40 @@ export function LandingPage() {
       {/* Not on a first visit: there is nothing stored yet to warn about, and it sat above the pitch. */}
       {entries.length > 0 && <StorageNotice />}
 
+      {card && (
+        <Link className="landing-card" to={`/predictions/${card.slug}`}>
+          <strong>{card.name}</strong>
+          <span className="dim">{t('landing.card')}</span>
+        </Link>
+      )}
+
       {loaded && entries.length === 0 ? (
         <>
           {/* A first visit. The screen used to say only "No careers yet" above three grey buttons,
               which told someone arriving from a search or a shared link nothing about the game. */}
           <div className="landing-pitch">
-            <h2>Take a fighter from the first offer to the belt.</h2>
-            <p>
-              A full MMA career in your browser. Accept or turn down fights, plan every training camp, make weight, pick a game
-              plan and watch the fight unfold round by round. Free, no account, and your careers stay on your device.
-            </p>
+            <h2>{t('landing.title')}</h2>
+            <p>{t('landing.pitch')}</p>
+            {t('landing.english') && <p className="small dim">{t('landing.english')}</p>}
             <div className="row landing-actions">
               <button className="primary landing-start" onClick={() => navigate('/new')}>
-                Start a career
+                {t('landing.start')}
               </button>
-              <button onClick={() => navigate('/load')}>Import a Career</button>
+              <button onClick={() => navigate('/load')}>{t('landing.import')}</button>
               {!isNativeApp() && (
                 <a className="btn" href="/fighters">
-                  Browse the fighters
+                  {t('landing.browse')}
                 </a>
               )}
             </div>
+            <p style={{ margin: '10px 0 0' }}>
+              <LanguagePicker />
+            </p>
           </div>
           <div className="grid c3 landing-points">
-            <Panel title="Fighter career">
-              Play a real fighter or create your own. Start at sixteen on a regional circuit, win the local belt and earn the
-              call up to {PROMOTION_ABBREVIATION}, or begin on the main roster.
-            </Panel>
-            <Panel title="Coach and gym">
-              Run a gym instead: recruit fighters, hire staff, advise on fights and contracts, and keep the money in order.
-            </Panel>
-            <Panel title="A living world">
-              More than 600 real fighters across eleven divisions, with rankings, title pictures, rivalries, injuries and
-              retirements that keep moving for decades.
-            </Panel>
+            <Panel title={t('landing.p1.title')}>{t('landing.p1.body', { promotion: PROMOTION_ABBREVIATION })}</Panel>
+            <Panel title={t('landing.p2.title')}>{t('landing.p2.body')}</Panel>
+            <Panel title={t('landing.p3.title')}>{t('landing.p3.body')}</Panel>
           </div>
         </>
       ) : (

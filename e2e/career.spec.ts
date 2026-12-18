@@ -75,6 +75,43 @@ test('the landing screen never destroys a career on its own', async ({ page }) =
   await expect(page.getByRole('link', { name: /browse the fighters/i })).toBeVisible();
 });
 
+test('the landing screen links to the predictions for the next real card, and the screen opens with no career', async ({ page, request }) => {
+  // Which card is next changes every week, so the expectation is read from the same file the
+  // screen reads rather than written here.
+  const res = await request.get('/data/cards.json');
+  const file = res.ok() ? ((await res.json()) as { cards: { slug: string; name: string; date: string; bouts: { aName: string }[] }[] }) : { cards: [] };
+  const today = new Date().toLocaleDateString('en-CA', { timeZone: 'America/New_York' });
+  const next = [...file.cards].sort((a, b) => (a.date < b.date ? -1 : 1)).find((c) => c.date >= today);
+  await page.goto('/home');
+  await expect(page.getByRole('heading', { name: 'MMA GM' })).toBeVisible();
+  const link = page.locator('a.landing-card');
+  if (!next) {
+    await expect(link).toHaveCount(0);
+    return;
+  }
+  await expect(link).toContainText(next.name);
+  await expect(link).toHaveAttribute('href', new RegExp(`/predictions/${next.slug}$`));
+  await link.click();
+  // The screen stands outside any career: no save exists here, and it must not ask for one.
+  await expect(page.getByRole('heading', { name: 'Predictions' })).toBeVisible();
+  await expect(page.locator('table.card-table tbody tr')).toHaveCount(next.bouts.length);
+  await expect(page.locator('table.card-table')).toContainText(next.bouts[0].aName);
+  await expect(page.getByText('How these are made')).toBeVisible();
+  // Nothing may hang off the right edge on a phone.
+  const overflow = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
+  expect(overflow).toBeLessThanOrEqual(1);
+});
+
+test('the first screen can be read in Portuguese and Spanish, and says the career itself is in English', async ({ page }) => {
+  await page.goto('/home?lang=pt');
+  await expect(page.getByRole('button', { name: 'Começar uma carreira' })).toBeVisible();
+  await expect(page.getByText('Por enquanto, o jogo em si está em inglês.')).toBeVisible();
+  await page.getByRole('link', { name: 'Español' }).click();
+  await expect(page.getByRole('button', { name: 'Empezar una carrera' })).toBeVisible();
+  await page.getByRole('link', { name: 'English' }).click();
+  await expect(page.getByRole('button', { name: 'Start a career' })).toBeVisible();
+});
+
 test('the new game screen offers the three modes', async ({ page }) => {
   await page.goto('/new');
   // Match the mode buttons specifically. A loose text match picked up hidden nodes elsewhere on

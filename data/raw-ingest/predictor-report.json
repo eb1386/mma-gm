@@ -1,0 +1,83 @@
+{
+  "slope": 0.1293,
+  "factors": [
+    {
+      "name": "red corner",
+      "weight": 0.29009372374586107,
+      "signal": 8.049448378125764,
+      "accuracy": 0.608,
+      "logLoss": 0.6685324015256561,
+      "admitted": false
+    },
+    {
+      "name": "age",
+      "weight": -0.27166243639581017,
+      "signal": -4.728657202348739,
+      "accuracy": 0.688,
+      "logLoss": 0.6243468261482639,
+      "admitted": true
+    },
+    {
+      "name": "reach",
+      "weight": 0.09058689216099454,
+      "signal": 1.7159665196693303,
+      "accuracy": 0.664,
+      "logLoss": 0.6417847142349594,
+      "admitted": false
+    },
+    {
+      "name": "height",
+      "weight": 0.10239906337464465,
+      "signal": 1.48538242595718,
+      "accuracy": 0.664,
+      "logLoss": 0.6390563511228465,
+      "admitted": false
+    },
+    {
+      "name": "results rating",
+      "weight": 0.5090928526690338,
+      "signal": 9.605706392155438,
+      "accuracy": 0.624,
+      "logLoss": 0.658980355128339,
+      "admitted": false
+    },
+    {
+      "name": "recent form",
+      "weight": 0.3651348758410211,
+      "signal": 8.428332246543581,
+      "accuracy": 0.632,
+      "logLoss": 0.6492121154959373,
+      "admitted": false
+    },
+    {
+      "name": "long layoff",
+      "weight": -0.5049320650381677,
+      "signal": -4.360530107745731,
+      "accuracy": 0.688,
+      "logLoss": 0.6281735636127749,
+      "admitted": true
+    },
+    {
+      "name": "finished last time",
+      "weight": -0.435692966689519,
+      "signal": -5.911786545454672,
+      "accuracy": 0.64,
+      "logLoss": 0.6472185411960382,
+      "admitted": false
+    }
+  ],
+  "fights": 125,
+  "accuracy": 0.712,
+  "logLoss": 0.6103,
+  "engine": null,
+  "from": "2026-08-01",
+  "to": "2026-12-12",
+  "builtAt": "2026-12-18T23:12:32.106Z",
+  "higherRatedWon": 0.6747967479674797,
+  "ratingsAlone": {
+    "accuracy": 0.68,
+    "logLoss": 0.6429795541273995
+  },
+  "redCorner": 0.488,
+  "earlierFights": 3145
+}

@@ -28,6 +28,7 @@ import { FightPage } from './pages/FightPage';
 import { FightWeekPage } from './pages/FightWeek';
 import { MoneyPage } from './pages/Money';
 import { LandingPage } from './pages/Landing';
+import { PredictionsPage } from './pages/Predictions';
 import { PrivacyPage } from './pages/Privacy';
 import { CareerPage, CompliancePage, ManagementPage, SponsorsPage } from './pages/CareerPages';
 import { CampPage } from './pages/Camp';
@@ -596,6 +597,8 @@ export function App() {
         <Route path="/" element={<LandingPage />} />
         <Route path="/home" element={<LandingPage />} />
         <Route path="/privacy" element={<StandalonePrivacy />} />
+        <Route path="/predictions" element={<PredictionsPage />} />
+        <Route path="/predictions/:slug" element={<PredictionsPage />} />
         <Route path="/new" element={<NewGamePage />} />
         <Route path="/load" element={<LoadGamePage />} />
         <Route path="/help" element={<HelpPage />} />
@@ -607,11 +610,13 @@ export function App() {
   // The landing screen and world creation are outside any one career, so they never show the
   // loaded career's chrome. Inside the shell the docked button still offered to advance the old
   // career from the new world screen, and tapping it did. Both pages have their own way back.
-  if (location.pathname === '/home' || location.pathname === '/new') {
+  if (location.pathname === '/home' || location.pathname === '/new' || location.pathname.startsWith('/predictions')) {
     return (
       <BareTree>
         <Route path="/home" element={<LandingPage />} />
         <Route path="/new" element={<NewGamePage />} />
+        <Route path="/predictions" element={<PredictionsPage />} />
+        <Route path="/predictions/:slug" element={<PredictionsPage />} />
       </BareTree>
     );
   }

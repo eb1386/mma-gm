@@ -1,0 +1,643 @@
+{
+  "events": {
+    "ufc-335": {
+      "date": "2026-12-13"
+    },
+    "ufc-307": {
+      "date": "2024-10-06"
+    },
+    "ufc-fight-night-september-28-2024": {
+      "date": "2024-09-28"
+    },
+    "riyadh-season-noche-ufc": {
+      "date": "2024-09-15"
+    },
+    "ufc-fight-night-september-07-2024": {
+      "date": "2024-09-07"
+    },
+    "ufc-fight-night-august-24-2024": {
+      "date": "2024-08-25"
+    },
+    "ufc-305": {
+      "date": "2024-08-18"
+    },
+    "ufc-fight-night-august-10-2024": {
+      "date": "2024-08-10"
+    },
+    "ufc-fight-night-august-03-2024": {
+      "date": "2024-08-03"
+    },
+    "ufc-304": {
+      "date": "2024-07-28"
+    },
+    "ufc-fight-night-july-20-2024": {
+      "date": "2024-07-21"
+    },
+    "ufc-fight-night-july-13-2024": {
+      "date": "2024-07-14"
+    },
+    "ufc-303": {
+      "date": "2024-06-30"
+    },
+    "ufc-fight-night-june-22-2024": {
+      "date": "2024-06-22"
+    },
+    "ufc-fight-night-june-15-2024": {
+      "date": "2024-06-16"
+    },
+    "ufc-fight-night-june-08-2024": {
+      "date": "2024-06-09"
+    },
+    "ufc-302": {
+      "date": "2024-06-02"
+    },
+    "ufc-fight-night-may-18-2024": {
+      "date": "2024-05-18"
+    },
+    "ufc-fight-night-may-11-2024": {
+      "date": "2024-05-11"
+    },
+    "ufc-301": {
+      "date": "2024-05-05"
+    },
+    "ufc-fight-night-april-27-2024": {
+      "date": "2024-04-27"
+    },
+    "ufc-300": {
+      "date": "2024-04-14"
+    },
+    "ufc-fight-night-april-06-2024": {
+      "date": "2024-04-06"
+    },
+    "ufc-fight-night-march-30-2024": {
+      "date": "2024-03-31"
+    },
+    "ufc-fight-night-march-23-2024": {
+      "date": "2024-03-24"
+    },
+    "ufc-fight-night-march-16-2024": {
+      "date": "2024-03-16"
+    },
+    "ufc-299": {
+      "date": "2024-03-10"
+    },
+    "ufc-fight-night-march-02-2024": {
+      "date": "2024-03-02"
+    },
+    "ufc-fight-night-february-24-2024": {
+      "date": "2024-02-25"
+    },
+    "ufc-298": {
+      "date": "2024-02-18"
+    },
+    "ufc-fight-night-february-10-2024": {
+      "date": "2024-02-11"
+    },
+    "ufc-fight-night-february-03-2024": {
+      "date": "2024-02-04"
+    },
+    "ufc-297": {
+      "date": "2024-01-21"
+    },
+    "ufc-fight-night-january-13-2024": {
+      "date": "2024-01-14"
+    },
+    "ufc-296": {
+      "date": "2023-12-17"
+    },
+    "ufc-fight-night-december-09-2023": {
+      "date": "2023-12-10"
+    },
+    "ufc-fight-night-december-02-2023": {
+      "date": "2023-12-03"
+    },
+    "ufc-fight-night-november-18-2023": {
+      "date": "2023-11-18"
+    },
+    "ufc-295": {
+      "date": "2023-11-12"
+    },
+    "ufc-fight-night-november-04-2023": {
+      "date": "2023-11-05"
+    },
+    "ufc-294": {
+      "date": "2023-10-21"
+    },
+    "ufc-fight-night-october-14-2023": {
+      "date": "2023-10-14"
+    },
+    "ufc-fight-night-october-07-2023": {
+      "date": "2023-10-07"
+    },
+    "ufc-fight-night-september-23-2023": {
+      "date": "2023-09-23"
+    },
+    "ufc-fight-night-september-16-2023": {
+      "date": "2023-09-17"
+    },
+    "ufc-293": {
+      "date": "2023-09-10"
+    },
+    "ufc-fight-night-september-02-2023": {
+      "date": "2023-09-02"
+    },
+    "ufc-fight-night-august-26-2023": {
+      "date": "2023-08-26"
+    },
+    "ufc-292": {
+      "date": "2023-08-20"
+    },
+    "ufc-fight-night-august-12-2023": {
+      "date": "2023-08-12"
+    },
+    "ufc-fight-night-august-05-2023": {
+      "date": "2023-08-06"
+    },
+    "ufc-291": {
+      "date": "2023-07-30"
+    },
+    "ufc-fight-night-july-22-2023": {
+      "date": "2023-07-22"
+    },
+    "ufc-fight-night-july-15-2023": {
+      "date": "2023-07-16"
+    },
+    "ufc-290": {
+      "date": "2023-07-09"
+    },
+    "ufc-fight-night-july-01-2023": {
+      "date": "2023-07-01"
+    },
+    "ufc-fight-night-june-24-2023": {
+      "date": "2023-06-24"
+    },
+    "ufc-fight-night-june-17-2023": {
+      "date": "2023-06-18"
+    },
+    "ufc-289": {
+      "date": "2023-06-11"
+    },
+    "ufc-fight-night-june-03-2023": {
+      "date": "2023-06-04"
+    },
+    "ufc-fight-night-may-20-2023": {
+      "date": "2023-05-20"
+    },
+    "ufc-fight-night-may-13-2023": {
+      "date": "2023-05-13"
+    },
+    "ufc-288": {
+      "date": "2023-05-07"
+    },
+    "ufc-fight-night-april-29-2023": {
+      "date": "2023-04-29"
+    },
+    "ufc-fight-night-april-22-2023": {
+      "date": "2023-04-22"
+    },
+    "ufc-fight-night-april-15-2023": {
+      "date": "2023-04-16"
+    },
+    "ufc-287": {
+      "date": "2023-04-09"
+    },
+    "ufc-fight-night-march-25-2023": {
+      "date": "2023-03-25"
+    },
+    "ufc-286": {
+      "date": "2023-03-18"
+    },
+    "ufc-fight-night-march-11-2023": {
+      "date": "2023-03-11"
+    },
+    "ufc-285": {
+      "date": "2023-03-05"
+    },
+    "ufc-fight-night-february-25-2023": {
+      "date": "2023-02-26"
+    },
+    "ufc-fight-night-february-18-2023": {
+      "date": "2023-02-19"
+    },
+    "ufc-284": {
+      "date": "2023-02-12"
+    },
+    "ufc-fight-night-february-04-2023": {
+      "date": "2023-02-05"
+    },
+    "ufc-283": {
+      "date": "2023-01-22"
+    },
+    "ufc-fight-night-january-14-2023": {
+      "date": "2023-01-15"
+    },
+    "ufc-fight-night-december-17-2022": {
+      "date": "2022-12-18"
+    },
+    "ufc-282": {
+      "date": "2022-12-11"
+    },
+    "ufc-fight-night-december-03-2022": {
+      "date": "2022-12-04"
+    },
+    "ufc-fight-night-november-19-2022": {
+      "date": "2022-11-19"
+    },
+    "ufc-281": {
+      "date": "2022-11-13"
+    },
+    "ufc-fight-night-november-05-2022": {
+      "date": "2022-11-05"
+    },
+    "ufc-fight-night-october-29-2022": {
+      "date": "2022-10-29"
+    },
+    "ufc-280": {
+      "date": "2022-10-22"
+    },
+    "ufc-fight-night-october-15-2022": {
+      "date": "2022-10-15"
+    },
+    "ufc-fight-night-october-01-2022": {
+      "date": "2022-10-01"
+    },
+    "ufc-fight-night-september-17-2022": {
+      "date": "2022-09-17"
+    },
+    "ufc-279": {
+      "date": "2022-09-11"
+    },
+    "ufc-fight-night-september-03-2022": {
+      "date": "2022-09-03"
+    },
+    "ufc-278": {
+      "date": "2022-08-21"
+    },
+    "ufc-fight-night-august-13-2022": {
+      "date": "2022-08-13"
+    },
+    "ufc-fight-night-august-06-2022": {
+      "date": "2022-08-07"
+    },
+    "ufc-277": {
+      "date": "2022-07-31"
+    },
+    "ufc-fight-night-july-23-2022": {
+      "date": "2022-07-23"
+    },
+    "ufc-fight-night-july-16-2022": {
+      "date": "2022-07-16"
+    },
+    "ufc-fight-night-july-09-2022": {
+      "date": "2022-07-10"
+    },
+    "ufc-276": {
+      "date": "2022-07-03"
+    },
+    "ufc-fight-night-june-25-2022": {
+      "date": "2022-06-26"
+    },
+    "ufc-fight-night-june-18-2022": {
+      "date": "2022-06-18"
+    },
+    "ufc-275": {
+      "date": "2022-06-12"
+    },
+    "ufc-fight-night-june-04-2022": {
+      "date": "2022-06-04"
+    },
+    "ufc-fight-night-may-21-2022": {
+      "date": "2022-05-21"
+    },
+    "ufc-fight-night-may-14-2022": {
+      "date": "2022-05-15"
+    },
+    "ufc-274": {
+      "date": "2022-05-08"
+    },
+    "ufc-fight-night-april-30-2022": {
+      "date": "2022-04-30"
+    },
+    "ufc-fight-night-april-23-2022": {
+      "date": "2022-04-24"
+    },
+    "ufc-fight-night-april-16-2022": {
+      "date": "2022-04-17"
+    },
+    "ufc-273": {
+      "date": "2022-04-10"
+    },
+    "ufc-fight-night-march-26-2022": {
+      "date": "2022-03-26"
+    },
+    "ufc-fight-night-march-19-2022": {
+      "date": "2022-03-19"
+    },
+    "ufc-fight-night-march-12-2022": {
+      "date": "2022-03-13"
+    },
+    "ufc-272": {
+      "date": "2022-03-06"
+    },
+    "ufc-fight-night-february-26-2022": {
+      "date": "2022-02-27"
+    },
+    "ufc-fight-night-february-19-2022": {
+      "date": "2022-02-20"
+    },
+    "ufc-271": {
+      "date": "2022-02-13"
+    },
+    "ufc-fight-night-february-05-2022": {
+      "date": "2022-02-06"
+    },
+    "ufc-270": {
+      "date": "2022-01-23"
+    },
+    "ufc-fight-night-january-15-2022": {
+      "date": "2022-01-16"
+    },
+    "ufc-fight-night-december-18-2021": {
+      "date": "2021-12-19"
+    },
+    "ufc-269": {
+      "date": "2021-12-12"
+    },
+    "ufc-fight-night-december-04-2021": {
+      "date": "2021-12-05"
+    },
+    "ufc-fight-night-november-20-2021": {
+      "date": "2021-11-20"
+    },
+    "ufc-fight-night-november-13-2021": {
+      "date": "2021-11-13"
+    },
+    "ufc-268": {
+      "date": "2021-11-07"
+    },
+    "ufc-267": {
+      "date": "2021-10-30"
+    },
+    "ufc-fight-night-october-23-2021": {
+      "date": "2021-10-23"
+    },
+    "ufc-fight-night-october-16-2021": {
+      "date": "2021-10-16"
+    },
+    "ufc-fight-night-october-09-2021": {
+      "date": "2021-10-09"
+    },
+    "ufc-fight-night-october-02-2021": {
+      "date": "2021-10-02"
+    },
+    "ufc-266": {
+      "date": "2021-09-26"
+    },
+    "ufc-fight-night-september-18-2021": {
+      "date": "2021-09-18"
+    },
+    "ufc-fight-night-september-04-2021": {
+      "date": "2021-09-04"
+    },
+    "ufc-fight-night-august-28-2021": {
+      "date": "2021-08-29"
+    },
+    "ufc-fight-night-august-21-2021": {
+      "date": "2021-08-22"
+    },
+    "ufc-265": {
+      "date": "2021-08-08"
+    },
+    "ufc-fight-night-july-31-2021": {
+      "date": "2021-08-01"
+    },
+    "ufc-fight-night-july-24-2021": {
+      "date": "2021-07-24"
+    },
+    "ufc-fight-night-july-17-2021": {
+      "date": "2021-07-18"
+    },
+    "ufc-264": {
+      "date": "2021-07-11"
+    },
+    "ufc-fight-night-june-26-2021": {
+      "date": "2021-06-26"
+    },
+    "ufc-fight-night-june-19-2021": {
+      "date": "2021-06-19"
+    },
+    "ufc-263": {
+      "date": "2021-06-13"
+    },
+    "ufc-fight-night-june-05-2021": {
+      "date": "2021-06-05"
+    },
+    "ufc-fight-night-may-22-2021": {
+      "date": "2021-05-22"
+    },
+    "ufc-262": {
+      "date": "2021-05-16"
+    },
+    "ufc-fight-night-may-08-2021": {
+      "date": "2021-05-09"
+    },
+    "ufc-fight-night-may-01-2021": {
+      "date": "2021-05-02"
+    },
+    "ufc-261": {
+      "date": "2021-04-25"
+    },
+    "ufc-fight-night-april-17-2021": {
+      "date": "2021-04-18"
+    },
+    "ufc-fight-night-april-10-2021": {
+      "date": "2021-04-10"
+    },
+    "ufc-260": {
+      "date": "2021-03-28"
+    },
+    "ufc-fight-night-march-20-2021": {
+      "date": "2021-03-21"
+    },
+    "ufc-fight-night-march-13-2021": {
+      "date": "2021-03-14"
+    },
+    "ufc-259": {
+      "date": "2021-03-07"
+    },
+    "ufc-fight-night-february-27-2021": {
+      "date": "2021-02-28"
+    },
+    "ufc-fight-night-february-20-2021": {
+      "date": "2021-02-21"
+    },
+    "ufc-258": {
+      "date": "2021-02-14"
+    },
+    "ufc-fight-night-february-6-2021": {
+      "date": "2021-02-07"
+    },
+    "ufc-257": {
+      "date": "2021-01-24"
+    },
+    "ufc-fight-night-january-20-2021": {
+      "date": "2021-01-20"
+    },
+    "ufc-fight-night-january-16-2021": {
+      "date": "2021-01-16"
+    },
+    "ufc-fight-night-december-19-2020": {
+      "date": "2020-12-20"
+    },
+    "ufc-256": {
+      "date": "2020-12-13"
+    },
+    "ufc-fight-night-december-05-2020": {
+      "date": "2020-12-06"
+    },
+    "ufc-fight-night-november-28-2020": {
+      "date": "2020-11-29"
+    },
+    "ufc-255": {
+      "date": "2020-11-22"
+    },
+    "ufc-fight-night-november-14-2020": {
+      "date": "2020-11-15"
+    },
+    "ufc-fight-night-november-07-2020": {
+      "date": "2020-11-08"
+    },
+    "ufc-fight-night-october-31-2020": {
+      "date": "2020-10-31"
+    },
+    "ufc-254": {
+      "date": "2020-10-24"
+    },
+    "ufc-fight-night-october-17-2020": {
+      "date": "2020-10-17"
+    },
+    "ufc-fight-night-october-10-2020": {
+      "date": "2020-10-11"
+    },
+    "ufc-fight-night-october-03-2020": {
+      "date": "2020-10-04"
+    },
+    "ufc-253": {
+      "date": "2020-09-27"
+    },
+    "ufc-fight-night-september-19-2020": {
+      "date": "2020-09-20"
+    },
+    "ufc-fight-night-september-12-2020": {
+      "date": "2020-09-13"
+    },
+    "ufc-fight-night-sept-05-2020": {
+      "date": "2020-09-05"
+    },
+    "ufc-fight-night-august-29-2020": {
+      "date": "2020-08-30"
+    },
+    "ufc-fight-night-august-22-2020": {
+      "date": "2020-08-23"
+    },
+    "ufc-252": {
+      "date": "2020-08-16"
+    },
+    "ufc-fight-night-august-08-2020": {
+      "date": "2020-08-09"
+    },
+    "ufc-fight-night-august-01-2020": {
+      "date": "2020-08-02"
+    },
+    "ufc-fight-night-july-25-2020": {
+      "date": "2020-07-26"
+    },
+    "ufc-fight-night-july-18-2020": {
+      "date": "2020-07-19"
+    },
+    "ufc-fight-night-july-15-2020": {
+      "date": "2020-07-16"
+    },
+    "ufc-251": {
+      "date": "2020-07-12"
+    },
+    "ufc-fight-night-june-27-2020": {
+      "date": "2020-06-28"
+    },
+    "ufc-fight-night-2020": {
+      "date": "2020-06-21"
+    },
+    "ufc-fight-night-june-13-2020": {
+      "date": "2020-06-14"
+    },
+    "ufc-250": {
+      "date": "2020-06-07"
+    },
+    "ufc-fight-night-may-30-2020": {
+      "date": "2020-05-31"
+    },
+    "ufc-fight-night-may-16-2020": {
+      "date": "2020-05-17"
+    },
+    "ufc-fight-night-may-13-2020": {
+      "date": "2020-05-14"
+    },
+    "ufc-249": {
+      "date": "2020-05-10"
+    },
+    "ufc-fight-night-march-14-2020": {
+      "date": "2020-03-14"
+    },
+    "ufc-248": {
+      "date": "2020-03-08"
+    },
+    "ufc-fight-night-norfolk-february-29-2020": {
+      "date": "2020-03-01"
+    },
+    "ufc-fight-night-february-23-2020": {
+      "date": "2020-02-23"
+    },
+    "ufc-fight-night-february-15-2020": {
+      "date": "2020-02-16"
+    },
+    "ufc-247": {
+      "date": "2020-02-09"
+    },
+    "ufc-fight-night-raleigh-january-25-blaydes-jds": {
+      "date": "2020-01-26"
+    },
+    "ufc-246": {
+      "date": "2020-01-19"
+    },
+    "ufc-fight-night-december-21-2019": {
+      "date": "2019-12-21"
+    },
+    "ufc-245": {
+      "date": "2019-12-15"
+    },
+    "ufc-fight-night-december-7-2019": {
+      "date": "2019-12-08"
+    },
+    "ufc-fight-night-november-16-2019": {
+      "date": "2019-11-17"
+    },
+    "ufc-fight-night-november-9-2019": {
+      "date": "2019-11-09"
+    },
+    "ufc-244": {
+      "date": "2019-11-03"
+    },
+    "ufc-fight-night-october-26-2019": {
+      "date": "2019-10-26"
+    },
+    "ufc-fight-night-october-18-2019": {
+      "date": "2019-10-19"
+    },
+    "ufc-fight-night-october-12-2019": {
+      "date": "2019-10-13"
+    },
+    "ufc-243": {
+      "date": "2019-10-06"
+    }
+  }
+}

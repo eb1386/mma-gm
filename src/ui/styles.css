@@ -1081,6 +1081,14 @@ td.wrap {
 .landing-pitch .landing-actions { margin-bottom: 0; }
 .landing-start { padding: 7px 16px; font-size: 13px; }
 .landing-points .panel-body { color: var(--text-dim); line-height: 1.5; }
+/* One line pointing at the next real card. A link, not a button: it leaves the app for a plain page. */
+.landing-card {
+  display: flex; flex-wrap: wrap; gap: 2px 10px; align-items: baseline;
+  margin: 0 0 12px; padding: 8px 12px;
+  border: 1px solid var(--border); border-radius: var(--radius); background: var(--bg-raised);
+  color: var(--text); font-size: 12px;
+}
+.landing-card:hover { border-color: var(--border-strong); text-decoration: none; }
 
 /* The track never asks for more than the screen has. A fixed 280px minimum on a phone with 16px
    gutters made a card wider than its column, and the long value cells ran off the right edge. */
@@ -1809,6 +1817,11 @@ body::before {
   }
   .card-table .bt-time {
     order: 10;
+  }
+  /* A number that had a column heading on a wide screen carries its own label when stacked. */
+  .card-table td[data-label]::before {
+    content: attr(data-label) ' ';
+    color: var(--dim);
   }
   .card-table .bt-act {
     order: 11;

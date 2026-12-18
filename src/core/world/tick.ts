@@ -144,7 +144,7 @@ function persistRng(save: SaveGame, rng: Rng): void {
 // Fight resolution
 // ---------------------------------------------------------------------------
 
-function gamePlanForAi(fighter: Fighter, rng: Rng): GamePlanKey[] {
+export function gamePlanForAi(fighter: Fighter, rng: Rng): GamePlanKey[] {
   const plans: GamePlanKey[] = [];
   if (fighter.tendencies.takedownEntry > 0.58) plans.push('takedown-pressure');
   else if (fighter.tendencies.pressure > 0.62) plans.push('pressure');

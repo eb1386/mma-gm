@@ -7,8 +7,12 @@
  * division has an address, a title and real content, and each one leads into the game.
  *
  * Input:  public/data/snapshots.json and the snapshot it marks as latest, dist/ from the app build.
- * Output: dist/fighters.html, dist/fighters/<slug>.html, dist/divisions/<id>.html, dist/sitemap.xml,
- *         dist/robots.txt.
+ * Output: dist/fighters.html, dist/fighters/<slug>.html, dist/divisions/<id>.html, dist/cards.html,
+ *         dist/cards/<slug>.html, dist/sitemap.xml, dist/robots.txt.
+ *
+ * The card pages come from public/data/cards.json, which tools/build-cards.ts writes: each real
+ * upcoming card with the prediction for every bout. They are the search engine's copy of the
+ * predictions screen in the game, and link into it.
  *
  * Run with:  npx vite-node tools/build-pages.ts   (npm run build does it after the app build)
  *
@@ -20,6 +24,7 @@ import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { DIVISIONS, DIVISION_BY_ID } from '../src/core/config/divisions';
 import { GAME_NAME, PROMOTION_ABBREVIATION } from '../src/core/config/branding';
+import { likeliest, type CardBout, type CardsFile, type SimulatedCard } from '../src/core/data/cards';
 import type { SnapshotFile } from '../src/core/data/snapshot';
 import { ovrDisplayed, RATING_KEYS, RATING_LONG_LABEL, type Fighter } from '../src/core/types/fighter';
 
@@ -41,6 +46,15 @@ const asOf = snapshot.meta.snapshotDate;
 const asOfText = new Date(`${asOf}T00:00:00Z`).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
 
 const fighters = (snapshot.fighters as Fighter[]).filter((f) => f.isRealPerson && !f.retired);
+const fighterById = new Map(fighters.map((f) => [f.id, f]));
+const cardsPath = join(DATA, 'cards.json');
+const cardsFile = existsSync(cardsPath) ? (JSON.parse(readFileSync(cardsPath, 'utf8')) as CardsFile) : null;
+/** Build day, United States Eastern, the same clock the card dates are on. */
+const today = new Date().toLocaleDateString('en-CA', { timeZone: 'America/New_York' });
+// A card stays up for a week after it happens, so a link posted before it still lands somewhere.
+const weekAgo = new Date(Date.parse(`${today}T00:00:00Z`) - 7 * 86400000).toISOString().slice(0, 10);
+const cards = (cardsFile?.cards ?? []).filter((c) => c.date >= weekAgo).sort((a, b) => (a.date < b.date ? -1 : 1));
+const cardUrl = (c: SimulatedCard) => `/cards/${c.slug}`;
 const gymName = new Map((snapshot.gyms as { id: string; name: string }[]).map((g) => [g.id, g.name]));
 
 const esc = (s: unknown) =>
@@ -132,7 +146,7 @@ ${opts.jsonLd ? `<script type="application/ld+json">${JSON.stringify(opts.jsonLd
 <body>
 <header class="site">
 <a class="brand" href="/">${GAME_NAME}</a>
-<nav><a href="/fighters">Fighters</a>${DIVISIONS.filter((d) => d.activeUntil === null && d.gender === 'men')
+<nav>${cards.length ? '<a href="/cards">Cards</a>' : ''}<a href="/fighters">Fighters</a>${DIVISIONS.filter((d) => d.activeUntil === null && d.gender === 'men')
     .map((d) => `<a href="${divisionUrl(d.id)}">${esc(d.shortName)}</a>`)
     .join('')}</nav>
 <a class="play" href="${playUrl('site-header')}">Play free</a>
@@ -308,6 +322,94 @@ ${liveDivisions
   urls.push('/fighters');
 }
 
+// ---------------------------------------------------------------- predicted cards
+const pct = (v: number) => Math.round(v * 100);
+const dateText = (iso: string) =>
+  new Date(`${iso}T00:00:00Z`).toLocaleDateString('en-US', { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
+const METHOD_TEXT = { ko: 'KO/TKO', sub: 'submission', dec: 'decision' } as const;
+const appCard = (c: SimulatedCard) => `/predictions/${c.slug}?utm_source=card-page`;
+
+function cornerLink(id: string | null, name: string): string {
+  const f = id ? fighterById.get(id) : null;
+  if (!f) return esc(name);
+  const tag = f.isChampion ? ' <span class="tag">C</span>' : f.isInterimChampion ? ' <span class="tag">IC</span>' : '';
+  return `<a href="${fighterUrl(f)}">${esc(name)}</a>${tag}`;
+}
+
+function boutRow(b: CardBout): string {
+  const p = b.prediction;
+  const what = `${esc(b.divisionId ? DIVISION_BY_ID[b.divisionId].name : b.label)}${b.isTitleFight ? ' <span class="tag">title</span>' : ''}`;
+  if (!p) return `<tr><td>${what}</td><td>${cornerLink(b.aId, b.aName)}</td><td class="num"></td><td>${cornerLink(b.bId, b.bName)}</td><td class="num"></td><td colspan="2">Not predicted: one of the two is not in the roster yet</td></tr>`;
+  const top = likeliest(b)!;
+  const aFav = p.a.win >= p.b.win;
+  const strong = (on: boolean, text: string) => (on ? `<strong>${text}</strong>` : text);
+  return `<tr><td>${what}</td><td>${cornerLink(b.aId, b.aName)}</td><td class="num">${strong(aFav, `${pct(p.a.win)}%`)}</td><td>${cornerLink(b.bId, b.bName)}</td><td class="num">${strong(!aFav, `${pct(p.b.win)}%`)}</td><td>${esc(top.name)} by ${METHOD_TEXT[top.method]}</td><td class="num">${pct(p.distance)}%</td></tr>`;
+}
+
+const record = cardsFile?.trackRecord ?? null;
+const trackText = record
+  ? `Checked against ${record.fights} real fights, each called with ratings made before it was fought, the pick won ${pct(record.accuracy)}% of the time.`
+  : '';
+
+for (const card of cards) {
+  const main = card.bouts[0];
+  const mainPick = likeliest(main);
+  const predicted = card.bouts.filter((b) => b.prediction);
+  const spread = (b: CardBout) => Math.abs(b.prediction!.a.win - b.prediction!.b.win);
+  const closest = [...predicted].sort((x, y) => spread(x) - spread(y))[0];
+  const lock = [...predicted].sort((x, y) => spread(y) - spread(x))[0];
+  const finish = [...predicted].sort((x, y) => x.prediction!.distance - y.prediction!.distance)[0];
+  const happened = card.date < today;
+  const title = `${card.name} predictions: every fight called by ${GAME_NAME}`;
+  const description = `${GAME_NAME}'s prediction for every bout on ${card.name}.${mainPick ? ` ${mainPick.name} wins the main event ${pct(mainPick.win)}% of the time, most often by ${METHOD_TEXT[mainPick.method]}.` : ''} ${trackText}`.trim();
+  const mainIds = [main.aId, main.bId].map((id) => (id ? fighterById.get(id) : null)).filter((f): f is Fighter => !!f);
+  const body = `
+<h1>${esc(card.name)} predictions</h1>
+<p class="sub">${esc(dateText(card.date))}${card.city ? ` · ${esc(card.city)}` : ''}${happened ? ' · this card has taken place' : ''}</p>
+<section class="panel"><h2>The picks</h2><div class="body"><dl>
+${mainPick ? `<dt>Main event</dt><dd>${esc(mainPick.name)}, ${pct(mainPick.win)}%, most often by ${METHOD_TEXT[mainPick.method]}</dd>` : ''}
+${lock ? `<dt>Biggest favourite</dt><dd>${esc(likeliest(lock)!.name)}, ${pct(likeliest(lock)!.win)}%</dd>` : ''}
+${closest ? `<dt>Closest fight</dt><dd>${esc(closest.aName)} against ${esc(closest.bName)}, ${pct(closest.prediction!.a.win)}% to ${pct(closest.prediction!.b.win)}%</dd>` : ''}
+${finish ? `<dt>Least likely to reach the judges</dt><dd>${esc(finish.aName)} against ${esc(finish.bName)}, a finish ${100 - pct(finish.prediction!.distance)}% of the time</dd>` : ''}
+</dl></div></section>
+<section class="panel"><h2>The card</h2>
+<div style="overflow-x:auto"><table><thead><tr><th>Division</th><th>Fighter</th><th class="num">Wins</th><th>Fighter</th><th class="num">Wins</th><th>Most likely result</th><th class="num">Goes to the judges</th></tr></thead><tbody>
+${card.bouts.map(boutRow).join('\n')}
+</tbody></table></div>
+<div class="body"><a href="${appCard(card)}">Open this card in ${GAME_NAME}</a> for how each fighter wins.</div></section>
+<div class="panel cta body">
+<p><strong>Think it has this wrong?</strong> Take over either fighter's career in ${GAME_NAME}, a free MMA career simulator, and fight it yourself: plan the camp, make the weight and pick the game plan.</p>
+${mainIds.map((f) => `<a class="play" href="/new?fighter=${encodeURIComponent(f.id)}&amp;utm_source=card-page">Play as ${esc(f.firstName || f.name)}</a>`).join('\n')}
+</div>
+<section class="panel"><h2>How these are made</h2><div class="body"><p style="margin:0">Who wins comes from the gap between the two fighters' ratings in ${GAME_NAME}, their ages and how long each has been out, turned into a chance by a curve fitted to real results. How it ends comes from fighting each bout ${cardsFile!.fightsPerBout.toLocaleString('en-US')} times in the game's fight engine. ${esc(trackText)} Nobody calls this sport much better than two fights in three. Ratings are the game's own model of each fighter as of ${esc(asOfText)}; bouts are as announced then and can change. This is a game's opinion, not a betting line and not advice.</p></div></section>`;
+  write(`cards/${card.slug}.html`, page({ path: cardUrl(card), title, description, body, jsonLd: breadcrumb([[GAME_NAME, '/'], ['Cards', '/cards'], [card.name, cardUrl(card)]]) }));
+  urls.push(cardUrl(card));
+}
+
+if (cards.length) {
+  const body = `
+<h1>Predictions for the upcoming cards</h1>
+<p class="sub">Every announced bout, called by ${GAME_NAME}'s ratings. ${esc(trackText)}</p>
+${cards
+  .map((c) => {
+    const p = likeliest(c.bouts[0]);
+    return `<section class="panel"><h2>${esc(dateText(c.date))}${c.city ? ` · ${esc(c.city)}` : ''}</h2><div class="body"><p style="margin:0 0 4px;font-size:15px;font-weight:600"><a href="${cardUrl(c)}">${esc(c.name)}</a></p><p style="margin:0;color:var(--dim)">${c.bouts.length} bouts.${p ? ` Main event: ${esc(p.name)}, ${pct(p.win)}%, most often by ${METHOD_TEXT[p.method]}.` : ''} <a href="${cardUrl(c)}">See every fight</a></p></div></section>`;
+  })
+  .join('\n')}
+<div class="panel cta body">
+<p><strong>${GAME_NAME} is a free MMA career and management simulator.</strong> The ratings behind these picks are the ones every career in the game is played with.</p>
+<a class="play" href="${playUrl('card-index')}">Play free</a>
+</div>`;
+  write('cards.html', page({
+    path: '/cards',
+    title: `Predictions for the upcoming fight cards in ${GAME_NAME}`,
+    description: `Predictions for every bout on the next announced cards, from ${GAME_NAME}'s fighter ratings. ${trackText}`.trim(),
+    body,
+    jsonLd: breadcrumb([[GAME_NAME, '/'], ['Cards', '/cards']]),
+  }));
+  urls.push('/cards');
+}
+
 // ---------------------------------------------------------------- sitemap and robots
 urls.push('/privacy');
 writeFileSync(
@@ -318,4 +420,4 @@ writeFileSync(
 );
 writeFileSync(join(DIST, 'robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`);
 
-console.log(`pages: ${fighters.length} fighters, ${liveDivisions.length} divisions, 1 index. sitemap: ${urls.length} urls. snapshot ${asOf}.`);
+console.log(`pages: ${fighters.length} fighters, ${liveDivisions.length} divisions, 1 index, ${cards.length} cards. sitemap: ${urls.length} urls. snapshot ${asOf}.`);

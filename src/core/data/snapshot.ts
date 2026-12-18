@@ -41,7 +41,7 @@ export interface SnapshotIndex {
 declare const __VITE_BASE__: string | undefined;
 
 /** Base path for bundled snapshot files. Works under any deployment sub path. */
-function dataBase(): string {
+export function dataBase(): string {
   const meta = import.meta as unknown as { env?: { BASE_URL?: string } };
   return `${meta.env?.BASE_URL ?? '/'}data/`;
 }

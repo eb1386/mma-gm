@@ -19,6 +19,7 @@ import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { BUILDS, inferBuild } from '../src/core/config/builds';
 import { DIVISIONS, DIVISION_BY_ID, divisionFromLabel, type DivisionId } from '../src/core/config/divisions';
+import { walkHistory, type PastResult, type RealFight } from '../src/core/predict/history';
 import { deriveRatings, deriveTendencies, RATING_PIPELINE_VERSION, type SourcedAthleteStats } from '../src/core/data/ratings-pipeline';
 import { determineActivityStatus, normalizeName } from '../src/core/data/provider';
 import type { SnapshotFile } from '../src/core/data/snapshot';
@@ -98,6 +99,31 @@ const corrections: Record<string, Partial<RawAthlete> & { activityStatus?: strin
   : {};
 
 const snapshotDate: IsoDate = (rankingsRaw.fetchedAt ?? new Date().toISOString()).slice(0, 10);
+
+// Real results, bout by bout (tools/build-fight-history.ts). The profile page shows a win streak
+// only when it is long enough to boast about and never shows a losing streak, so 21 fighters in
+// 911 had a streak on record and nobody had ever lost two in a row. The results say what each
+// fighter's streak actually is. (Only the win streak is used for now; see where it is set.)
+const FIGHTS = join(IN_DIR, 'fights.json');
+const realStandings = existsSync(FIGHTS)
+  ? walkHistory(
+      (JSON.parse(readFileSync(FIGHTS, 'utf8')) as { fights: RealFight[] }).fights.filter((f) => f.date <= snapshotDate),
+      () => undefined
+    )
+  : new Map<string, { results: PastResult[] }>();
+/** Current run of wins or of losses over the results on record. A draw ends either run. */
+function streaksFromResults(slug: string): { wins: number; losses: number } {
+  const results = realStandings.get(slug)?.results ?? [];
+  let wins = 0;
+  let losses = 0;
+  for (let i = results.length - 1; i >= 0; i--) {
+    const won = results[i].won;
+    if (won === true && losses === 0) wins++;
+    else if (won === false && wins === 0) losses++;
+    else break;
+  }
+  return { wins, losses };
+}
 const snapshotId = `ufc-official-${snapshotDate}`;
 const rng = new Rng(`snapshot-${snapshotId}`);
 
@@ -387,6 +413,7 @@ for (const [slug, rawIn] of Object.entries(athletes)) {
   };
 
   const derived = deriveRatings(stats);
+  const fromResults = streaksFromResults(slug);
   const build = inferBuild(a.heightIn, a.reachIn, division.priors.heightIn.mean);
   const buildProfile = BUILDS[build];
 
@@ -490,7 +517,14 @@ for (const [slug, rawIn] of Object.entries(athletes)) {
       decLosses: 0,
     },
     boutIds: [],
-    winStreak: a.winStreak ?? 0,
+    // The profile's own win streak when it shows one (it counts the whole career), else the run of
+    // wins over the real results on record. Only the win streak: filling in real losing streaks
+    // and real layoff dates as well was tried against the game (tools/probe, twelve weeks, several
+    // seeds) and it put five really ranked fighters out of the rankings in the first week and
+    // about ten by the third month, where the real rankings still list them. The game's ranking
+    // model is harder on a slump and a layoff than the real panel is, so those two stay as they
+    // were until that model is retuned against real ranking movement.
+    winStreak: a.winStreak ?? fromResults.wins,
     lossStreak: a.lossStreak ?? 0,
     // The card a fighter was found on is the date of their last bout, a sourced fact. Ranked
     // fighters have no such date in the source, and the save seeds a plausible one for them.

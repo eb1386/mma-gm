@@ -1,0 +1,14 @@
+{
+  "slope": 0.1293,
+  "factors": {
+    "age": -0.2717,
+    "long layoff": -0.5049
+  },
+  "fights": 125,
+  "accuracy": 0.712,
+  "logLoss": 0.6103,
+  "engine": null,
+  "from": "2026-08-01",
+  "to": "2026-12-12",
+  "builtAt": "2026-12-18T23:12:32.106Z"
+}
