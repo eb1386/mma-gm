@@ -1,3 +1,4 @@
+import { internProvenance } from './intern';
 import { get, set, keys, setMany, update, createStore, promisifyRequest, type UseStore } from 'idb-keyval';
 import type { SaveGame, SaveIndexEntry } from '../types/save';
 import { SAVE_SCHEMA_VERSION } from '../types/save';
@@ -99,8 +100,16 @@ function indexEntryFor(save: SaveGame): SaveIndexEntry {
  * cannot describe (a damaged import with no snapshot) used to leave a full record behind with no
  * entry, which nothing listed and nothing could delete.
  */
+/** Fighter maps whose citations have already been shared, so the pass runs once per career. */
+const compacted = new WeakSet<object>();
+
 export function saveGame(save: SaveGame): Promise<void> {
   return serialized(async () => {
+    // Once per loaded career, whatever way it arrived: new, opened, or brought in from a file.
+    if (!compacted.has(save.fighters)) {
+      internProvenance(save);
+      compacted.add(save.fighters);
+    }
     save.updatedAt = new Date().toISOString();
     const entry = indexEntryFor(save);
     const index = (await get<SaveIndexEntry[]>(INDEX_KEY)) ?? [];

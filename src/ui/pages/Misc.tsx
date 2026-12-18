@@ -3,6 +3,7 @@ import { Link, useNavigate } from 'react-router-dom';
 import { DIVISIONS } from '@core/config/divisions';
 import { formatDate } from '@core/types/common';
 import { hallOfFameScore } from '@core/world/history';
+import { settleHandledPress } from '@core/world/fightweek';
 import { estimateSaveSize, importSaveFromFile, listSaves, loadGame } from '@core/save/store';
 import { applyTheme, exportSave } from '../native';
 import type { SaveIndexEntry } from '@core/types/save';
@@ -309,6 +310,20 @@ export function SettingsPage() {
           <label className="row tight mb">
             <input type="checkbox" checked={save.settings.autoAdvanceStopsOnDecision} onChange={(e) => set('autoAdvanceStopsOnDecision', e.target.checked)} />
             <span className="small">Stop auto advance when a decision appears</span>
+          </label>
+          <label className="row tight mb">
+            <input
+              type="checkbox"
+              checked={save.settings.pressHandledForYou ?? false}
+              onChange={(e) =>
+                mutate((s) => {
+                  s.settings.pressHandledForYou = e.target.checked;
+                  // A fight week already open closes its press stages now, not at the next one.
+                  settleHandledPress(s);
+                })
+              }
+            />
+            <span className="small">Skip media day and press conferences. Your team gives safe answers: no hype gained, nothing lost</span>
           </label>
         </Panel>
 

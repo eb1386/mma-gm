@@ -236,6 +236,12 @@ function persistUnlessDeleted(save: SaveGame | null): Promise<void> {
 }
 
 /**
+ * Operations whose work is instant and moves no time. They do not hold the screen for the write
+ * that follows them; see runOperation.
+ */
+const QUICK_KINDS: OperationKind[] = ['other', 'resolve-stage'];
+
+/**
  * Writes any pending debounced save immediately.
  *
  * The 700ms debounce means a change made just before the tab closes or the career is swapped was
@@ -514,17 +520,31 @@ export const useGame = create<GameState>((set, get) => ({
     if (!kind.startsWith('advance') && result.ok && !result.noOpReason && recap?.stoppedBecause) {
       set({ lastReport: { ...recap, stoppedBecause: null } });
     }
-    report('saving', 'Saving Career');
-    try {
-      // A career deleted while this was running stays deleted. Writing it here put it back.
-      if (!deletedSaveIds.has(save.saveId)) {
-        await saveGame(save);
-        clearSaveError();
+    if (QUICK_KINDS.includes(kind)) {
+      // An answer in the inbox, an offer accepted, a fight week stage: the work is instant, and the
+      // write is not. A career is ten megabytes and more, and copying it to storage took longer
+      // than everything else the click did, with the screen locked until it finished. These now
+      // hand the write to the same short delay a page change uses, so the screen is free at once
+      // and several answers in a row cost one write instead of one each. Closing the tab or
+      // starting an advance still writes first, exactly as it does for a page change.
+      if (persistTimer) clearTimeout(persistTimer);
+      persistTimer = setTimeout(() => {
+        persistTimer = null;
+        void persistUnlessDeleted(get().save);
+      }, 700);
+    } else {
+      report('saving', 'Saving Career');
+      try {
+        // A career deleted while this was running stays deleted. Writing it here put it back.
+        if (!deletedSaveIds.has(save.saveId)) {
+          await saveGame(save);
+          clearSaveError();
+        }
+      } catch (err) {
+        const message = err instanceof Error ? err.message : String(err);
+        set({ busy: false, cancelRequested: false, saveError: message, operation: { kind, label, phase: 'failed', detail: `Saved state could not be written: ${message}`, progress: null, startedAt: Date.now() } });
+        return { ...result, ok: false, error: message };
       }
-    } catch (err) {
-      const message = err instanceof Error ? err.message : String(err);
-      set({ busy: false, cancelRequested: false, saveError: message, operation: { kind, label, phase: 'failed', detail: `Saved state could not be written: ${message}`, progress: null, startedAt: Date.now() } });
-      return { ...result, ok: false, error: message };
     }
 
     const canceled = result.stoppedBecause === STOPPED_AT_REQUEST;

@@ -195,7 +195,36 @@ export function ensureFightWeekTasks(save: SaveGame, boutId: BoutId): FightWeekT
     save.fightWeek[id] = task;
     created.push(task);
   }
+  settleHandledPress(save);
   return created;
+}
+
+/** The stages that are a room full of questions. */
+const PRESS_STAGES: FightWeekStage[] = ['media-day', 'press-conference'];
+export const PRESS_HANDLED_OUTCOME = 'Handled by your team with safe answers. No headlines made.';
+
+/**
+ * Closes media day and the press conference when the player has asked for them to be handled.
+ *
+ * They are recorded as attended, not skipped: skipping costs goodwill, and a player who would
+ * rather not answer the same questions before every fight is not snubbing anybody. The price is
+ * that the safe answers move nothing, so the hype a good press conference earns is given up.
+ * Safe to call at any time; it returns how many stages it closed.
+ */
+export function settleHandledPress(save: SaveGame): number {
+  if (!save.settings.pressHandledForYou || !save.fightWeek) return 0;
+  let closed = 0;
+  for (const task of Object.values(save.fightWeek)) {
+    if (task.status === 'complete' || task.status === 'skipped' || !PRESS_STAGES.includes(task.stage)) continue;
+    // A session already under way is the player's to finish.
+    const kind = task.stage === 'media-day' ? 'media-day' : 'press-conference';
+    if (save.pressers?.[`presser-${task.boutId}-${kind}`]?.questions.some((q) => q.selectedKey)) continue;
+    task.status = 'complete';
+    task.resolvedOn = task.dueOn;
+    task.outcome = PRESS_HANDLED_OUTCOME;
+    closed++;
+  }
+  return closed;
 }
 
 function detailFor(save: SaveGame, boutId: BoutId, stage: FightWeekStage): string {

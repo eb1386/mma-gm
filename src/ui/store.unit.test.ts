@@ -49,6 +49,36 @@ describe('the autosave', () => {
     expect(saveGame).toHaveBeenCalledTimes(1);
   });
 
+  it('does not hold the screen for the write after a quick action', async () => {
+    // The write never finishes in this test. An inbox answer used to wait for it with the screen
+    // locked, which on a large career was most of the time the click took.
+    saveGame.mockImplementation(() => new Promise<undefined>(() => undefined));
+    const run = useGame.getState().runOperation('other', 'Answering', () => ({
+      ok: true,
+      noOpReason: null,
+      error: null,
+      fromDate: null,
+      toDate: null,
+      daysAdvanced: 0,
+      eventsResolved: [],
+      headlines: [],
+      stoppedBecause: null,
+      navigateTo: null,
+      summary: '',
+    }));
+    await vi.advanceTimersByTimeAsync(50);
+    await run;
+    expect(useGame.getState().busy).toBe(false);
+    expect(saveGame).toHaveBeenCalledTimes(0);
+    // Two more answers inside the delay still cost one write.
+    await vi.advanceTimersByTimeAsync(300);
+    useGame.getState().mutate((s) => {
+      s.saveName = 'Again';
+    });
+    await vi.advanceTimersByTimeAsync(800);
+    expect(saveGame).toHaveBeenCalledTimes(1);
+  });
+
   it('puts the queued write back when the operation fails', async () => {
     useGame.getState().mutate((s) => {
       s.saveName = 'Changed';

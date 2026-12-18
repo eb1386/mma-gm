@@ -58,6 +58,12 @@ export interface SaveSettings {
   allowTenTen: boolean;
   allowTenSeven: boolean;
   autoAdvanceStopsOnDecision: boolean;
+  /**
+   * Media day and the press conference are handled by the player's team: marked attended with safe
+   * answers, so nothing is gained and nothing is lost, and the calendar does not stop for them.
+   * Optional so a save from before the setting reads as off.
+   */
+  pressHandledForYou?: boolean;
   simSpeed: 'slow' | 'normal' | 'fast';
   /** Number of Monte Carlo paths used when recomputing Pot. */
   potPaths: number;

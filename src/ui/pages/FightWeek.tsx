@@ -367,6 +367,24 @@ function PresserStage({ task, busy, onComplete, mutate }: { task: FightWeekTask;
       <p className="small dim">
         {answered} of {session.questions.length} questions answered.
       </p>
+      {/* Offered only before the first answer: after that the room has heard something, and walking
+          out is not the same thing as not turning up. */}
+      {answered === 0 && (
+        <div className="row mb">
+          <button
+            disabled={busy}
+            onClick={() =>
+              onComplete(() => {
+                skipStage(save, task.id, 'Declined the obligation.');
+                return `${stageLabel(task.stage)} skipped.`;
+              })
+            }
+          >
+            Skip it
+          </button>
+          <span className="small dim">Skipping costs a little attention and goodwill. Settings can have your team handle these for you at no cost.</span>
+        </div>
+      )}
       {session.questions.map((q) => (
         <div key={q.id} className="social-item">
           <div className="src">Asked by {q.askedBy}</div>
