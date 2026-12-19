@@ -92,18 +92,19 @@
         "exact": 0.4098
       },
       "model": {
-        "logLoss": 1.5097,
-        "exact": 0.418
+        "logLoss": 1.4862,
+        "exact": 0.3607
       },
       "distance": {
         "odds": 0.6217,
-        "model": 0.6577
+        "model": 0.6448
       }
     }
   },
   "method": {
     "fights": 3378,
     "ownWeight": 2,
+    "elsewhereWeight": 2,
     "classWeight": 30,
     "decision": {
       "all": 0.4882,
@@ -272,21 +273,23 @@
       }
     },
     "decisionWeights": [
-      0.0183,
-      1.2052,
-      0.3458,
-      0.3147
+      0.2307,
+      1.2006,
+      0.2726,
+      0.322,
+      0.2987
     ],
     "knockoutWeights": [
-      -0.2177,
-      1.2778,
-      0.9389,
-      0.271
+      -0.1629,
+      1.2726,
+      0.7398,
+      0.2801,
+      0.5253
     ]
   },
   "from": "2026-08-01",
   "to": "2026-12-12",
-  "builtAt": "2026-12-19T00:01:59.809Z",
+  "builtAt": "2026-12-19T00:35:53.044Z",
   "higherRatedWon": 0.6747967479674797,
   "ratingsAlone": {
     "accuracy": 0.68,

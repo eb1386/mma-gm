@@ -27,7 +27,7 @@ import { divisionFromLabel } from '../src/core/config/divisions';
 import type { SnapshotFile } from '../src/core/data/snapshot';
 import { settleCard, type CardBout, type CardsFile, type PublishedCard, type SettledCard, type SimulatedCard } from '../src/core/data/cards';
 import { ELO_START, finishedLastTime, layoffDays, recentForm, walkHistory, type RealFight } from '../src/core/predict/history';
-import { predictBout, tallyOf } from '../src/core/predict/method';
+import { predictBout, tallyOf, winsElsewhere } from '../src/core/predict/method';
 import { CALIBRATION, winProbability, type CornerFacts } from '../src/core/predict/model';
 import { ovrRaw, type Fighter } from '../src/core/types/fighter';
 
@@ -66,7 +66,12 @@ function factsFor(f: Fighter, date: string): CornerFacts {
   };
 }
 
-const tallyFor = (f: Fighter) => tallyOf(standings.get(f.id.replace(/^ufc-/, '')));
+// The fight record, and the rest of the career's wins from the profile's totals.
+const tallyFor = (f: Fighter) => {
+  const standing = standings.get(f.id.replace(/^ufc-/, ''));
+  const career = f.record.wins > 0 ? { ko: f.methods.koWins, sub: f.methods.subWins, dec: f.methods.decWins } : null;
+  return tallyOf(standing, career ? winsElsewhere(career, tallyOf(standing, null, snapshot.meta.snapshotDate).wins) : null);
+};
 
 const decode = (s: string) =>
   s

@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { ELO_START, finishedLastTime, layoffDays, methodOf, recentForm, walkHistory, type RealFight } from './history';
-import { classDecisionRate, classKnockoutRate, methodGiven, predictBout, tallyOf, type MethodTally } from './method';
+import { classDecisionRate, classKnockoutRate, methodGiven, predictBout, tallyOf, winsElsewhere, type MethodTally } from './method';
 import { CALIBRATION, combine, factorGaps, winProbability, type Calibration, type CornerFacts } from './model';
 
 const corner = (over: Partial<CornerFacts> = {}): CornerFacts => ({ ovr: 75, age: 29, heightIn: 70, reachIn: 72, elo: ELO_START, form: 0, layoffDays: 150, finishedLast: false, ...over });
@@ -104,10 +104,11 @@ describe('standing from real results', () => {
 });
 
 describe('how a fight ends, from the records', () => {
-  const none: MethodTally = { wins: { ko: 0, sub: 0, dec: 0 }, losses: { ko: 0, sub: 0, dec: 0 } };
-  const tally = (wins: Partial<MethodTally['wins']>, losses: Partial<MethodTally['losses']> = {}): MethodTally => ({
+  const none: MethodTally = { wins: { ko: 0, sub: 0, dec: 0 }, losses: { ko: 0, sub: 0, dec: 0 }, elsewhere: null };
+  const tally = (wins: Partial<MethodTally['wins']>, losses: Partial<MethodTally['losses']> = {}, elsewhere: MethodTally['elsewhere'] = null): MethodTally => ({
     wins: { ...none.wins, ...wins },
     losses: { ...none.losses, ...losses },
+    elsewhere,
   });
   const c = CALIBRATION.method;
 
@@ -122,8 +123,38 @@ describe('how a fight ends, from the records', () => {
         { date: '2026-05-01', won: true, method: 'other', opponent: 'v' },
       ],
     });
-    expect(t).toEqual({ wins: { ko: 1, sub: 0, dec: 1 }, losses: { ko: 0, sub: 1, dec: 0 } });
+    expect(t).toEqual({ wins: { ko: 1, sub: 0, dec: 1 }, losses: { ko: 0, sub: 1, dec: 0 }, elsewhere: null });
     expect(tallyOf(null)).toEqual(none);
+  });
+
+  it('can stop the count at a date, and works out the career wins that are not on the record', () => {
+    const standing = {
+      elo: ELO_START,
+      results: [
+        { date: '2025-01-01', won: true, method: 'ko' as const, opponent: 'x' },
+        { date: '2026-06-01', won: true, method: 'ko' as const, opponent: 'y' },
+      ],
+    };
+    expect(tallyOf(standing, null, '2026-01-01').wins.ko).toBe(1);
+    // Nineteen career knockouts, two of them on the record: seventeen came elsewhere.
+    expect(winsElsewhere({ ko: 19, sub: 3, dec: 2 }, tallyOf(standing).wins)).toEqual({ ko: 17, sub: 3, dec: 2 });
+    // The two sources can class a stoppage differently. A count never goes below zero.
+    expect(winsElsewhere({ ko: 1, sub: 0, dec: 4 }, { ko: 2, sub: 0, dec: 1 })).toEqual({ ko: 0, sub: 0, dec: 3 });
+  });
+
+  it('reads a knockout artist\'s whole career, not only the fights on the record', () => {
+    // Seven knockouts in seven on the record; then the same with twelve more knockouts before them.
+    const onRecord = tally({ ko: 7 });
+    const whole = tally({ ko: 7 }, {}, { ko: 12, sub: 0, dec: 0 });
+    const decisionsBefore = tally({ ko: 7 }, {}, { ko: 0, sub: 0, dec: 12 });
+    const a = methodGiven(c, onRecord, none, 'welterweight', 3);
+    const b = methodGiven(c, whole, none, 'welterweight', 3);
+    const d = methodGiven(c, decisionsBefore, none, 'welterweight', 3);
+    expect(a.ko).toBeGreaterThan(0.5);
+    expect(b.ko).toBeGreaterThan(a.ko);
+    expect(d.ko).toBeLessThan(a.ko);
+    // No amount of record makes a knockout certain: the other fighter has a say.
+    expect(b.ko).toBeLessThan(0.9);
   });
 
   it('gives a fighter with no record the usual split for the weight class', () => {
@@ -180,6 +211,9 @@ describe('how a fight ends, from the records', () => {
     expect(c.decisionWeights[1]).toBeGreaterThan(0.8);
     expect(c.decisionWeights[2]).toBeGreaterThan(0);
     expect(c.decisionWeights[3]).toBeGreaterThan(0);
+    // Career wins elsewhere carry weight of their own on both curves.
+    expect(c.decisionWeights[4]).toBeGreaterThan(0);
+    expect(c.knockoutWeights[4]).toBeGreaterThan(0);
     expect(CALIBRATION.market?.fights ?? 0).toBeGreaterThanOrEqual(100);
     expect(['ahead', 'level', 'behind']).toContain(CALIBRATION.market?.verdict);
   });

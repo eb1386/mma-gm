@@ -31,7 +31,7 @@ import { fileURLToPath } from 'node:url';
 import { divisionFromLabel } from '../src/core/config/divisions';
 import type { SnapshotFile } from '../src/core/data/snapshot';
 import { finishedLastTime, layoffDays, recentForm, walkHistory, type RealFight, type Standing } from '../src/core/predict/history';
-import { methodGiven, methodInputs, predictBout, tallyOf, type MethodCalibration, type MethodTally } from '../src/core/predict/method';
+import { methodGiven, methodInputs, predictBout, tallyOf, winsElsewhere, type Inputs, type MethodCalibration, type MethodTally, type Weights } from '../src/core/predict/method';
 import { FACTOR_NAMES, combine, factorGaps, type Calibration, type CornerFacts, type FactorName } from '../src/core/predict/model';
 import { Rng } from '../src/core/rng';
 import { simulateMatchup } from '../src/core/sim/matchup';
@@ -48,6 +48,8 @@ interface Rated {
   age: number | null;
   heightIn: number | null;
   reachIn: number | null;
+  /** Career wins by knockout, submission and decision, as the profile gave them on the roster's date. */
+  career?: [number, number, number];
 }
 interface LedgerEntry {
   /** The roster's date. Fights after the following day are scored with it. */
@@ -70,7 +72,7 @@ const entryFrom = (snapshot: SnapshotFile, source: LedgerEntry['source']): Ledge
   fighters: Object.fromEntries(
     (snapshot.fighters as Fighter[])
       .filter((f) => f.isRealPerson)
-      .map((f) => [f.id.replace(/^ufc-/, ''), { ovr: Math.round(ovrRaw(f.ratings) * 100) / 100, age: f.ageAtSnapshot ?? null, heightIn: f.heightIn ?? null, reachIn: f.reachIn ?? null }])
+      .map((f) => [f.id.replace(/^ufc-/, ''), { ovr: Math.round(ovrRaw(f.ratings) * 100) / 100, age: f.ageAtSnapshot ?? null, heightIn: f.heightIn ?? null, reachIn: f.reachIn ?? null, ...(f.record.wins > 0 ? { career: [f.methods.koWins, f.methods.subWins, f.methods.decWins] as [number, number, number] } : {}) }])
   ),
 });
 
@@ -376,6 +378,21 @@ interface MethodRow {
   redWon: boolean;
   way: Way;
 }
+/**
+ * A fighter's career wins that are not on the fight record, as known before `date`: the totals on
+ * the newest roster made before the fight, less the wins on record up to that roster. For a fight
+ * older than every roster, the oldest roster that has the fighter is used the same way. Those wins
+ * all came before the fight record began for that fighter, so the figure does not depend on which
+ * roster it is read from, and nothing about the fight in hand is in it.
+ */
+const recordByFighter = walkHistory(fights, () => undefined);
+function elsewhereBefore(slug: string, date: string): MethodTally['elsewhere'] {
+  const having = ledger.entries.filter((e) => e.fighters[slug]?.career);
+  const entry = [...having].reverse().find((e) => dayAfter(e.date) < date) ?? having[0];
+  if (!entry) return null;
+  const [ko, sub, dec] = entry.fighters[slug].career!;
+  return winsElsewhere({ ko, sub, dec }, tallyOf(recordByFighter.get(slug), null, entry.date).wins);
+}
 const methodRows: MethodRow[] = [];
 walkHistory(fights, (fight, red: Standing, blue: Standing) => {
   if ((fight.winner !== 'red' && fight.winner !== 'blue') || (fight.method !== 'ko' && fight.method !== 'sub' && fight.method !== 'dec')) return;
@@ -385,8 +402,8 @@ walkHistory(fights, (fight, red: Standing, blue: Standing) => {
     date: fight.date,
     division: divisionFromLabel(fight.label.replace(/\s*(Interim\s+)?(Title\s+)?Bout\s*$/i, '')),
     rounds: fight.order === 0 || title ? 5 : 3,
-    red: tallyOf(red),
-    blue: tallyOf(blue),
+    red: tallyOf(red, elsewhereBefore(fight.red, fight.date)),
+    blue: tallyOf(blue, elsewhereBefore(fight.blue, fight.date)),
     redWon: fight.winner === 'red',
     way: fight.method,
   });
@@ -395,23 +412,21 @@ const winnerOf = (r: MethodRow) => (r.redWon ? r.red : r.blue);
 const loserOf = (r: MethodRow) => (r.redWon ? r.blue : r.red);
 
 /** Logistic regression with an intercept, by gradient descent. Inputs here are all near unit scale. */
-function fitCurve(xs: number[][], ys: number[]): [number, number, number, number] {
-  const w = [0, 0, 0, 0];
+function fitCurve(xs: Inputs[], ys: number[]): Weights {
+  const w = [0, 0, 0, 0, 0];
   for (let it = 0; it < 4000; it++) {
-    const g = [0, 0, 0, 0];
+    const g = [0, 0, 0, 0, 0];
     xs.forEach((x, i) => {
-      const e = sigmoid(w[0] + w[1] * x[0] + w[2] * x[1] + w[3] * x[2]) - ys[i];
+      const e = sigmoid(w[0] + w[1] * x[0] + w[2] * x[1] + w[3] * x[2] + w[4] * x[3]) - ys[i];
       g[0] += e;
-      g[1] += e * x[0];
-      g[2] += e * x[1];
-      g[3] += e * x[2];
+      for (let j = 0; j < 4; j++) g[j + 1] += e * x[j];
     });
-    for (let j = 0; j < 4; j++) w[j] -= (0.5 * g[j]) / xs.length;
+    for (let j = 0; j < 5; j++) w[j] -= (0.5 * g[j]) / xs.length;
   }
-  return w as [number, number, number, number];
+  return w as Weights;
 }
 
-function fitMethod(data: MethodRow[], ownWeight: number): MethodCalibration {
+function fitMethod(data: MethodRow[], ownWeight: number, elsewhereWeight: number, useElsewhere = true): MethodCalibration {
   const decision: MethodCalibration['decision'] = { all: data.filter((r) => r.way === 'dec').length / data.length, byClass: {} };
   const finishes = data.filter((r) => r.way !== 'dec');
   const knockout: MethodCalibration['knockout'] = { all: finishes.filter((r) => r.way === 'ko').length / finishes.length, byClass: {} };
@@ -425,10 +440,12 @@ function fitMethod(data: MethodRow[], ownWeight: number): MethodCalibration {
     cell[0] += r.way === 'ko' ? 1 : 0;
     cell[1]++;
   }
-  const c: MethodCalibration = { fights: data.length, ownWeight, classWeight: 30, decision, knockout, decisionWeights: [0, 1, 0, 0], knockoutWeights: [0, 1, 0, 0] };
+  const c: MethodCalibration = { fights: data.length, ownWeight, elsewhereWeight, classWeight: 30, decision, knockout, decisionWeights: [0, 1, 0, 0, 0], knockoutWeights: [0, 1, 0, 0, 0] };
+  // Without the career input its column is all zeros, which leaves its weight at zero.
+  const mask = (x: Inputs): Inputs => (useElsewhere ? x : [x[0], x[1], x[2], 0]);
   const inputs = (r: MethodRow) => methodInputs(c, winnerOf(r), loserOf(r), r.division, r.rounds);
-  c.decisionWeights = fitCurve(data.map((r) => inputs(r).decision), data.map((r) => (r.way === 'dec' ? 1 : 0)));
-  c.knockoutWeights = fitCurve(finishes.map((r) => inputs(r).knockout), finishes.map((r) => (r.way === 'ko' ? 1 : 0)));
+  c.decisionWeights = fitCurve(data.map((r) => mask(inputs(r).decision)), data.map((r) => (r.way === 'dec' ? 1 : 0)));
+  c.knockoutWeights = fitCurve(finishes.map((r) => mask(inputs(r).knockout)), finishes.map((r) => (r.way === 'ko' ? 1 : 0)));
   return c;
 }
 /** Mean log loss of the way the fight ended, given who won it. */
@@ -440,22 +457,30 @@ const beforeLedger = methodRows.filter((r) => r.date <= firstRoster.date);
 const splitAt = beforeLedger[Math.floor(beforeLedger.length * 0.75)].date;
 const inner = { fit: beforeLedger.filter((r) => r.date < splitAt), check: beforeLedger.filter((r) => r.date >= splitAt) };
 let ownWeight = 2;
+let elsewhereWeight = 2;
 let bestInner = Infinity;
 console.log(`\n  how a fight ends, from the records: ${methodRows.length} fights with a result, ${beforeLedger.length} before the first roster`);
-for (const k of [2, 4, 8, 16]) {
-  const loss = methodLoss(fitMethod(inner.fit, k), inner.check);
-  console.log(`    own fights weighted as ${String(k).padStart(2)}: log loss ${loss.toFixed(4)} on the ${inner.check.length} earlier fights from ${splitAt} that it was not fitted to`);
-  if (loss < bestInner - 1e-4) {
-    bestInner = loss;
-    ownWeight = k;
+console.log(`    on the ${inner.check.length} earlier fights from ${splitAt}, fitted on the ones before them (log loss of the way it ended, given the winner):`);
+console.log(`    the fight record alone                       ${methodLoss(fitMethod(inner.fit, 2, 2, false), inner.check).toFixed(4)}`);
+for (const k of [2, 4, 8]) {
+  for (const e of [2, 4, 8, 16]) {
+    const loss = methodLoss(fitMethod(inner.fit, k, e), inner.check);
+    if (k === 2) console.log(`    with career wins elsewhere, weighted as ${String(e).padStart(2)}    ${loss.toFixed(4)}`);
+    if (loss < bestInner - 1e-4) {
+      bestInner = loss;
+      ownWeight = k;
+      elsewhereWeight = e;
+    }
   }
 }
 /** Fitted only on fights before the first roster: this is the one that is scored below. */
-const methodEarly = fitMethod(beforeLedger, ownWeight);
+const methodEarly = fitMethod(beforeLedger, ownWeight, elsewhereWeight);
+/** The same without the career input, to show what it adds on the scored fights. */
+const methodEarlyRecordOnly = fitMethod(beforeLedger, ownWeight, elsewhereWeight, false);
 /** Fitted on everything: this is the one that is published. */
-const methodAll = fitMethod(methodRows, ownWeight);
+const methodAll = fitMethod(methodRows, ownWeight, elsewhereWeight);
 const methodByKey = new Map(methodRows.map((r) => [r.key, r]));
-console.log(`    chosen ${ownWeight}. decision weights ${methodEarly.decisionWeights.map((v) => v.toFixed(3)).join(', ')}; knockout weights ${methodEarly.knockoutWeights.map((v) => v.toFixed(3)).join(', ')}`);
+console.log(`    chosen ${ownWeight} and ${elsewhereWeight}. decision weights ${methodEarly.decisionWeights.map((v) => v.toFixed(3)).join(', ')}; knockout weights ${methodEarly.knockoutWeights.map((v) => v.toFixed(3)).join(', ')}`);
 
 // ---------------------------------------------------------------- the betting line on the same fights
 /**
@@ -546,7 +571,7 @@ if (priced.length >= 30) {
     for (const i of methodScored) tally[methodByKey.get(keyOf(rows[i].fight))!.way]++;
     const n = methodScored.length;
     const blank = () => ({ loss: 0, exact: 0, distance: 0 });
-    const tot = { odds: blank(), engine: blank(), records: blank() };
+    const tot = { odds: blank(), engine: blank(), recordOnly: blank(), records: blank() };
     let plainLoss = 0;
     for (const i of methodScored) {
       const m = methodByKey.get(keyOf(rows[i].fight))!;
@@ -564,6 +589,8 @@ if (priced.length >= 30) {
       add(tot.odds, line.methods!.red, line.methods!.blue, line.distance);
       const old = combine(honest.each[i], sims[i]!.a, sims[i]!.b);
       add(tot.engine, old.a, old.b);
+      const plainer = predictBout(methodEarlyRecordOnly, honest.each[i], m.red, m.blue, m.division, m.rounds);
+      add(tot.recordOnly, plainer.a, plainer.b);
       const ours = predictBout(methodEarly, honest.each[i], m.red, m.blue, m.division, m.rounds);
       add(tot.records, ours.a, ours.b);
       // The bar with no knowledge of the fight: a coin for the winner, the usual split of methods.
@@ -575,7 +602,8 @@ if (priced.length >= 30) {
     console.log(`  ${'no knowledge of the fight'.padEnd(30)}log loss ${(plainLoss / n).toFixed(4)}                                goes to the judges 0.6931`);
     line('closing odds', tot.odds);
     line('the engine split (old)', tot.engine);
-    line('the records (published)', tot.records);
+    line('the fight record alone', tot.recordOnly);
+    line('with career wins (published)', tot.records);
     market.methods = {
       fights: n,
       odds: { logLoss: round4(tot.odds.loss / n), exact: round4(tot.odds.exact / n) },
@@ -597,8 +625,8 @@ const calibration: Calibration = {
   market: market ? { fights: market.fights, odds: { accuracy: Math.round(market.odds.accuracy * 1000) / 1000, logLoss: round4(market.odds.logLoss) }, model: { accuracy: Math.round(market.model.accuracy * 1000) / 1000, logLoss: round4(market.model.logLoss) }, verdict: market.verdict, ...(market.methods ? { methods: market.methods } : {}) } : null,
   method: {
     ...methodAll,
-    decisionWeights: methodAll.decisionWeights.map(round4) as MethodCalibration['decisionWeights'],
-    knockoutWeights: methodAll.knockoutWeights.map(round4) as MethodCalibration['knockoutWeights'],
+    decisionWeights: methodAll.decisionWeights.map(round4) as Weights,
+    knockoutWeights: methodAll.knockoutWeights.map(round4) as Weights,
     decision: { ...methodAll.decision, all: round4(methodAll.decision.all) },
     knockout: { ...methodAll.knockout, all: round4(methodAll.knockout.all) },
   },
