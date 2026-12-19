@@ -1,0 +1,5876 @@
+{
+ "builtAt": "2026-12-18T23:50:19.621Z",
+ "source": "https://www.bestfightodds.com",
+ "since": "2026-07-29",
+ "matchups": [
+  {
+   "event": "UFC Belgrade",
+   "around": "2026-08-01",
+   "a": "Daniel Rodriguez",
+   "b": "Uros Medic",
+   "books": 4,
+   "winA": 0.2348,
+   "distance": 0.1069,
+   "methods": {
+    "a": {
+     "ko": 0.1426,
+     "sub": 0.0571,
+     "dec": 0.0372
+    },
+    "b": {
+     "ko": 0.6113,
+     "sub": 0.0864,
+     "dec": 0.0653
+    }
+   }
+  },
+  {
+   "event": "UFC Belgrade",
+   "around": "2026-08-01",
+   "a": "Jan Blachowicz",
+   "b": "Navajo Stirling",
+   "books": 4,
+   "winA": 0.2602,
+   "distance": 0.5878,
+   "methods": {
+    "a": {
+     "ko": 0.0949,
+     "sub": 0.045,
+     "dec": 0.1424
+    },
+    "b": {
+     "ko": 0.2441,
+     "sub": 0.057,
+     "dec": 0.4167
+    }
+   }
+  },
+  {
+   "event": "UFC Belgrade",
+   "around": "2026-08-01",
+   "a": "Aleksandar Rakic",
+   "b": "Marcin Tybura",
+   "books": 4,
+   "winA": 0.7659,
+   "distance": 0.4231,
+   "methods": {
+    "a": {
+     "ko": 0.4071,
+     "sub": 0.0475,
+     "dec": 0.3
+    },
+    "b": {
+     "ko": 0.0743,
+     "sub": 0.057,
+     "dec": 0.114
+    }
+   }
+  },
+  {
+   "event": "UFC Belgrade",
+   "around": "2026-08-01",
+   "a": "Gilbert Urbina",
+   "b": "Vlasto Cepo",
+   "books": 4,
+   "winA": 0.2608,
+   "distance": 0.1383,
+   "methods": {
+    "a": {
+     "ko": 0.0815,
+     "sub": 0.1337,
+     "dec": 0.0611
+    },
+    "b": {
+     "ko": 0.5922,
+     "sub": 0.0658,
+     "dec": 0.0658
+    }
+   }
+  },
+  {
+   "event": "UFC Belgrade",
+   "around": "2026-08-01",
+   "a": "Dusko Todorovic",
+   "b": "Robert Valentin",
+   "books": 4,
+   "winA": 0.41,
+   "distance": 0.2475,
+   "methods": {
+    "a": {
+     "ko": 0.17,
+     "sub": 0.1063,
+     "dec": 0.1308
+    },
+    "b": {
+     "ko": 0.2429,
+     "sub": 0.25,
+     "dec": 0.1
+    }
+   }
+  },
+  {
+   "event": "UFC Belgrade",
+   "around": "2026-08-01",
+   "a": "Milos Janicic",
+   "b": "Noah Gugnon",
+   "books": 4,
+   "winA": 0.5361,
+   "distance": 0.2853,
+   "methods": {
+    "a": {
+     "ko": 0.311,
+     "sub": 0.0815,
+     "dec": 0.1316
+    },
+    "b": {
+     "ko": 0.2193,
+     "sub": 0.114,
+     "dec": 0.1426
+    }
+   }
+  },
+  {
+   "event": "UFC Belgrade",
+   "around": "2026-08-01",
+   "a": "Ludovit Klein",
+   "b": "Tofiq Musayev",
+   "books": 4,
+   "winA": 0.6895,
+   "distance": 0.5504,
+   "methods": {
+    "a": {
+     "ko": 0.1863,
+     "sub": 0.1143,
+     "dec": 0.3694
+    },
+    "b": {
+     "ko": 0.1318,
+     "sub": 0.0504,
+     "dec": 0.1478
+    }
+   }
+  },
+  {
+   "event": "UFC Belgrade",
+   "around": "2026-08-01",
+   "a": "Michael Oliveira",
+   "b": "Oban Elliott",
+   "books": 4,
+   "winA": 0.7892,
+   "distance": 0.3545,
+   "methods": {
+    "a": {
+     "ko": 0.5303,
+     "sub": 0.0375,
+     "dec": 0.1873
+    },
+    "b": {
+     "ko": 0.0616,
+     "sub": 0.0507,
+     "dec": 0.1326
+    }
+   }
+  },
+  {
+   "event": "UFC Belgrade",
+   "around": "2026-08-01",
+   "a": "Borislav Nikolic",
+   "b": "Mark Vologdin",
+   "books": 4,
+   "winA": 0.6541,
+   "distance": 0.4765,
+   "methods": {
+    "a": {
+     "ko": 0.214,
+     "sub": 0.1557,
+     "dec": 0.2762
+    },
+    "b": {
+     "ko": 0.1223,
+     "sub": 0.0571,
+     "dec": 0.1747
+    }
+   }
+  },
+  {
+   "event": "UFC Belgrade",
+   "around": "2026-08-01",
+   "a": "Bogdan Grad",
+   "b": "Dennis Buzukia",
+   "books": 4,
+   "winA": 0.6502,
+   "distance": 0.5,
+   "methods": {
+    "a": {
+     "ko": 0.2112,
+     "sub": 0.1056,
+     "dec": 0.3128
+    },
+    "b": {
+     "ko": 0.1724,
+     "sub": 0.0445,
+     "dec": 0.1536
+    }
+   }
+  },
+  {
+   "event": "UFC Belgrade",
+   "around": "2026-08-01",
+   "a": "Kyle Prepolec",
+   "b": "Mateusz Rebecki",
+   "books": 4,
+   "winA": 0.1396,
+   "distance": 0.3731,
+   "methods": {
+    "a": {
+     "ko": 0.0719,
+     "sub": 0.0278,
+     "dec": 0.069
+    },
+    "b": {
+     "ko": 0.2829,
+     "sub": 0.2655,
+     "dec": 0.2829
+    }
+   }
+  },
+  {
+   "event": "UFC Belgrade",
+   "around": "2026-08-01",
+   "a": "Hailey Cowan",
+   "b": "Nina Milosevic",
+   "books": 4,
+   "winA": 0.1806,
+   "distance": 0.473,
+   "methods": {
+    "a": {
+     "ko": 0.0368,
+     "sub": 0.0565,
+     "dec": 0.1129
+    },
+    "b": {
+     "ko": 0.197,
+     "sub": 0.2647,
+     "dec": 0.3321
+    }
+   }
+  },
+  {
+   "event": "UFC Belgrade",
+   "around": "2026-08-01",
+   "a": "Alexander Poppeck",
+   "b": "Jovan Leka",
+   "books": 4,
+   "winA": 0.2765,
+   "distance": 0.4003,
+   "methods": {
+    "a": {
+     "ko": 0.1197,
+     "sub": 0.0399,
+     "dec": 0.1289
+    },
+    "b": {
+     "ko": 0.2792,
+     "sub": 0.1745,
+     "dec": 0.2578
+    }
+   }
+  },
+  {
+   "event": "UFC Belgrade",
+   "around": "2026-08-01",
+   "a": "Marina Spasic",
+   "b": "Stephanie Luciano",
+   "books": 4,
+   "winA": 0.2622,
+   "distance": 0.6531,
+   "methods": {
+    "a": {
+     "ko": 0.0655,
+     "sub": 0.0328,
+     "dec": 0.1703
+    },
+    "b": {
+     "ko": 0.0852,
+     "sub": 0.1852,
+     "dec": 0.461
+    }
+   }
+  },
+  {
+   "event": "UFC Belgrade",
+   "around": "2026-08-01",
+   "a": "Josias Musasa",
+   "b": "Mark Vologdin",
+   "books": 0,
+   "winA": null,
+   "distance": null,
+   "methods": null
+  },
+  {
+   "event": "UFC Vegas 120",
+   "around": "2026-08-08",
+   "a": "Mateusz Gamrot",
+   "b": "Quillan Salkilld",
+   "books": 4,
+   "winA": 0.4006,
+   "distance": 0.4095,
+   "methods": {
+    "a": {
+     "ko": 0.0723,
+     "sub": 0.1239,
+     "dec": 0.2283
+    },
+    "b": {
+     "ko": 0.2443,
+     "sub": 0.1577,
+     "dec": 0.1735
+    }
+   }
+  },
+  {
+   "event": "UFC Vegas 120",
+   "around": "2026-08-08",
+   "a": "Billy Quarantillo",
+   "b": "Diego Ferreira",
+   "books": 4,
+   "winA": 0.3888,
+   "distance": 0.3125,
+   "methods": {
+    "a": {
+     "ko": 0.2269,
+     "sub": 0.0442,
+     "dec": 0.1119
+    },
+    "b": {
+     "ko": 0.2544,
+     "sub": 0.1526,
+     "dec": 0.2099
+    }
+   }
+  },
+  {
+   "event": "UFC Vegas 120",
+   "around": "2026-08-08",
+   "a": "Darren Elkins",
+   "b": "Yadier Del Valle",
+   "books": 4,
+   "winA": 0.125,
+   "distance": 0.2858,
+   "methods": {
+    "a": {
+     "ko": 0.043,
+     "sub": 0.043,
+     "dec": 0.0748
+    },
+    "b": {
+     "ko": 0.4407,
+     "sub": 0.2264,
+     "dec": 0.1721
+    }
+   }
+  },
+  {
+   "event": "UFC Vegas 120",
+   "around": "2026-08-08",
+   "a": "Alexia Thainara",
+   "b": "Amanda Lemos",
+   "books": 4,
+   "winA": 0.7253,
+   "distance": 0.6075,
+   "methods": {
+    "a": {
+     "ko": 0.0862,
+     "sub": 0.1724,
+     "dec": 0.4394
+    },
+    "b": {
+     "ko": 0.1077,
+     "sub": 0.0507,
+     "dec": 0.1436
+    }
+   }
+  },
+  {
+   "event": "UFC Vegas 120",
+   "around": "2026-08-08",
+   "a": "Billy Ray Goff",
+   "b": "Ty Miller",
+   "books": 4,
+   "winA": 0.2228,
+   "distance": 0.4106,
+   "methods": {
+    "a": {
+     "ko": 0.1134,
+     "sub": 0.0567,
+     "dec": 0.085
+    },
+    "b": {
+     "ko": 0.421,
+     "sub": 0.0405,
+     "dec": 0.2834
+    }
+   }
+  },
+  {
+   "event": "UFC Vegas 120",
+   "around": "2026-08-08",
+   "a": "Guilherme Pat",
+   "b": "Steven Asplund",
+   "books": 4,
+   "winA": 0.2775,
+   "distance": 0.4401,
+   "methods": {
+    "a": {
+     "ko": 0.1289,
+     "sub": 0.0364,
+     "dec": 0.1197
+    },
+    "b": {
+     "ko": 0.3991,
+     "sub": 0.0364,
+     "dec": 0.2794
+    }
+   }
+  },
+  {
+   "event": "UFC Vegas 120",
+   "around": "2026-08-08",
+   "a": "Bruno Lopes",
+   "b": "Diyar Nurgozhay",
+   "books": 4,
+   "winA": 0.4068,
+   "distance": 0.2992,
+   "methods": {
+    "a": {
+     "ko": 0.0999,
+     "sub": 0.1665,
+     "dec": 0.1573
+    },
+    "b": {
+     "ko": 0.3775,
+     "sub": 0.0472,
+     "dec": 0.1517
+    }
+   }
+  },
+  {
+   "event": "UFC Vegas 120",
+   "around": "2026-08-08",
+   "a": "Jose Montanha",
+   "b": "Louie Sutherland",
+   "books": 4,
+   "winA": 0.3355,
+   "distance": 0.322,
+   "methods": {
+    "a": {
+     "ko": 0.0871,
+     "sub": 0.2002,
+     "dec": 0.0871
+    },
+    "b": {
+     "ko": 0.3056,
+     "sub": 0.0968,
+     "dec": 0.2233
+    }
+   }
+  },
+  {
+   "event": "UFC Vegas 120",
+   "around": "2026-08-08",
+   "a": "Manoel Sousa",
+   "b": "Richie Miranda",
+   "books": 4,
+   "winA": 0.7451,
+   "distance": 0.4216,
+   "methods": {
+    "a": {
+     "ko": 0.3471,
+     "sub": 0.0945,
+     "dec": 0.2743
+    },
+    "b": {
+     "ko": 0.1001,
+     "sub": 0.0532,
+     "dec": 0.1308
+    }
+   }
+  },
+  {
+   "event": "UFC Vegas 120",
+   "around": "2026-08-08",
+   "a": "Gianni Vazquez",
+   "b": "Miles Johns",
+   "books": 4,
+   "winA": 0.3549,
+   "distance": 0.5609,
+   "methods": {
+    "a": {
+     "ko": 0.1329,
+     "sub": 0.0949,
+     "dec": 0.135
+    },
+    "b": {
+     "ko": 0.1458,
+     "sub": 0.0857,
+     "dec": 0.4057
+    }
+   }
+  },
+  {
+   "event": "UFC Vegas 120",
+   "around": "2026-08-08",
+   "a": "Juliana Miller",
+   "b": "Ravena Oliveira",
+   "books": 4,
+   "winA": 0.7403,
+   "distance": 0.4003,
+   "methods": {
+    "a": {
+     "ko": 0.0947,
+     "sub": 0.3479,
+     "dec": 0.2794
+    },
+    "b": {
+     "ko": 0.1421,
+     "sub": 0.0294,
+     "dec": 0.1065
+    }
+   }
+  },
+  {
+   "event": "UFC Vegas 120",
+   "around": "2026-08-08",
+   "a": "Carol Foro",
+   "b": "Gigi Canuto",
+   "books": 4,
+   "winA": 0.6532,
+   "distance": 0.3119,
+   "methods": {
+    "a": {
+     "ko": 0.3795,
+     "sub": 0.0982,
+     "dec": 0.1777
+    },
+    "b": {
+     "ko": 0.0398,
+     "sub": 0.1855,
+     "dec": 0.1193
+    }
+   }
+  },
+  {
+   "event": "UFC Vegas 120",
+   "around": "2026-08-08",
+   "a": "Jessie Rosas",
+   "b": "Miles Johns",
+   "books": 0,
+   "winA": null,
+   "distance": null,
+   "methods": null
+  },
+  {
+   "event": "Noche UFC",
+   "around": "2026-08-13",
+   "a": "Jean Silva",
+   "b": "Yair Rodriguez",
+   "books": 3,
+   "winA": 0.7447,
+   "distance": null,
+   "methods": null
+  },
+  {
+   "event": "UFC 330",
+   "around": "2026-08-15",
+   "a": "Ian Machado Garry",
+   "b": "Islam Makhachev",
+   "books": 4,
+   "winA": 0.2624,
+   "distance": 0.528,
+   "methods": {
+    "a": {
+     "ko": 0.0896,
+     "sub": 0.0267,
+     "dec": 0.1544
+    },
+    "b": {
+     "ko": 0.0849,
+     "sub": 0.2949,
+     "dec": 0.3495
+    }
+   }
+  },
+  {
+   "event": "UFC 330",
+   "around": "2026-08-15",
+   "a": "Gillian Robertson",
+   "b": "Mackenzie Dern",
+   "books": 4,
+   "winA": 0.3498,
+   "distance": 0.5575,
+   "methods": {
+    "a": {
+     "ko": 0.0667,
+     "sub": 0.0667,
+     "dec": 0.2195
+    },
+    "b": {
+     "ko": 0.0788,
+     "sub": 0.2588,
+     "dec": 0.3096
+    }
+   }
+  },
+  {
+   "event": "UFC 330",
+   "around": "2026-08-15",
+   "a": "Jalin Turner",
+   "b": "Kaue Fernandes",
+   "books": 4,
+   "winA": 0.5187,
+   "distance": 0.234,
+   "methods": {
+    "a": {
+     "ko": 0.2869,
+     "sub": 0.123,
+     "dec": 0.1076
+    },
+    "b": {
+     "ko": 0.2776,
+     "sub": 0.082,
+     "dec": 0.123
+    }
+   }
+  },
+  {
+   "event": "UFC 330",
+   "around": "2026-08-15",
+   "a": "Dustin Stoltzfus",
+   "b": "Mansur Abdul-Malik",
+   "books": 4,
+   "winA": 0.1636,
+   "distance": 0.336,
+   "methods": {
+    "a": {
+     "ko": 0.0408,
+     "sub": 0.0659,
+     "dec": 0.0778
+    },
+    "b": {
+     "ko": 0.4485,
+     "sub": 0.1223,
+     "dec": 0.2447
+    }
+   }
+  },
+  {
+   "event": "UFC 330",
+   "around": "2026-08-15",
+   "a": "Edson Barboza",
+   "b": "Esteban Ribovics",
+   "books": 4,
+   "winA": 0.1592,
+   "distance": 0.3125,
+   "methods": {
+    "a": {
+     "ko": 0.0654,
+     "sub": 0.0236,
+     "dec": 0.0773
+    },
+    "b": {
+     "ko": 0.5554,
+     "sub": 0.0654,
+     "dec": 0.2127
+    }
+   }
+  },
+  {
+   "event": "UFC 330",
+   "around": "2026-08-15",
+   "a": "Chidi Njokuani",
+   "b": "Joel Alvarez",
+   "books": 4,
+   "winA": 0.257,
+   "distance": 0.3119,
+   "methods": {
+    "a": {
+     "ko": 0.1299,
+     "sub": 0.0325,
+     "dec": 0.1126
+    },
+    "b": {
+     "ko": 0.2282,
+     "sub": 0.321,
+     "dec": 0.1759
+    }
+   }
+  },
+  {
+   "event": "UFC 330",
+   "around": "2026-08-15",
+   "a": "Donte Johnson",
+   "b": "Eric McConico",
+   "books": 4,
+   "winA": 0.7434,
+   "distance": 0.3528,
+   "methods": {
+    "a": {
+     "ko": 0.461,
+     "sub": 0.0671,
+     "dec": 0.1939
+    },
+    "b": {
+     "ko": 0.1027,
+     "sub": 0.0459,
+     "dec": 0.1293
+    }
+   }
+  },
+  {
+   "event": "UFC 330",
+   "around": "2026-08-15",
+   "a": "Tresean Gore",
+   "b": "Vicente Luque",
+   "books": 4,
+   "winA": 0.5022,
+   "distance": 0.3528,
+   "methods": {
+    "a": {
+     "ko": 0.2123,
+     "sub": 0.1464,
+     "dec": 0.1544
+    },
+    "b": {
+     "ko": 0.1517,
+     "sub": 0.1618,
+     "dec": 0.1733
+    }
+   }
+  },
+  {
+   "event": "UFC 330",
+   "around": "2026-08-15",
+   "a": "Lucas Fernando",
+   "b": "Rafael Tobias",
+   "books": 4,
+   "winA": 0.7153,
+   "distance": 0.3545,
+   "methods": {
+    "a": {
+     "ko": 0.399,
+     "sub": 0.0756,
+     "dec": 0.2289
+    },
+    "b": {
+     "ko": 0.0791,
+     "sub": 0.1087,
+     "dec": 0.1087
+    }
+   }
+  },
+  {
+   "event": "UFC 330",
+   "around": "2026-08-15",
+   "a": "Neil Magny",
+   "b": "Ramiz Brahimaj",
+   "books": 4,
+   "winA": 0.4243,
+   "distance": 0.3561,
+   "methods": {
+    "a": {
+     "ko": 0.1218,
+     "sub": 0.1066,
+     "dec": 0.2131
+    },
+    "b": {
+     "ko": 0.0812,
+     "sub": 0.341,
+     "dec": 0.1364
+    }
+   }
+  },
+  {
+   "event": "UFC 330",
+   "around": "2026-08-15",
+   "a": "Jeremiah Wells",
+   "b": "Myktybek Orolbai",
+   "books": 4,
+   "winA": 0.1068,
+   "distance": 0.3545,
+   "methods": {
+    "a": {
+     "ko": 0.0508,
+     "sub": 0.0298,
+     "dec": 0.0616
+    },
+    "b": {
+     "ko": 0.2926,
+     "sub": 0.2997,
+     "dec": 0.2656
+    }
+   }
+  },
+  {
+   "event": "UFC 330",
+   "around": "2026-08-15",
+   "a": "Charles Johnson",
+   "b": "Jose Ochoa",
+   "books": 0,
+   "winA": null,
+   "distance": null,
+   "methods": null
+  },
+  {
+   "event": "UFC 330",
+   "around": "2026-08-16",
+   "a": "Ian Machado Garry",
+   "b": "Islam Makhachev",
+   "books": 4,
+   "winA": 0.2624,
+   "distance": 0.528,
+   "methods": {
+    "a": {
+     "ko": 0.0896,
+     "sub": 0.0267,
+     "dec": 0.1544
+    },
+    "b": {
+     "ko": 0.0849,
+     "sub": 0.2949,
+     "dec": 0.3495
+    }
+   }
+  },
+  {
+   "event": "UFC 330",
+   "around": "2026-08-16",
+   "a": "Gillian Robertson",
+   "b": "Mackenzie Dern",
+   "books": 4,
+   "winA": 0.3498,
+   "distance": 0.5575,
+   "methods": {
+    "a": {
+     "ko": 0.0667,
+     "sub": 0.0667,
+     "dec": 0.2195
+    },
+    "b": {
+     "ko": 0.0788,
+     "sub": 0.2588,
+     "dec": 0.3096
+    }
+   }
+  },
+  {
+   "event": "UFC 330",
+   "around": "2026-08-16",
+   "a": "Jalin Turner",
+   "b": "Kaue Fernandes",
+   "books": 4,
+   "winA": 0.5187,
+   "distance": 0.234,
+   "methods": {
+    "a": {
+     "ko": 0.2869,
+     "sub": 0.123,
+     "dec": 0.1076
+    },
+    "b": {
+     "ko": 0.2776,
+     "sub": 0.082,
+     "dec": 0.123
+    }
+   }
+  },
+  {
+   "event": "UFC 330",
+   "around": "2026-08-16",
+   "a": "Dustin Stoltzfus",
+   "b": "Mansur Abdul-Malik",
+   "books": 4,
+   "winA": 0.1636,
+   "distance": 0.336,
+   "methods": {
+    "a": {
+     "ko": 0.0408,
+     "sub": 0.0659,
+     "dec": 0.0778
+    },
+    "b": {
+     "ko": 0.4485,
+     "sub": 0.1223,
+     "dec": 0.2447
+    }
+   }
+  },
+  {
+   "event": "UFC 330",
+   "around": "2026-08-16",
+   "a": "Edson Barboza",
+   "b": "Esteban Ribovics",
+   "books": 4,
+   "winA": 0.1592,
+   "distance": 0.3125,
+   "methods": {
+    "a": {
+     "ko": 0.0654,
+     "sub": 0.0236,
+     "dec": 0.0773
+    },
+    "b": {
+     "ko": 0.5554,
+     "sub": 0.0654,
+     "dec": 0.2127
+    }
+   }
+  },
+  {
+   "event": "UFC 330",
+   "around": "2026-08-16",
+   "a": "Chidi Njokuani",
+   "b": "Joel Alvarez",
+   "books": 4,
+   "winA": 0.257,
+   "distance": 0.3119,
+   "methods": {
+    "a": {
+     "ko": 0.1299,
+     "sub": 0.0325,
+     "dec": 0.1126
+    },
+    "b": {
+     "ko": 0.2282,
+     "sub": 0.321,
+     "dec": 0.1759
+    }
+   }
+  },
+  {
+   "event": "UFC 330",
+   "around": "2026-08-16",
+   "a": "Donte Johnson",
+   "b": "Eric McConico",
+   "books": 4,
+   "winA": 0.7434,
+   "distance": 0.3528,
+   "methods": {
+    "a": {
+     "ko": 0.461,
+     "sub": 0.0671,
+     "dec": 0.1939
+    },
+    "b": {
+     "ko": 0.1027,
+     "sub": 0.0459,
+     "dec": 0.1293
+    }
+   }
+  },
+  {
+   "event": "UFC 330",
+   "around": "2026-08-16",
+   "a": "Tresean Gore",
+   "b": "Vicente Luque",
+   "books": 4,
+   "winA": 0.5022,
+   "distance": 0.3528,
+   "methods": {
+    "a": {
+     "ko": 0.2123,
+     "sub": 0.1464,
+     "dec": 0.1544
+    },
+    "b": {
+     "ko": 0.1517,
+     "sub": 0.1618,
+     "dec": 0.1733
+    }
+   }
+  },
+  {
+   "event": "UFC 330",
+   "around": "2026-08-16",
+   "a": "Lucas Fernando",
+   "b": "Rafael Tobias",
+   "books": 4,
+   "winA": 0.7153,
+   "distance": 0.3545,
+   "methods": {
+    "a": {
+     "ko": 0.399,
+     "sub": 0.0756,
+     "dec": 0.2289
+    },
+    "b": {
+     "ko": 0.0791,
+     "sub": 0.1087,
+     "dec": 0.1087
+    }
+   }
+  },
+  {
+   "event": "UFC 330",
+   "around": "2026-08-16",
+   "a": "Neil Magny",
+   "b": "Ramiz Brahimaj",
+   "books": 4,
+   "winA": 0.4243,
+   "distance": 0.3561,
+   "methods": {
+    "a": {
+     "ko": 0.1218,
+     "sub": 0.1066,
+     "dec": 0.2131
+    },
+    "b": {
+     "ko": 0.0812,
+     "sub": 0.341,
+     "dec": 0.1364
+    }
+   }
+  },
+  {
+   "event": "UFC 330",
+   "around": "2026-08-16",
+   "a": "Jeremiah Wells",
+   "b": "Myktybek Orolbai",
+   "books": 4,
+   "winA": 0.1068,
+   "distance": 0.3545,
+   "methods": {
+    "a": {
+     "ko": 0.0508,
+     "sub": 0.0298,
+     "dec": 0.0616
+    },
+    "b": {
+     "ko": 0.2926,
+     "sub": 0.2997,
+     "dec": 0.2656
+    }
+   }
+  },
+  {
+   "event": "UFC 330",
+   "around": "2026-08-16",
+   "a": "Charles Johnson",
+   "b": "Jose Ochoa",
+   "books": 0,
+   "winA": null,
+   "distance": null,
+   "methods": null
+  },
+  {
+   "event": "UFC Sacramento",
+   "around": "2026-08-22",
+   "a": "Anthony Hernandez",
+   "b": "Gregory Rodrigues",
+   "books": 4,
+   "winA": 0.6519,
+   "distance": 0.2566,
+   "methods": {
+    "a": {
+     "ko": 0.2183,
+     "sub": 0.2426,
+     "dec": 0.1588
+    },
+    "b": {
+     "ko": 0.2495,
+     "sub": 0.0514,
+     "dec": 0.0794
+    }
+   }
+  },
+  {
+   "event": "UFC Sacramento",
+   "around": "2026-08-22",
+   "a": "Serghei Spivac",
+   "b": "Vitor Petrino",
+   "books": 4,
+   "winA": 0.4308,
+   "distance": 0.4154,
+   "methods": {
+    "a": {
+     "ko": 0.1141,
+     "sub": 0.1317,
+     "dec": 0.1861
+    },
+    "b": {
+     "ko": 0.2853,
+     "sub": 0.0815,
+     "dec": 0.2014
+    }
+   }
+  },
+  {
+   "event": "UFC Sacramento",
+   "around": "2026-08-22",
+   "a": "Reinier de Ridder",
+   "b": "Roman Dolidze",
+   "books": 4,
+   "winA": 0.7659,
+   "distance": 0.4899,
+   "methods": {
+    "a": {
+     "ko": 0.1327,
+     "sub": 0.2501,
+     "dec": 0.3751
+    },
+    "b": {
+     "ko": 0.1078,
+     "sub": 0.0479,
+     "dec": 0.0863
+    }
+   }
+  },
+  {
+   "event": "UFC Sacramento",
+   "around": "2026-08-22",
+   "a": "Marquel Mederos",
+   "b": "Mason Jones",
+   "books": 4,
+   "winA": 0.2545,
+   "distance": 0.5599,
+   "methods": {
+    "a": {
+     "ko": 0.1016,
+     "sub": 0.0298,
+     "dec": 0.144
+    },
+    "b": {
+     "ko": 0.1878,
+     "sub": 0.144,
+     "dec": 0.3927
+    }
+   }
+  },
+  {
+   "event": "UFC Sacramento",
+   "around": "2026-08-22",
+   "a": "Carli Judice",
+   "b": "Jeisla Chaves",
+   "books": 4,
+   "winA": 0.8184,
+   "distance": 0.5031,
+   "methods": {
+    "a": {
+     "ko": 0.3472,
+     "sub": 0.0689,
+     "dec": 0.3777
+    },
+    "b": {
+     "ko": 0.0718,
+     "sub": 0.0331,
+     "dec": 0.1013
+    }
+   }
+  },
+  {
+   "event": "UFC Sacramento",
+   "around": "2026-08-22",
+   "a": "Jamall Emmers",
+   "b": "Lerryan Douglas",
+   "books": 4,
+   "winA": 0.2348,
+   "distance": 0.2525,
+   "methods": {
+    "a": {
+     "ko": 0.1079,
+     "sub": 0.0454,
+     "dec": 0.1015
+    },
+    "b": {
+     "ko": 0.5548,
+     "sub": 0.0575,
+     "dec": 0.1328
+    }
+   }
+  },
+  {
+   "event": "UFC Sacramento",
+   "around": "2026-08-22",
+   "a": "Kennedy Nzechukwu",
+   "b": "Shamil Gaziev",
+   "books": 4,
+   "winA": 0.4741,
+   "distance": 0.2916,
+   "methods": {
+    "a": {
+     "ko": 0.2858,
+     "sub": 0.0686,
+     "dec": 0.1225
+    },
+    "b": {
+     "ko": 0.3298,
+     "sub": 0.0504,
+     "dec": 0.1429
+    }
+   }
+  },
+  {
+   "event": "UFC Sacramento",
+   "around": "2026-08-22",
+   "a": "Chris Padilla",
+   "b": "Nasrat Haqparast",
+   "books": 4,
+   "winA": 0.5291,
+   "distance": 0.5997,
+   "methods": {
+    "a": {
+     "ko": 0.1558,
+     "sub": 0.0816,
+     "dec": 0.2857
+    },
+    "b": {
+     "ko": 0.1617,
+     "sub": 0.0296,
+     "dec": 0.2857
+    }
+   }
+  },
+  {
+   "event": "UFC Sacramento",
+   "around": "2026-08-22",
+   "a": "Marcio Barbosa",
+   "b": "Ryan Kuse",
+   "books": 4,
+   "winA": 0.8638,
+   "distance": 0.134,
+   "methods": {
+    "a": {
+     "ko": 0.7167,
+     "sub": 0.0456,
+     "dec": 0.0866
+    },
+    "b": {
+     "ko": 0.0722,
+     "sub": 0.0333,
+     "dec": 0.0456
+    }
+   }
+  },
+  {
+   "event": "UFC Sacramento",
+   "around": "2026-08-22",
+   "a": "Gauge Young",
+   "b": "Stanley Dorsainvil",
+   "books": 4,
+   "winA": 0.6289,
+   "distance": 0.5667,
+   "methods": {
+    "a": {
+     "ko": 0.2433,
+     "sub": 0.0426,
+     "dec": 0.3275
+    },
+    "b": {
+     "ko": 0.0655,
+     "sub": 0.1135,
+     "dec": 0.2077
+    }
+   }
+  },
+  {
+   "event": "UFC Sacramento",
+   "around": "2026-08-22",
+   "a": "Jackson McVey",
+   "b": "Wes Schultz",
+   "books": 4,
+   "winA": 0.6149,
+   "distance": 0.208,
+   "methods": {
+    "a": {
+     "ko": 0.3202,
+     "sub": 0.1572,
+     "dec": 0.1235
+    },
+    "b": {
+     "ko": 0.1081,
+     "sub": 0.2246,
+     "dec": 0.0665
+    }
+   }
+  },
+  {
+   "event": "UFC Sacramento",
+   "around": "2026-08-22",
+   "a": "Elise Reed",
+   "b": "Shanelle Dyer",
+   "books": 4,
+   "winA": 0.1382,
+   "distance": 0.3973,
+   "methods": {
+    "a": {
+     "ko": 0.0572,
+     "sub": 0.0252,
+     "dec": 0.0816
+    },
+    "b": {
+     "ko": 0.4082,
+     "sub": 0.1372,
+     "dec": 0.2906
+    }
+   }
+  },
+  {
+   "event": "UFC Sacramento",
+   "around": "2026-08-23",
+   "a": "Anthony Wint",
+   "b": "Terrance Chatman",
+   "books": 4,
+   "winA": 0.8689,
+   "distance": 0.1337,
+   "methods": {
+    "a": {
+     "ko": 0.6589,
+     "sub": 0.1085,
+     "dec": 0.0868
+    },
+    "b": {
+     "ko": 0.0789,
+     "sub": 0.0255,
+     "dec": 0.0413
+    }
+   }
+  },
+  {
+   "event": "Road to UFC",
+   "around": "2026-08-28",
+   "a": "Darrius Flowers",
+   "b": "Maheshate",
+   "books": 1,
+   "winA": 0.3957,
+   "distance": null,
+   "methods": null
+  },
+  {
+   "event": "Road to UFC",
+   "around": "2026-08-28",
+   "a": "Treston Vines",
+   "b": "Yilizhati Maimaitijiang",
+   "books": 1,
+   "winA": 0.431,
+   "distance": null,
+   "methods": null
+  },
+  {
+   "event": "Road to UFC",
+   "around": "2026-08-28",
+   "a": "Ahejiang Ailinuer",
+   "b": "George Mangos",
+   "books": 1,
+   "winA": 0.1734,
+   "distance": null,
+   "methods": null
+  },
+  {
+   "event": "Road to UFC",
+   "around": "2026-08-28",
+   "a": "Kasib Murdoch",
+   "b": "Rabindra Dhant",
+   "books": 1,
+   "winA": 0.6043,
+   "distance": null,
+   "methods": null
+  },
+  {
+   "event": "Road to UFC",
+   "around": "2026-08-28",
+   "a": "Bo Meng",
+   "b": "Machi Fukuda",
+   "books": 1,
+   "winA": 0.6818,
+   "distance": null,
+   "methods": null
+  },
+  {
+   "event": "Road to UFC",
+   "around": "2026-08-28",
+   "a": "Machi Fukuda",
+   "b": "Meng Bo",
+   "books": 0,
+   "winA": null,
+   "distance": null,
+   "methods": null
+  },
+  {
+   "event": "Road to UFC",
+   "around": "2026-08-28",
+   "a": "Joseph Larcinese",
+   "b": "Takaya Suzuki",
+   "books": 1,
+   "winA": 0.1734,
+   "distance": null,
+   "methods": null
+  },
+  {
+   "event": "Road to UFC",
+   "around": "2026-08-28",
+   "a": "Dagiisuren Chagnaadorj",
+   "b": "Young Jae Song",
+   "books": 1,
+   "winA": 0.431,
+   "distance": null,
+   "methods": null
+  },
+  {
+   "event": "Road to UFC",
+   "around": "2026-08-28",
+   "a": "Chungreng Koren",
+   "b": "Ryo Tajima",
+   "books": 1,
+   "winA": 0.5,
+   "distance": null,
+   "methods": null
+  },
+  {
+   "event": "Road to UFC",
+   "around": "2026-08-28",
+   "a": "Bo Hyun Park",
+   "b": "Farida Abdueva",
+   "books": 1,
+   "winA": 0.2381,
+   "distance": null,
+   "methods": null
+  },
+  {
+   "event": "UFC Shanghai",
+   "around": "2026-08-29",
+   "a": "Song Yadong",
+   "b": "Umar Nurmagomedov",
+   "books": 4,
+   "winA": 0.1659,
+   "distance": 0.625,
+   "methods": {
+    "a": {
+     "ko": 0.0854,
+     "sub": 0.0305,
+     "dec": 0.0743
+    },
+    "b": {
+     "ko": 0.1139,
+     "sub": 0.1642,
+     "dec": 0.5317
+    }
+   }
+  },
+  {
+   "event": "UFC Shanghai",
+   "around": "2026-08-29",
+   "a": "Denise Gomes",
+   "b": "Yan Xiaonan",
+   "books": 4,
+   "winA": 0.4233,
+   "distance": 0.6875,
+   "methods": {
+    "a": {
+     "ko": 0.1433,
+     "sub": 0.0573,
+     "dec": 0.2292
+    },
+    "b": {
+     "ko": 0.1074,
+     "sub": 0.0331,
+     "dec": 0.4298
+    }
+   }
+  },
+  {
+   "event": "UFC Shanghai",
+   "around": "2026-08-29",
+   "a": "Aoriqileng",
+   "b": "Kai Asakura",
+   "books": 4,
+   "winA": 0.2087,
+   "distance": 0.3119,
+   "methods": {
+    "a": {
+     "ko": 0.0826,
+     "sub": 0.0359,
+     "dec": 0.0972
+    },
+    "b": {
+     "ko": 0.5414,
+     "sub": 0.0413,
+     "dec": 0.2015
+    }
+   }
+  },
+  {
+   "event": "UFC Shanghai",
+   "around": "2026-08-29",
+   "a": "Alex Perez",
+   "b": "Sumudaerji Sumudaerji",
+   "books": 4,
+   "winA": 0.3404,
+   "distance": 0.4272,
+   "methods": {
+    "a": {
+     "ko": 0.1326,
+     "sub": 0.0958,
+     "dec": 0.1231
+    },
+    "b": {
+     "ko": 0.278,
+     "sub": 0.0784,
+     "dec": 0.2922
+    }
+   }
+  },
+  {
+   "event": "UFC Shanghai",
+   "around": "2026-08-29",
+   "a": "Levi Rodrigues Jr",
+   "b": "Liu Ce",
+   "books": 2,
+   "winA": 0.3844,
+   "distance": 0.1527,
+   "methods": {
+    "a": {
+     "ko": 0.2582,
+     "sub": 0.0549,
+     "dec": 0.0675
+    },
+    "b": {
+     "ko": 0.5044,
+     "sub": 0.0418,
+     "dec": 0.0732
+    }
+   }
+  },
+  {
+   "event": "UFC Shanghai",
+   "around": "2026-08-29",
+   "a": "Ce Liu",
+   "b": "Levi Rodrigues",
+   "books": 2,
+   "winA": 0.6085,
+   "distance": 0.1783,
+   "methods": {
+    "a": {
+     "ko": 0.4728,
+     "sub": 0.046,
+     "dec": 0.1003
+    },
+    "b": {
+     "ko": 0.2546,
+     "sub": 0.0475,
+     "dec": 0.0788
+    }
+   }
+  },
+  {
+   "event": "UFC Shanghai",
+   "around": "2026-08-29",
+   "a": "Bilal Hasan",
+   "b": "Nilson Rojas",
+   "books": 4,
+   "winA": 0.8584,
+   "distance": 0.3333,
+   "methods": {
+    "a": {
+     "ko": 0.4982,
+     "sub": 0.0802,
+     "dec": 0.2513
+    },
+    "b": {
+     "ko": 0.0765,
+     "sub": 0.029,
+     "dec": 0.0648
+    }
+   }
+  },
+  {
+   "event": "UFC Shanghai",
+   "around": "2026-08-29",
+   "a": "Andre Lima",
+   "b": "Namsrai Batbayar",
+   "books": 4,
+   "winA": 0.6945,
+   "distance": 0.3818,
+   "methods": {
+    "a": {
+     "ko": 0.2682,
+     "sub": 0.1716,
+     "dec": 0.2452
+    },
+    "b": {
+     "ko": 0.1226,
+     "sub": 0.078,
+     "dec": 0.1144
+    }
+   }
+  },
+  {
+   "event": "UFC Shanghai",
+   "around": "2026-08-29",
+   "a": "Kevin Borjas",
+   "b": "Rei Tsuruya",
+   "books": 4,
+   "winA": 0.1488,
+   "distance": 0.375,
+   "methods": {
+    "a": {
+     "ko": 0.0606,
+     "sub": 0.0184,
+     "dec": 0.0848
+    },
+    "b": {
+     "ko": 0.1514,
+     "sub": 0.4239,
+     "dec": 0.2609
+    }
+   }
+  },
+  {
+   "event": "UFC Shanghai",
+   "around": "2026-08-29",
+   "a": "Jack Jenkins",
+   "b": "Sean Woodson",
+   "books": 4,
+   "winA": 0.4302,
+   "distance": 0.5763,
+   "methods": {
+    "a": {
+     "ko": 0.1687,
+     "sub": 0.0574,
+     "dec": 0.2151
+    },
+    "b": {
+     "ko": 0.1496,
+     "sub": 0.0717,
+     "dec": 0.3374
+    }
+   }
+  },
+  {
+   "event": "UFC Shanghai",
+   "around": "2026-08-29",
+   "a": "Francesco Nuzzi",
+   "b": "Xiao Long",
+   "books": 4,
+   "winA": 0.3841,
+   "distance": 0.5133,
+   "methods": {
+    "a": {
+     "ko": 0.1274,
+     "sub": 0.0828,
+     "dec": 0.18
+    },
+    "b": {
+     "ko": 0.1518,
+     "sub": 0.1417,
+     "dec": 0.3162
+    }
+   }
+  },
+  {
+   "event": "UFC Shanghai",
+   "around": "2026-08-29",
+   "a": "Hector Santiago",
+   "b": "Lawrence Lui",
+   "books": 4,
+   "winA": 0.2478,
+   "distance": 0.4401,
+   "methods": {
+    "a": {
+     "ko": 0.1293,
+     "sub": 0.0323,
+     "dec": 0.1121
+    },
+    "b": {
+     "ko": 0.2402,
+     "sub": 0.1911,
+     "dec": 0.295
+    }
+   }
+  },
+  {
+   "event": "UFC Shanghai",
+   "around": "2026-08-29",
+   "a": "Jingnan Xiong",
+   "b": "Julia Polastri",
+   "books": 2,
+   "winA": 0.3182,
+   "distance": 0.7332,
+   "methods": {
+    "a": {
+     "ko": 0.0939,
+     "sub": 0.0372,
+     "dec": 0.1951
+    },
+    "b": {
+     "ko": 0.0617,
+     "sub": 0.1036,
+     "dec": 0.5084
+    }
+   }
+  },
+  {
+   "event": "UFC Shanghai",
+   "around": "2026-08-29",
+   "a": "Julia Polastri",
+   "b": "Xiong Jingnan",
+   "books": 2,
+   "winA": 0.6674,
+   "distance": 0.7256,
+   "methods": {
+    "a": {
+     "ko": 0.0797,
+     "sub": 0.0996,
+     "dec": 0.5071
+    },
+    "b": {
+     "ko": 0.0797,
+     "sub": 0.0346,
+     "dec": 0.1992
+    }
+   }
+  },
+  {
+   "event": "UFC Shanghai",
+   "around": "2026-08-29",
+   "a": "Cameron Nelson",
+   "b": "Ding Meng",
+   "books": 4,
+   "winA": 0.4319,
+   "distance": null,
+   "methods": null
+  },
+  {
+   "event": "UFC Fight Night",
+   "around": "2026-09-05",
+   "a": "Dan Hooker",
+   "b": "Salahdine Parnasse",
+   "books": 4,
+   "winA": 0.1948,
+   "distance": 0.1816,
+   "methods": {
+    "a": {
+     "ko": 0.0852,
+     "sub": 0.0568,
+     "dec": 0.0568
+    },
+    "b": {
+     "ko": 0.494,
+     "sub": 0.1936,
+     "dec": 0.1136
+    }
+   }
+  },
+  {
+   "event": "UFC Fight Night",
+   "around": "2026-09-05",
+   "a": "Axel Sola",
+   "b": "Fares Ziam",
+   "books": 4,
+   "winA": 0.4261,
+   "distance": 0.5977,
+   "methods": {
+    "a": {
+     "ko": 0.1064,
+     "sub": 0.0896,
+     "dec": 0.2363
+    },
+    "b": {
+     "ko": 0.1547,
+     "sub": 0.0896,
+     "dec": 0.3235
+    }
+   }
+  },
+  {
+   "event": "UFC Fight Night",
+   "around": "2026-09-05",
+   "a": "Michael Page",
+   "b": "Nursulton Ruziboev",
+   "books": 4,
+   "winA": 0.6377,
+   "distance": 0.5575,
+   "methods": {
+    "a": {
+     "ko": 0.2115,
+     "sub": 0.0325,
+     "dec": 0.3793
+    },
+    "b": {
+     "ko": 0.0995,
+     "sub": 0.1301,
+     "dec": 0.1471
+    }
+   }
+  },
+  {
+   "event": "UFC Fight Night",
+   "around": "2026-09-05",
+   "a": "Daniil Donchenko",
+   "b": "Punahele Soriano",
+   "books": 4,
+   "winA": 0.678,
+   "distance": 0.3545,
+   "methods": {
+    "a": {
+     "ko": 0.4069,
+     "sub": 0.0758,
+     "dec": 0.1854
+    },
+    "b": {
+     "ko": 0.149,
+     "sub": 0.0439,
+     "dec": 0.139
+    }
+   }
+  },
+  {
+   "event": "UFC Fight Night",
+   "around": "2026-09-05",
+   "a": "Kurtis Campbell",
+   "b": "Trevor Peek",
+   "books": 4,
+   "winA": 0.7665,
+   "distance": 0.3545,
+   "methods": {
+    "a": {
+     "ko": 0.2351,
+     "sub": 0.2829,
+     "dec": 0.2455
+    },
+    "b": {
+     "ko": 0.1284,
+     "sub": 0.0245,
+     "dec": 0.0835
+    }
+   }
+  },
+  {
+   "event": "UFC Fight Night",
+   "around": "2026-09-05",
+   "a": "Losene Keita",
+   "b": "Muhammad Naimov",
+   "books": 4,
+   "winA": 0.7729,
+   "distance": 0.4059,
+   "methods": {
+    "a": {
+     "ko": 0.4665,
+     "sub": 0.04,
+     "dec": 0.2584
+    },
+    "b": {
+     "ko": 0.0672,
+     "sub": 0.056,
+     "dec": 0.112
+    }
+   }
+  },
+  {
+   "event": "UFC Fight Night",
+   "around": "2026-09-05",
+   "a": "Felipe Lima",
+   "b": "Morgan Charriere",
+   "books": 4,
+   "winA": 0.6499,
+   "distance": 0.5763,
+   "methods": {
+    "a": {
+     "ko": 0.1342,
+     "sub": 0.1342,
+     "dec": 0.3733
+    },
+    "b": {
+     "ko": 0.1493,
+     "sub": 0.0373,
+     "dec": 0.1717
+    }
+   }
+  },
+  {
+   "event": "UFC Fight Night",
+   "around": "2026-09-05",
+   "a": "Mario Pinto",
+   "b": "Ryan Spann",
+   "books": 4,
+   "winA": 0.7412,
+   "distance": 0.2337,
+   "methods": {
+    "a": {
+     "ko": 0.4808,
+     "sub": 0.0985,
+     "dec": 0.1395
+    },
+    "b": {
+     "ko": 0.0881,
+     "sub": 0.1288,
+     "dec": 0.0644
+    }
+   }
+  },
+  {
+   "event": "UFC Fight Night",
+   "around": "2026-09-05",
+   "a": "Modestas Bukauskas",
+   "b": "Oumar Sy",
+   "books": 4,
+   "winA": 0.3202,
+   "distance": 0.5379,
+   "methods": {
+    "a": {
+     "ko": 0.1284,
+     "sub": 0.0433,
+     "dec": 0.1734
+    },
+    "b": {
+     "ko": 0.1445,
+     "sub": 0.1769,
+     "dec": 0.3334
+    }
+   }
+  },
+  {
+   "event": "UFC Fight Night",
+   "around": "2026-09-05",
+   "a": "Nathaniel Wood",
+   "b": "Pavel Andrusca",
+   "books": 4,
+   "winA": 0.721,
+   "distance": 0.5467,
+   "methods": {
+    "a": {
+     "ko": 0.1945,
+     "sub": 0.0951,
+     "dec": 0.4174
+    },
+    "b": {
+     "ko": 0.1488,
+     "sub": 0.0372,
+     "dec": 0.107
+    }
+   }
+  },
+  {
+   "event": "UFC Fight Night",
+   "around": "2026-09-05",
+   "a": "Fabia Sintes",
+   "b": "Michael Aljarouj",
+   "books": 4,
+   "winA": 0.4582,
+   "distance": 0.4503,
+   "methods": {
+    "a": {
+     "ko": 0.0944,
+     "sub": 0.1733,
+     "dec": 0.1975
+    },
+    "b": {
+     "ko": 0.2265,
+     "sub": 0.0849,
+     "dec": 0.2235
+    }
+   }
+  },
+  {
+   "event": "UFC Fight Night",
+   "around": "2026-09-05",
+   "a": "Klaudia Sygula",
+   "b": "Nora Cornolle",
+   "books": 4,
+   "winA": 0.5243,
+   "distance": 0.6124,
+   "methods": {
+    "a": {
+     "ko": 0.078,
+     "sub": 0.066,
+     "dec": 0.3649
+    },
+    "b": {
+     "ko": 0.1429,
+     "sub": 0.1225,
+     "dec": 0.2257
+    }
+   }
+  },
+  {
+   "event": "UFC Fight Night",
+   "around": "2026-09-05",
+   "a": "Luis Felipe Dias",
+   "b": "Matthieu Duclos",
+   "books": 4,
+   "winA": 0.4877,
+   "distance": 0.2302,
+   "methods": {
+    "a": {
+     "ko": 0.2095,
+     "sub": 0.1718,
+     "dec": 0.1074
+    },
+    "b": {
+     "ko": 0.3471,
+     "sub": 0.0491,
+     "dec": 0.115
+    }
+   }
+  },
+  {
+   "event": "UFC Fight Night",
+   "around": "2026-09-05",
+   "a": "Delphine Benouaich",
+   "b": "Sofia Montenegro",
+   "books": 4,
+   "winA": 0.5508,
+   "distance": 0.6379,
+   "methods": {
+    "a": {
+     "ko": 0.1114,
+     "sub": 0.0983,
+     "dec": 0.3343
+    },
+    "b": {
+     "ko": 0.1194,
+     "sub": 0.0669,
+     "dec": 0.2696
+    }
+   }
+  },
+  {
+   "event": "UFC 331",
+   "around": "2026-09-10",
+   "a": "Alexandre Pantoja",
+   "b": "Joshua van",
+   "books": 4,
+   "winA": 0.4194,
+   "distance": 0.3545,
+   "methods": {
+    "a": {
+     "ko": 0.0799,
+     "sub": 0.2237,
+     "dec": 0.1459
+    },
+    "b": {
+     "ko": 0.3107,
+     "sub": 0.04,
+     "dec": 0.1998
+    }
+   }
+  },
+  {
+   "event": "UFC 331",
+   "around": "2026-09-10",
+   "a": "Arman Tsarukyan",
+   "b": "Mauricio Ruffy",
+   "books": 4,
+   "winA": 0.7132,
+   "distance": 0.25,
+   "methods": {
+    "a": {
+     "ko": 0.255,
+     "sub": 0.289,
+     "dec": 0.1667
+    },
+    "b": {
+     "ko": 0.1971,
+     "sub": 0.0255,
+     "dec": 0.0667
+    }
+   }
+  },
+  {
+   "event": "UFC 331",
+   "around": "2026-09-10",
+   "a": "Doo Ho Choi",
+   "b": "Patricio Freire",
+   "books": 4,
+   "winA": 0.6923,
+   "distance": 0.4817,
+   "methods": {
+    "a": {
+     "ko": 0.3232,
+     "sub": 0.0745,
+     "dec": 0.3005
+    },
+    "b": {
+     "ko": 0.0856,
+     "sub": 0.0659,
+     "dec": 0.1503
+    }
+   }
+  },
+  {
+   "event": "UFC 331",
+   "around": "2026-09-10",
+   "a": "Gable Steveson",
+   "b": "Sean Sharaf",
+   "books": 4,
+   "winA": 0.9093,
+   "distance": 0.0938,
+   "methods": {
+    "a": {
+     "ko": 0.6878,
+     "sub": 0.156,
+     "dec": 0.0582
+    },
+    "b": {
+     "ko": 0.0416,
+     "sub": 0.0282,
+     "dec": 0.0282
+    }
+   }
+  },
+  {
+   "event": "UFC 331",
+   "around": "2026-09-10",
+   "a": "Alonzo Menifield",
+   "b": "Iwo Baraniewski",
+   "books": 4,
+   "winA": 0.2809,
+   "distance": 0.1869,
+   "methods": {
+    "a": {
+     "ko": 0.1422,
+     "sub": 0.0683,
+     "dec": 0.0898
+    },
+    "b": {
+     "ko": 0.529,
+     "sub": 0.0853,
+     "dec": 0.0853
+    }
+   }
+  },
+  {
+   "event": "UFC 331",
+   "around": "2026-09-10",
+   "a": "Charles Jourdain",
+   "b": "Marlon Vera",
+   "books": 4,
+   "winA": 0.6447,
+   "distance": 0.6472,
+   "methods": {
+    "a": {
+     "ko": 0.0706,
+     "sub": 0.1129,
+     "dec": 0.4618
+    },
+    "b": {
+     "ko": 0.1303,
+     "sub": 0.0706,
+     "dec": 0.1539
+    }
+   }
+  },
+  {
+   "event": "UFC 331",
+   "around": "2026-09-10",
+   "a": "Robelis Despaigne",
+   "b": "Tai Tuivasa",
+   "books": 4,
+   "winA": 0.7823,
+   "distance": 0.1606,
+   "methods": {
+    "a": {
+     "ko": 0.6665,
+     "sub": 0.0304,
+     "dec": 0.0774
+    },
+    "b": {
+     "ko": 0.131,
+     "sub": 0.0237,
+     "dec": 0.071
+    }
+   }
+  },
+  {
+   "event": "UFC 331",
+   "around": "2026-09-10",
+   "a": "Joo Sang Yoo",
+   "b": "Michael Aswell",
+   "books": 4,
+   "winA": 0.616,
+   "distance": 0.5894,
+   "methods": {
+    "a": {
+     "ko": 0.204,
+     "sub": 0.0487,
+     "dec": 0.3654
+    },
+    "b": {
+     "ko": 0.1349,
+     "sub": 0.0381,
+     "dec": 0.2088
+    }
+   }
+  },
+  {
+   "event": "UFC 331",
+   "around": "2026-09-10",
+   "a": "Ozzy Diaz",
+   "b": "Ryan Gandra",
+   "books": 4,
+   "winA": 0.1826,
+   "distance": 0.1497,
+   "methods": {
+    "a": {
+     "ko": 0.1141,
+     "sub": 0.0408,
+     "dec": 0.0659
+    },
+    "b": {
+     "ko": 0.6278,
+     "sub": 0.0856,
+     "dec": 0.0659
+    }
+   }
+  },
+  {
+   "event": "UFC 331",
+   "around": "2026-09-10",
+   "a": "Brunno Ferreira",
+   "b": "Edmen Shahbazyan",
+   "books": 4,
+   "winA": 0.3876,
+   "distance": 0.2924,
+   "methods": {
+    "a": {
+     "ko": 0.1809,
+     "sub": 0.1085,
+     "dec": 0.0965
+    },
+    "b": {
+     "ko": 0.3501,
+     "sub": 0.0868,
+     "dec": 0.1772
+    }
+   }
+  },
+  {
+   "event": "UFC 331",
+   "around": "2026-09-10",
+   "a": "Casey O'Neill",
+   "b": "Eduarda Moura",
+   "books": 4,
+   "winA": 0.6733,
+   "distance": 0.6143,
+   "methods": {
+    "a": {
+     "ko": 0.1517,
+     "sub": 0.0894,
+     "dec": 0.4143
+    },
+    "b": {
+     "ko": 0.05,
+     "sub": 0.1213,
+     "dec": 0.1733
+    }
+   }
+  },
+  {
+   "event": "UFC 331",
+   "around": "2026-09-10",
+   "a": "Giga Chikadze",
+   "b": "Joanderson Brito",
+   "books": 4,
+   "winA": 0.2162,
+   "distance": 0.3604,
+   "methods": {
+    "a": {
+     "ko": 0.0977,
+     "sub": 0.0314,
+     "dec": 0.1034
+    },
+    "b": {
+     "ko": 0.1515,
+     "sub": 0.3906,
+     "dec": 0.2254
+    }
+   }
+  },
+  {
+   "event": "UFC 331",
+   "around": "2026-09-10",
+   "a": "Brian Ortega",
+   "b": "Renato Moicano",
+   "books": 0,
+   "winA": null,
+   "distance": null,
+   "methods": null
+  },
+  {
+   "event": "Noche UFC",
+   "around": "2026-09-12",
+   "a": "Brandon Moreno",
+   "b": "Joseph Morales",
+   "books": 4,
+   "winA": 0.4877,
+   "distance": 0.6875,
+   "methods": {
+    "a": {
+     "ko": 0.0958,
+     "sub": 0.0616,
+     "dec": 0.3279
+    },
+    "b": {
+     "ko": 0.0616,
+     "sub": 0.115,
+     "dec": 0.3382
+    }
+   }
+  },
+  {
+   "event": "Noche UFC",
+   "around": "2026-09-12",
+   "a": "Marwan Rahiki",
+   "b": "Tommy McMillen",
+   "books": 4,
+   "winA": 0.387,
+   "distance": 0.336,
+   "methods": {
+    "a": {
+     "ko": 0.2551,
+     "sub": 0.0377,
+     "dec": 0.1084
+    },
+    "b": {
+     "ko": 0.2345,
+     "sub": 0.1577,
+     "dec": 0.2065
+    }
+   }
+  },
+  {
+   "event": "Noche UFC",
+   "around": "2026-09-12",
+   "a": "Alexa Grasso",
+   "b": "Manon Fiorot",
+   "books": 4,
+   "winA": 0.2982,
+   "distance": 0.75,
+   "methods": {
+    "a": {
+     "ko": 0.048,
+     "sub": 0.0823,
+     "dec": 0.1878
+    },
+    "b": {
+     "ko": 0.1234,
+     "sub": 0.0332,
+     "dec": 0.5252
+    }
+   }
+  },
+  {
+   "event": "Noche UFC",
+   "around": "2026-09-12",
+   "a": "Curtis Blaydes",
+   "b": "Waldo Cortes-Acosta",
+   "books": 4,
+   "winA": 0.3636,
+   "distance": 0.5,
+   "methods": {
+    "a": {
+     "ko": 0.1257,
+     "sub": 0.0259,
+     "dec": 0.2201
+    },
+    "b": {
+     "ko": 0.3385,
+     "sub": 0.0383,
+     "dec": 0.2515
+    }
+   }
+  },
+  {
+   "event": "Noche UFC",
+   "around": "2026-09-12",
+   "a": "Dan Ige",
+   "b": "David Martinez",
+   "books": 4,
+   "winA": 0.2141,
+   "distance": 0.5972,
+   "methods": {
+    "a": {
+     "ko": 0.0956,
+     "sub": 0.041,
+     "dec": 0.1075
+    },
+    "b": {
+     "ko": 0.2458,
+     "sub": 0.041,
+     "dec": 0.4692
+    }
+   }
+  },
+  {
+   "event": "Noche UFC",
+   "around": "2026-09-12",
+   "a": "Edgar Chairez",
+   "b": "Tim Elliott",
+   "books": 4,
+   "winA": 0.6503,
+   "distance": 0.4747,
+   "methods": {
+    "a": {
+     "ko": 0.1078,
+     "sub": 0.2737,
+     "dec": 0.2653
+    },
+    "b": {
+     "ko": 0.0411,
+     "sub": 0.1326,
+     "dec": 0.1796
+    }
+   }
+  },
+  {
+   "event": "Noche UFC",
+   "around": "2026-09-12",
+   "a": "Ignacio Bahamondes",
+   "b": "Muslim Salikhov",
+   "books": 4,
+   "winA": 0.8162,
+   "distance": 0.2916,
+   "methods": {
+    "a": {
+     "ko": 0.4883,
+     "sub": 0.1316,
+     "dec": 0.1872
+    },
+    "b": {
+     "ko": 0.0991,
+     "sub": 0.029,
+     "dec": 0.0648
+    }
+   }
+  },
+  {
+   "event": "Noche UFC",
+   "around": "2026-09-12",
+   "a": "Djorden Santos",
+   "b": "Yousri Belgaroui",
+   "books": 4,
+   "winA": 0.1316,
+   "distance": 0.375,
+   "methods": {
+    "a": {
+     "ko": 0.0565,
+     "sub": 0.0326,
+     "dec": 0.0678
+    },
+    "b": {
+     "ko": 0.5153,
+     "sub": 0.0404,
+     "dec": 0.2874
+    }
+   }
+  },
+  {
+   "event": "Noche UFC",
+   "around": "2026-09-12",
+   "a": "Drakkar Klose",
+   "b": "Tommy Gantt",
+   "books": 4,
+   "winA": 0.2271,
+   "distance": 0.3333,
+   "methods": {
+    "a": {
+     "ko": 0.0974,
+     "sub": 0.0337,
+     "dec": 0.1095
+    },
+    "b": {
+     "ko": 0.3074,
+     "sub": 0.2434,
+     "dec": 0.2086
+    }
+   }
+  },
+  {
+   "event": "Noche UFC",
+   "around": "2026-09-12",
+   "a": "Rafa Garcia",
+   "b": "Rongzhu",
+   "books": 4,
+   "winA": 0.4172,
+   "distance": 0.6323,
+   "methods": {
+    "a": {
+     "ko": 0.0752,
+     "sub": 0.1276,
+     "dec": 0.24
+    },
+    "b": {
+     "ko": 0.1701,
+     "sub": 0.0327,
+     "dec": 0.3544
+    }
+   }
+  },
+  {
+   "event": "Noche UFC",
+   "around": "2026-09-12",
+   "a": "Jessie Rosas",
+   "b": "Sean King",
+   "books": 4,
+   "winA": 0.3476,
+   "distance": 0.4237,
+   "methods": {
+    "a": {
+     "ko": 0.0945,
+     "sub": 0.1309,
+     "dec": 0.1361
+    },
+    "b": {
+     "ko": 0.2744,
+     "sub": 0.1063,
+     "dec": 0.2578
+    }
+   }
+  },
+  {
+   "event": "Noche UFC",
+   "around": "2026-09-12",
+   "a": "Jj Aldrich",
+   "b": "Regina Tarin",
+   "books": 4,
+   "winA": 0.2821,
+   "distance": 0.6881,
+   "methods": {
+    "a": {
+     "ko": 0.0453,
+     "sub": 0.0453,
+     "dec": 0.205
+    },
+    "b": {
+     "ko": 0.1656,
+     "sub": 0.0783,
+     "dec": 0.4605
+    }
+   }
+  },
+  {
+   "event": "UFC Glendale",
+   "around": "2026-09-12",
+   "a": "Jean Silva",
+   "b": "Jose Delgado",
+   "books": 4,
+   "winA": 0.7761,
+   "distance": 0.2289,
+   "methods": {
+    "a": {
+     "ko": 0.5153,
+     "sub": 0.1016,
+     "dec": 0.1439
+    },
+    "b": {
+     "ko": 0.1151,
+     "sub": 0.0576,
+     "dec": 0.0664
+    }
+   }
+  },
+  {
+   "event": "UFC 331",
+   "around": "2026-09-19",
+   "a": "Alexandre Pantoja",
+   "b": "Joshua van",
+   "books": 4,
+   "winA": 0.4194,
+   "distance": 0.3545,
+   "methods": {
+    "a": {
+     "ko": 0.0799,
+     "sub": 0.2237,
+     "dec": 0.1459
+    },
+    "b": {
+     "ko": 0.3107,
+     "sub": 0.04,
+     "dec": 0.1998
+    }
+   }
+  },
+  {
+   "event": "UFC 331",
+   "around": "2026-09-19",
+   "a": "Arman Tsarukyan",
+   "b": "Mauricio Ruffy",
+   "books": 4,
+   "winA": 0.7132,
+   "distance": 0.25,
+   "methods": {
+    "a": {
+     "ko": 0.255,
+     "sub": 0.289,
+     "dec": 0.1667
+    },
+    "b": {
+     "ko": 0.1971,
+     "sub": 0.0255,
+     "dec": 0.0667
+    }
+   }
+  },
+  {
+   "event": "UFC 331",
+   "around": "2026-09-19",
+   "a": "Doo Ho Choi",
+   "b": "Patricio Freire",
+   "books": 4,
+   "winA": 0.6923,
+   "distance": 0.4817,
+   "methods": {
+    "a": {
+     "ko": 0.3232,
+     "sub": 0.0745,
+     "dec": 0.3005
+    },
+    "b": {
+     "ko": 0.0856,
+     "sub": 0.0659,
+     "dec": 0.1503
+    }
+   }
+  },
+  {
+   "event": "UFC 331",
+   "around": "2026-09-19",
+   "a": "Gable Steveson",
+   "b": "Sean Sharaf",
+   "books": 4,
+   "winA": 0.9093,
+   "distance": 0.0938,
+   "methods": {
+    "a": {
+     "ko": 0.6878,
+     "sub": 0.156,
+     "dec": 0.0582
+    },
+    "b": {
+     "ko": 0.0416,
+     "sub": 0.0282,
+     "dec": 0.0282
+    }
+   }
+  },
+  {
+   "event": "UFC 331",
+   "around": "2026-09-19",
+   "a": "Alonzo Menifield",
+   "b": "Iwo Baraniewski",
+   "books": 4,
+   "winA": 0.2809,
+   "distance": 0.1869,
+   "methods": {
+    "a": {
+     "ko": 0.1422,
+     "sub": 0.0683,
+     "dec": 0.0898
+    },
+    "b": {
+     "ko": 0.529,
+     "sub": 0.0853,
+     "dec": 0.0853
+    }
+   }
+  },
+  {
+   "event": "UFC 331",
+   "around": "2026-09-19",
+   "a": "Charles Jourdain",
+   "b": "Marlon Vera",
+   "books": 4,
+   "winA": 0.6447,
+   "distance": 0.6472,
+   "methods": {
+    "a": {
+     "ko": 0.0706,
+     "sub": 0.1129,
+     "dec": 0.4618
+    },
+    "b": {
+     "ko": 0.1303,
+     "sub": 0.0706,
+     "dec": 0.1539
+    }
+   }
+  },
+  {
+   "event": "UFC 331",
+   "around": "2026-09-19",
+   "a": "Robelis Despaigne",
+   "b": "Tai Tuivasa",
+   "books": 4,
+   "winA": 0.7823,
+   "distance": 0.1606,
+   "methods": {
+    "a": {
+     "ko": 0.6665,
+     "sub": 0.0304,
+     "dec": 0.0774
+    },
+    "b": {
+     "ko": 0.131,
+     "sub": 0.0237,
+     "dec": 0.071
+    }
+   }
+  },
+  {
+   "event": "UFC 331",
+   "around": "2026-09-19",
+   "a": "Joo Sang Yoo",
+   "b": "Michael Aswell",
+   "books": 4,
+   "winA": 0.616,
+   "distance": 0.5894,
+   "methods": {
+    "a": {
+     "ko": 0.204,
+     "sub": 0.0487,
+     "dec": 0.3654
+    },
+    "b": {
+     "ko": 0.1349,
+     "sub": 0.0381,
+     "dec": 0.2088
+    }
+   }
+  },
+  {
+   "event": "UFC 331",
+   "around": "2026-09-19",
+   "a": "Ozzy Diaz",
+   "b": "Ryan Gandra",
+   "books": 4,
+   "winA": 0.1826,
+   "distance": 0.1497,
+   "methods": {
+    "a": {
+     "ko": 0.1141,
+     "sub": 0.0408,
+     "dec": 0.0659
+    },
+    "b": {
+     "ko": 0.6278,
+     "sub": 0.0856,
+     "dec": 0.0659
+    }
+   }
+  },
+  {
+   "event": "UFC 331",
+   "around": "2026-09-19",
+   "a": "Brunno Ferreira",
+   "b": "Edmen Shahbazyan",
+   "books": 4,
+   "winA": 0.3876,
+   "distance": 0.2924,
+   "methods": {
+    "a": {
+     "ko": 0.1809,
+     "sub": 0.1085,
+     "dec": 0.0965
+    },
+    "b": {
+     "ko": 0.3501,
+     "sub": 0.0868,
+     "dec": 0.1772
+    }
+   }
+  },
+  {
+   "event": "UFC 331",
+   "around": "2026-09-19",
+   "a": "Casey O'Neill",
+   "b": "Eduarda Moura",
+   "books": 4,
+   "winA": 0.6733,
+   "distance": 0.6143,
+   "methods": {
+    "a": {
+     "ko": 0.1517,
+     "sub": 0.0894,
+     "dec": 0.4143
+    },
+    "b": {
+     "ko": 0.05,
+     "sub": 0.1213,
+     "dec": 0.1733
+    }
+   }
+  },
+  {
+   "event": "UFC 331",
+   "around": "2026-09-19",
+   "a": "Giga Chikadze",
+   "b": "Joanderson Brito",
+   "books": 4,
+   "winA": 0.2162,
+   "distance": 0.3604,
+   "methods": {
+    "a": {
+     "ko": 0.0977,
+     "sub": 0.0314,
+     "dec": 0.1034
+    },
+    "b": {
+     "ko": 0.1515,
+     "sub": 0.3906,
+     "dec": 0.2254
+    }
+   }
+  },
+  {
+   "event": "UFC 331",
+   "around": "2026-09-19",
+   "a": "Brian Ortega",
+   "b": "Renato Moicano",
+   "books": 0,
+   "winA": null,
+   "distance": null,
+   "methods": null
+  },
+  {
+   "event": "UFC Vegas 121",
+   "around": "2026-09-26",
+   "a": "Raoni Barcelos",
+   "b": "Raul Rosas Jr",
+   "books": 4,
+   "winA": 0.4191,
+   "distance": 0.498,
+   "methods": {
+    "a": {
+     "ko": 0.1474,
+     "sub": 0.0771,
+     "dec": 0.2068
+    },
+    "b": {
+     "ko": 0.113,
+     "sub": 0.1949,
+     "dec": 0.2608
+    }
+   }
+  },
+  {
+   "event": "UFC Vegas 121",
+   "around": "2026-09-26",
+   "a": "Ailin Perez",
+   "b": "Norma Dumont",
+   "books": 4,
+   "winA": 0.601,
+   "distance": 0.766,
+   "methods": {
+    "a": {
+     "ko": 0.0662,
+     "sub": 0.0662,
+     "dec": 0.4507
+    },
+    "b": {
+     "ko": 0.0662,
+     "sub": 0.0819,
+     "dec": 0.2689
+    }
+   }
+  },
+  {
+   "event": "UFC Vegas 121",
+   "around": "2026-09-26",
+   "a": "Luis Hernandez",
+   "b": "Sedriques Dumas",
+   "books": 4,
+   "winA": 0.6764,
+   "distance": 0.1548,
+   "methods": {
+    "a": {
+     "ko": 0.2607,
+     "sub": 0.3295,
+     "dec": 0.0715
+    },
+    "b": {
+     "ko": 0.2061,
+     "sub": 0.0622,
+     "dec": 0.07
+    }
+   }
+  },
+  {
+   "event": "UFC Vegas 121",
+   "around": "2026-09-26",
+   "a": "Ilimbek Akylbek Uulu",
+   "b": "Mehemmedeli Osmanli",
+   "books": 4,
+   "winA": 0.2668,
+   "distance": 0.4059,
+   "methods": {
+    "a": {
+     "ko": 0.0477,
+     "sub": 0.1474,
+     "dec": 0.1158
+    },
+    "b": {
+     "ko": 0.2162,
+     "sub": 0.2027,
+     "dec": 0.2702
+    }
+   }
+  },
+  {
+   "event": "UFC Vegas 121",
+   "around": "2026-09-26",
+   "a": "Melissa Amaya",
+   "b": "Valesca Machado",
+   "books": 4,
+   "winA": 0.3468,
+   "distance": 0.6875,
+   "methods": {
+    "a": {
+     "ko": 0.0842,
+     "sub": 0.0561,
+     "dec": 0.2245
+    },
+    "b": {
+     "ko": 0.1403,
+     "sub": 0.0842,
+     "dec": 0.4107
+    }
+   }
+  },
+  {
+   "event": "UFC Vegas 121",
+   "around": "2026-09-26",
+   "a": "Robert Bryczek",
+   "b": "Rodolfo Vieira",
+   "books": 4,
+   "winA": 0.3978,
+   "distance": 0.3125,
+   "methods": {
+    "a": {
+     "ko": 0.2596,
+     "sub": 0.0281,
+     "dec": 0.1159
+    },
+    "b": {
+     "ko": 0.0966,
+     "sub": 0.2999,
+     "dec": 0.1999
+    }
+   }
+  },
+  {
+   "event": "UFC Vegas 121",
+   "around": "2026-09-26",
+   "a": "Brady Hiestand",
+   "b": "Rinya Nakamura",
+   "books": 4,
+   "winA": 0.2393,
+   "distance": 0.4154,
+   "methods": {
+    "a": {
+     "ko": 0.0681,
+     "sub": 0.0851,
+     "dec": 0.1064
+    },
+    "b": {
+     "ko": 0.3473,
+     "sub": 0.0946,
+     "dec": 0.2986
+    }
+   }
+  },
+  {
+   "event": "UFC Vegas 121",
+   "around": "2026-09-26",
+   "a": "Christian Edwards",
+   "b": "Rodolfo Bellato",
+   "books": 4,
+   "winA": 0.3498,
+   "distance": 0.4059,
+   "methods": {
+    "a": {
+     "ko": 0.1675,
+     "sub": 0.0379,
+     "dec": 0.1643
+    },
+    "b": {
+     "ko": 0.2561,
+     "sub": 0.1451,
+     "dec": 0.2292
+    }
+   }
+  },
+  {
+   "event": "UFC Vegas 121",
+   "around": "2026-09-26",
+   "a": "Elves Brener",
+   "b": "Josiah Harrell",
+   "books": 4,
+   "winA": 0.4659,
+   "distance": 0.4899,
+   "methods": {
+    "a": {
+     "ko": 0.1471,
+     "sub": 0.1219,
+     "dec": 0.1984
+    },
+    "b": {
+     "ko": 0.1551,
+     "sub": 0.1066,
+     "dec": 0.2708
+    }
+   }
+  },
+  {
+   "event": "UFC Vegas 121",
+   "around": "2026-09-26",
+   "a": "Montel Jackson",
+   "b": "Ricky Simon",
+   "books": 4,
+   "winA": 0.6695,
+   "distance": 0.5763,
+   "methods": {
+    "a": {
+     "ko": 0.2511,
+     "sub": 0.0666,
+     "dec": 0.3294
+    },
+    "b": {
+     "ko": 0.0825,
+     "sub": 0.051,
+     "dec": 0.2193
+    }
+   }
+  },
+  {
+   "event": "UFC Vegas 121",
+   "around": "2026-09-26",
+   "a": "Alatengheili",
+   "b": "John Castaneda",
+   "books": 4,
+   "winA": 0.256,
+   "distance": 0.6941,
+   "methods": {
+    "a": {
+     "ko": 0.1162,
+     "sub": 0.0381,
+     "dec": 0.1341
+    },
+    "b": {
+     "ko": 0.1195,
+     "sub": 0.0837,
+     "dec": 0.5085
+    }
+   }
+  },
+  {
+   "event": "UFC Vegas 121",
+   "around": "2026-09-26",
+   "a": "Vanessa Demopoulos",
+   "b": "Yazmin Jauregui",
+   "books": 4,
+   "winA": 0.1364,
+   "distance": 0.5763,
+   "methods": {
+    "a": {
+     "ko": 0.045,
+     "sub": 0.0475,
+     "dec": 0.0658
+    },
+    "b": {
+     "ko": 0.2851,
+     "sub": 0.0503,
+     "dec": 0.5062
+    }
+   }
+  },
+  {
+   "event": "UFC Vegas 121",
+   "around": "2026-09-26",
+   "a": "Mickey Gall",
+   "b": "Sedriques Dumas",
+   "books": 0,
+   "winA": null,
+   "distance": null,
+   "methods": null
+  },
+  {
+   "event": "UFC",
+   "around": "2026-10-03",
+   "a": "Alden Coria",
+   "b": "Imanol Rodriguez",
+   "books": 4,
+   "winA": 0.441,
+   "distance": 0.5203,
+   "methods": {
+    "a": {
+     "ko": 0.1077,
+     "sub": 0.0689,
+     "dec": 0.2651
+    },
+    "b": {
+     "ko": 0.2534,
+     "sub": 0.0783,
+     "dec": 0.2267
+    }
+   }
+  },
+  {
+   "event": "UFC",
+   "around": "2026-10-03",
+   "a": "Andrey Pulyaev",
+   "b": "Damian Pinas",
+   "books": 4,
+   "winA": 0.1704,
+   "distance": 0.2732,
+   "methods": {
+    "a": {
+     "ko": 0.0713,
+     "sub": 0.045,
+     "dec": 0.0901
+    },
+    "b": {
+     "ko": 0.5565,
+     "sub": 0.0815,
+     "dec": 0.1556
+    }
+   }
+  },
+  {
+   "event": "UFC",
+   "around": "2026-10-03",
+   "a": "Anthony Romero",
+   "b": "Marcus McGhee",
+   "books": 4,
+   "winA": 0.1929,
+   "distance": 0.4312,
+   "methods": {
+    "a": {
+     "ko": 0.0776,
+     "sub": 0.0533,
+     "dec": 0.0776
+    },
+    "b": {
+     "ko": 0.363,
+     "sub": 0.1004,
+     "dec": 0.3281
+    }
+   }
+  },
+  {
+   "event": "UFC",
+   "around": "2026-10-03",
+   "a": "Anthony Wint",
+   "b": "Lucas Armand",
+   "books": 4,
+   "winA": 0.8177,
+   "distance": 0.1874,
+   "methods": {
+    "a": {
+     "ko": 0.4487,
+     "sub": 0.2254,
+     "dec": 0.1224
+    },
+    "b": {
+     "ko": 0.1071,
+     "sub": 0.0306,
+     "dec": 0.0659
+    }
+   }
+  },
+  {
+   "event": "UFC",
+   "around": "2026-10-03",
+   "a": "Johnny Walker",
+   "b": "Mick Parkin",
+   "books": 4,
+   "winA": 0.5045,
+   "distance": 0.4013,
+   "methods": {
+    "a": {
+     "ko": 0.2714,
+     "sub": 0.0434,
+     "dec": 0.193
+    },
+    "b": {
+     "ko": 0.2119,
+     "sub": 0.0914,
+     "dec": 0.1888
+    }
+   }
+  },
+  {
+   "event": "UFC",
+   "around": "2026-10-03",
+   "a": "Bruce Whitehead",
+   "b": "Jacobe Smith",
+   "books": 4,
+   "winA": 0.1125,
+   "distance": 0.1172,
+   "methods": {
+    "a": {
+     "ko": 0.0606,
+     "sub": 0.0461,
+     "dec": 0.0396
+    },
+    "b": {
+     "ko": 0.6419,
+     "sub": 0.1394,
+     "dec": 0.0725
+    }
+   }
+  },
+  {
+   "event": "UFC",
+   "around": "2026-10-03",
+   "a": "Alexander Hernandez",
+   "b": "Rafael Dos Anjos",
+   "books": 4,
+   "winA": 0.6995,
+   "distance": 0.5203,
+   "methods": {
+    "a": {
+     "ko": 0.3446,
+     "sub": 0.041,
+     "dec": 0.2872
+    },
+    "b": {
+     "ko": 0.0615,
+     "sub": 0.0862,
+     "dec": 0.1795
+    }
+   }
+  },
+  {
+   "event": "UFC",
+   "around": "2026-10-03",
+   "a": "Ismail Naurdiev",
+   "b": "Marvin Vettori",
+   "books": 4,
+   "winA": 0.5317,
+   "distance": 0.6095,
+   "methods": {
+    "a": {
+     "ko": 0.2,
+     "sub": 0.0453,
+     "dec": 0.2915
+    },
+    "b": {
+     "ko": 0.086,
+     "sub": 0.0905,
+     "dec": 0.2867
+    }
+   }
+  },
+  {
+   "event": "UFC",
+   "around": "2026-10-03",
+   "a": "Court McGee",
+   "b": "Eric Nolan",
+   "books": 4,
+   "winA": 0.3304,
+   "distance": 0.4401,
+   "methods": {
+    "a": {
+     "ko": 0.0452,
+     "sub": 0.1073,
+     "dec": 0.1866
+    },
+    "b": {
+     "ko": 0.3815,
+     "sub": 0.0505,
+     "dec": 0.2289
+    }
+   }
+  },
+  {
+   "event": "UFC",
+   "around": "2026-10-03",
+   "a": "Benardo Sopaj",
+   "b": "Marcus McGhee",
+   "books": 0,
+   "winA": null,
+   "distance": null,
+   "methods": null
+  },
+  {
+   "event": "UFC 332",
+   "around": "2026-10-04",
+   "a": "Natalia Silva",
+   "b": "Wang Cong",
+   "books": 4,
+   "winA": 0.6447,
+   "distance": 0.6672,
+   "methods": {
+    "a": {
+     "ko": 0.1236,
+     "sub": 0.0865,
+     "dec": 0.4221
+    },
+    "b": {
+     "ko": 0.1082,
+     "sub": 0.0376,
+     "dec": 0.2219
+    }
+   }
+  },
+  {
+   "event": "UFC 332",
+   "around": "2026-10-04",
+   "a": "Deiveson Figueiredo",
+   "b": "Payton Talbott",
+   "books": 4,
+   "winA": 0.1615,
+   "distance": 0.4401,
+   "methods": {
+    "a": {
+     "ko": 0.0496,
+     "sub": 0.0496,
+     "dec": 0.0804
+    },
+    "b": {
+     "ko": 0.4019,
+     "sub": 0.0938,
+     "dec": 0.3246
+    }
+   }
+  },
+  {
+   "event": "UFC 332",
+   "around": "2026-10-04",
+   "a": "Esteban Ribovics",
+   "b": "King Green",
+   "books": 4,
+   "winA": 0.631,
+   "distance": 0.3731,
+   "methods": {
+    "a": {
+     "ko": 0.3912,
+     "sub": 0.0782,
+     "dec": 0.1871
+    },
+    "b": {
+     "ko": 0.1013,
+     "sub": 0.0782,
+     "dec": 0.1639
+    }
+   }
+  },
+  {
+   "event": "UFC 332",
+   "around": "2026-10-04",
+   "a": "Khaos Williams",
+   "b": "Roberto Soldic",
+   "books": 4,
+   "winA": 0.3465,
+   "distance": 0.2348,
+   "methods": {
+    "a": {
+     "ko": 0.2122,
+     "sub": 0.0404,
+     "dec": 0.1061
+    },
+    "b": {
+     "ko": 0.4629,
+     "sub": 0.0653,
+     "dec": 0.1132
+    }
+   }
+  },
+  {
+   "event": "UFC 332",
+   "around": "2026-10-04",
+   "a": "Ateba Gautier",
+   "b": "Roman Kopylov",
+   "books": 4,
+   "winA": 0.671,
+   "distance": 0.3545,
+   "methods": {
+    "a": {
+     "ko": 0.4217,
+     "sub": 0.0448,
+     "dec": 0.1893
+    },
+    "b": {
+     "ko": 0.1494,
+     "sub": 0.0341,
+     "dec": 0.1607
+    }
+   }
+  },
+  {
+   "event": "UFC 332",
+   "around": "2026-10-11",
+   "a": "Brendan Allen",
+   "b": "Christian Leroy Duncan",
+   "books": 4,
+   "winA": 0.5156,
+   "distance": 0.3997,
+   "methods": {
+    "a": {
+     "ko": 0.0816,
+     "sub": 0.2143,
+     "dec": 0.2255
+    },
+    "b": {
+     "ko": 0.2857,
+     "sub": 0.0451,
+     "dec": 0.1478
+    }
+   }
+  },
+  {
+   "event": "UFC 332",
+   "around": "2026-10-11",
+   "a": "Jai Herbert",
+   "b": "Matheus Camilo",
+   "books": 4,
+   "winA": 0.3736,
+   "distance": 0.3569,
+   "methods": {
+    "a": {
+     "ko": 0.1724,
+     "sub": 0.0411,
+     "dec": 0.1642
+    },
+    "b": {
+     "ko": 0.3519,
+     "sub": 0.0908,
+     "dec": 0.1796
+    }
+   }
+  },
+  {
+   "event": "UFC 332",
+   "around": "2026-10-11",
+   "a": "Ketlen Souza",
+   "b": "Loopy Godinez",
+   "books": 4,
+   "winA": 0.3215,
+   "distance": 0.6974,
+   "methods": {
+    "a": {
+     "ko": 0.0859,
+     "sub": 0.0573,
+     "dec": 0.1952
+    },
+    "b": {
+     "ko": 0.0452,
+     "sub": 0.1481,
+     "dec": 0.4684
+    }
+   }
+  },
+  {
+   "event": "UFC 332",
+   "around": "2026-10-11",
+   "a": "Andre Fili",
+   "b": "Kai Kamaka III",
+   "books": 4,
+   "winA": 0.5486,
+   "distance": 0.5829,
+   "methods": {
+    "a": {
+     "ko": 0.2377,
+     "sub": 0.0362,
+     "dec": 0.3025
+    },
+    "b": {
+     "ko": 0.128,
+     "sub": 0.0396,
+     "dec": 0.256
+    }
+   }
+  },
+  {
+   "event": "UFC 332",
+   "around": "2026-10-11",
+   "a": "Malcolm Wellmaker",
+   "b": "Otari Tanzilovi",
+   "books": 4,
+   "winA": 0.6435,
+   "distance": 0.4496,
+   "methods": {
+    "a": {
+     "ko": 0.3785,
+     "sub": 0.0458,
+     "dec": 0.2073
+    },
+    "b": {
+     "ko": 0.0967,
+     "sub": 0.0512,
+     "dec": 0.2204
+    }
+   }
+  },
+  {
+   "event": "UFC 332",
+   "around": "2026-10-11",
+   "a": "Gerald Meerschaert",
+   "b": "Julius Walker",
+   "books": 4,
+   "winA": 0.2735,
+   "distance": 0.2075,
+   "methods": {
+    "a": {
+     "ko": 0.0661,
+     "sub": 0.1481,
+     "dec": 0.0818
+    },
+    "b": {
+     "ko": 0.4686,
+     "sub": 0.1342,
+     "dec": 0.1011
+    }
+   }
+  },
+  {
+   "event": "UFC 332",
+   "around": "2026-10-11",
+   "a": "Francisco Prado",
+   "b": "Ismael Bonfim",
+   "books": 4,
+   "winA": 0.5918,
+   "distance": 0.4401,
+   "methods": {
+    "a": {
+     "ko": 0.3084,
+     "sub": 0.1234,
+     "dec": 0.1489
+    },
+    "b": {
+     "ko": 0.096,
+     "sub": 0.0617,
+     "dec": 0.2617
+    }
+   }
+  },
+  {
+   "event": "UFC 332",
+   "around": "2026-10-11",
+   "a": "Leon Shahbazyan",
+   "b": "Niko Price",
+   "books": 4,
+   "winA": 0.564,
+   "distance": 0.1747,
+   "methods": {
+    "a": {
+     "ko": 0.1446,
+     "sub": 0.3614,
+     "dec": 0.0667
+    },
+    "b": {
+     "ko": 0.2224,
+     "sub": 0.0964,
+     "dec": 0.1084
+    }
+   }
+  },
+  {
+   "event": "UFC 332",
+   "around": "2026-10-11",
+   "a": "Brendson Ribeiro",
+   "b": "Felipe Franco",
+   "books": 4,
+   "winA": 0.2363,
+   "distance": 0.1874,
+   "methods": {
+    "a": {
+     "ko": 0.1239,
+     "sub": 0.0727,
+     "dec": 0.0697
+    },
+    "b": {
+     "ko": 0.318,
+     "sub": 0.3041,
+     "dec": 0.1115
+    }
+   }
+  },
+  {
+   "event": "UFC 332",
+   "around": "2026-10-11",
+   "a": "Allen Frye Jr.",
+   "b": "Rj Harris",
+   "books": 4,
+   "winA": 0.2479,
+   "distance": 0.2497,
+   "methods": {
+    "a": {
+     "ko": 0.1557,
+     "sub": 0.0426,
+     "dec": 0.0811
+    },
+    "b": {
+     "ko": 0.3425,
+     "sub": 0.2265,
+     "dec": 0.1517
+    }
+   }
+  },
+  {
+   "event": "UFC 332",
+   "around": "2026-10-11",
+   "a": "Alice Pereira",
+   "b": "Darya Zheleznyakova",
+   "books": 4,
+   "winA": 0.5537,
+   "distance": 0.6234,
+   "methods": {
+    "a": {
+     "ko": 0.1814,
+     "sub": 0.0406,
+     "dec": 0.3344
+    },
+    "b": {
+     "ko": 0.1523,
+     "sub": 0.0406,
+     "dec": 0.2508
+    }
+   }
+  },
+  {
+   "event": "UFC 332",
+   "around": "2026-10-11",
+   "a": "Ernesta Kareckaite",
+   "b": "Melissa Gatto",
+   "books": 4,
+   "winA": 0.4747,
+   "distance": 0.7116,
+   "methods": {
+    "a": {
+     "ko": 0.0978,
+     "sub": 0.0287,
+     "dec": 0.3325
+    },
+    "b": {
+     "ko": 0.0489,
+     "sub": 0.1385,
+     "dec": 0.3537
+    }
+   }
+  },
+  {
+   "event": "UFC Edmonton",
+   "around": "2026-10-17",
+   "a": "Cristian Perez",
+   "b": "Kyle Nelson",
+   "books": 4,
+   "winA": 0.7455,
+   "distance": 0.1885,
+   "methods": {
+    "a": {
+     "ko": 0.4513,
+     "sub": 0.1596,
+     "dec": 0.1149
+    },
+    "b": {
+     "ko": 0.1626,
+     "sub": 0.0454,
+     "dec": 0.0663
+    }
+   }
+  },
+  {
+   "event": "UFC Edmonton",
+   "around": "2026-10-17",
+   "a": "Jhonata Diniz",
+   "b": "Tanner Boser",
+   "books": 4,
+   "winA": 0.653,
+   "distance": 0.3857,
+   "methods": {
+    "a": {
+     "ko": 0.4205,
+     "sub": 0.0409,
+     "dec": 0.1906
+    },
+    "b": {
+     "ko": 0.132,
+     "sub": 0.0373,
+     "dec": 0.1787
+    }
+   }
+  },
+  {
+   "event": "UFC Edmonton",
+   "around": "2026-10-17",
+   "a": "Julien Leblanc",
+   "b": "Nick Galanti",
+   "books": 4,
+   "winA": 0.158,
+   "distance": 0.1875,
+   "methods": {
+    "a": {
+     "ko": 0.0893,
+     "sub": 0.0369,
+     "dec": 0.0566
+    },
+    "b": {
+     "ko": 0.1885,
+     "sub": 0.4873,
+     "dec": 0.1414
+    }
+   }
+  },
+  {
+   "event": "UFC Edmonton",
+   "around": "2026-10-17",
+   "a": "Javad Mahjoub",
+   "b": "Joel Faglier",
+   "books": 4,
+   "winA": 0.4513,
+   "distance": 0.2744,
+   "methods": {
+    "a": {
+     "ko": 0.1701,
+     "sub": 0.1636,
+     "dec": 0.1309
+    },
+    "b": {
+     "ko": 0.1668,
+     "sub": 0.2268,
+     "dec": 0.1418
+    }
+   }
+  },
+  {
+   "event": "UFC Edmonton",
+   "around": "2026-10-17",
+   "a": "Katlyn Cerminara",
+   "b": "Mackenzie Stiller",
+   "books": 4,
+   "winA": 0.6871,
+   "distance": 0.6875,
+   "methods": {
+    "a": {
+     "ko": 0.105,
+     "sub": 0.0494,
+     "dec": 0.513
+    },
+    "b": {
+     "ko": 0.04,
+     "sub": 0.1527,
+     "dec": 0.14
+    }
+   }
+  },
+  {
+   "event": "UFC Edmonton",
+   "around": "2026-10-17",
+   "a": "Chad Anheliger",
+   "b": "Steven Koslow",
+   "books": 4,
+   "winA": 0.3836,
+   "distance": 0.3818,
+   "methods": {
+    "a": {
+     "ko": 0.1354,
+     "sub": 0.0629,
+     "dec": 0.2071
+    },
+    "b": {
+     "ko": 0.088,
+     "sub": 0.3521,
+     "dec": 0.1544
+    }
+   }
+  },
+  {
+   "event": "UFC Edmonton",
+   "around": "2026-10-17",
+   "a": "Chelsea Chandler",
+   "b": "Melissa Croden",
+   "books": 4,
+   "winA": 0.253,
+   "distance": 0.5253,
+   "methods": {
+    "a": {
+     "ko": 0.0858,
+     "sub": 0.0572,
+     "dec": 0.132
+    },
+    "b": {
+     "ko": 0.2092,
+     "sub": 0.143,
+     "dec": 0.3729
+    }
+   }
+  },
+  {
+   "event": "UFC Edmonton",
+   "around": "2026-10-17",
+   "a": "Cody Chovancek",
+   "b": "Suyoung You",
+   "books": 4,
+   "winA": 0.5316,
+   "distance": 0.5599,
+   "methods": {
+    "a": {
+     "ko": 0.1836,
+     "sub": 0.0822,
+     "dec": 0.2696
+    },
+    "b": {
+     "ko": 0.0664,
+     "sub": 0.1327,
+     "dec": 0.2655
+    }
+   }
+  },
+  {
+   "event": "UFC Edmonton",
+   "around": "2026-10-18",
+   "a": "Joaquin Buckley",
+   "b": "Mike Malott",
+   "books": 4,
+   "winA": 0.4521,
+   "distance": 0.3685,
+   "methods": {
+    "a": {
+     "ko": 0.2855,
+     "sub": 0.0372,
+     "dec": 0.1338
+    },
+    "b": {
+     "ko": 0.1862,
+     "sub": 0.1318,
+     "dec": 0.2254
+    }
+   }
+  },
+  {
+   "event": "UFC Edmonton",
+   "around": "2026-10-18",
+   "a": "Erin Blanchfield",
+   "b": "Jasmine Jasudavicius",
+   "books": 4,
+   "winA": 0.7332,
+   "distance": 0.725,
+   "methods": {
+    "a": {
+     "ko": 0.081,
+     "sub": 0.1417,
+     "dec": 0.4946
+    },
+    "b": {
+     "ko": 0.037,
+     "sub": 0.0607,
+     "dec": 0.1849
+    }
+   }
+  },
+  {
+   "event": "UFC Edmonton",
+   "around": "2026-10-18",
+   "a": "Kyle Daukaus",
+   "b": "Marc-Andre Barriault",
+   "books": 4,
+   "winA": 0.6417,
+   "distance": 0.34,
+   "methods": {
+    "a": {
+     "ko": 0.2269,
+     "sub": 0.2331,
+     "dec": 0.1725
+    },
+    "b": {
+     "ko": 0.1725,
+     "sub": 0.0411,
+     "dec": 0.154
+    }
+   }
+  },
+  {
+   "event": "UFC Edmonton",
+   "around": "2026-10-18",
+   "a": "Louis Jourdain",
+   "b": "Timmy Cuamba",
+   "books": 4,
+   "winA": 0.602,
+   "distance": 0.4907,
+   "methods": {
+    "a": {
+     "ko": 0.2317,
+     "sub": 0.1071,
+     "dec": 0.2597
+    },
+    "b": {
+     "ko": 0.1247,
+     "sub": 0.0675,
+     "dec": 0.2092
+    }
+   }
+  },
+  {
+   "event": "UFC Edmonton",
+   "around": "2026-10-18",
+   "a": "Mandel Nallo",
+   "b": "Nate Landwehr",
+   "books": 4,
+   "winA": 0.7085,
+   "distance": 0.1497,
+   "methods": {
+    "a": {
+     "ko": 0.4972,
+     "sub": 0.1266,
+     "dec": 0.0658
+    },
+    "b": {
+     "ko": 0.1425,
+     "sub": 0.1069,
+     "dec": 0.0611
+    }
+   }
+  },
+  {
+   "event": "UFC 333",
+   "around": "2026-10-24",
+   "a": "Cody Durden",
+   "b": "Ode Osbourne",
+   "books": 3,
+   "winA": 0.4675,
+   "distance": null,
+   "methods": null
+  },
+  {
+   "event": "UFC 333",
+   "around": "2026-10-24",
+   "a": "Alexander Volkanovski",
+   "b": "Movsar Evloev",
+   "books": 4,
+   "winA": 0.5,
+   "distance": 0.66,
+   "methods": {
+    "a": {
+     "ko": 0.1619,
+     "sub": 0.0447,
+     "dec": 0.2882
+    },
+    "b": {
+     "ko": 0.0945,
+     "sub": 0.0773,
+     "dec": 0.3334
+    }
+   }
+  },
+  {
+   "event": "UFC 333",
+   "around": "2026-10-24",
+   "a": "Merab Dvalishvili",
+   "b": "Petr Yan",
+   "books": 4,
+   "winA": 0.4126,
+   "distance": 0.6992,
+   "methods": {
+    "a": {
+     "ko": 0.0699,
+     "sub": 0.0524,
+     "dec": 0.3051
+    },
+    "b": {
+     "ko": 0.1678,
+     "sub": 0.04,
+     "dec": 0.3648
+    }
+   }
+  },
+  {
+   "event": "UFC 333",
+   "around": "2026-10-24",
+   "a": "Loneer Kavanagh",
+   "b": "Ramazan Temirov",
+   "books": 4,
+   "winA": 0.5065,
+   "distance": 0.4628,
+   "methods": {
+    "a": {
+     "ko": 0.1611,
+     "sub": 0.0846,
+     "dec": 0.2728
+    },
+    "b": {
+     "ko": 0.2818,
+     "sub": 0.0403,
+     "dec": 0.1595
+    }
+   }
+  },
+  {
+   "event": "UFC 333",
+   "around": "2026-10-24",
+   "a": "Alexander Volkov",
+   "b": "Rizvan Kuniev",
+   "books": 4,
+   "winA": 0.5554,
+   "distance": 0.6182,
+   "methods": {
+    "a": {
+     "ko": 0.1711,
+     "sub": 0.0407,
+     "dec": 0.3253
+    },
+    "b": {
+     "ko": 0.1528,
+     "sub": 0.0428,
+     "dec": 0.2673
+    }
+   }
+  },
+  {
+   "event": "UFC 333",
+   "around": "2026-10-24",
+   "a": "Aaron Pico",
+   "b": "Losene Keita",
+   "books": 4,
+   "winA": 0.5684,
+   "distance": 0.3528,
+   "methods": {
+    "a": {
+     "ko": 0.2507,
+     "sub": 0.112,
+     "dec": 0.2048
+    },
+    "b": {
+     "ko": 0.2625,
+     "sub": 0.0323,
+     "dec": 0.1377
+    }
+   }
+  },
+  {
+   "event": "UFC 333",
+   "around": "2026-10-24",
+   "a": "Azamat Murzakanov",
+   "b": "Dominick Reyes",
+   "books": 4,
+   "winA": 0.6502,
+   "distance": 0.2449,
+   "methods": {
+    "a": {
+     "ko": 0.4842,
+     "sub": 0.0408,
+     "dec": 0.1224
+    },
+    "b": {
+     "ko": 0.209,
+     "sub": 0.0428,
+     "dec": 0.1008
+    }
+   }
+  },
+  {
+   "event": "UFC 333",
+   "around": "2026-10-24",
+   "a": "Abdul Rakhman Yakhyaev",
+   "b": "Nikita Krylov",
+   "books": 4,
+   "winA": 0.814,
+   "distance": 0.1326,
+   "methods": {
+    "a": {
+     "ko": 0.4956,
+     "sub": 0.2249,
+     "dec": 0.0657
+    },
+    "b": {
+     "ko": 0.1005,
+     "sub": 0.0657,
+     "dec": 0.0475
+    }
+   }
+  },
+  {
+   "event": "UFC 333",
+   "around": "2026-10-24",
+   "a": "Abus Magomedov",
+   "b": "Cam Rowston",
+   "books": 4,
+   "winA": 0.523,
+   "distance": 0.3838,
+   "methods": {
+    "a": {
+     "ko": 0.1924,
+     "sub": 0.1411,
+     "dec": 0.1881
+    },
+    "b": {
+     "ko": 0.1881,
+     "sub": 0.1209,
+     "dec": 0.1693
+    }
+   }
+  },
+  {
+   "event": "UFC 333",
+   "around": "2026-10-24",
+   "a": "Grant Dawson",
+   "b": "Nurullo Aliev",
+   "books": 4,
+   "winA": 0.5,
+   "distance": 0.6095,
+   "methods": {
+    "a": {
+     "ko": 0.078,
+     "sub": 0.143,
+     "dec": 0.2959
+    },
+    "b": {
+     "ko": 0.156,
+     "sub": 0.0409,
+     "dec": 0.2861
+    }
+   }
+  },
+  {
+   "event": "UFC 333",
+   "around": "2026-10-24",
+   "a": "Asaf Chopurov",
+   "b": "Colby Thicknesse",
+   "books": 4,
+   "winA": 0.8242,
+   "distance": 0.3545,
+   "methods": {
+    "a": {
+     "ko": 0.3223,
+     "sub": 0.2135,
+     "dec": 0.2628
+    },
+    "b": {
+     "ko": 0.0502,
+     "sub": 0.0657,
+     "dec": 0.0854
+    }
+   }
+  },
+  {
+   "event": "UFC 333",
+   "around": "2026-10-24",
+   "a": "Abubakar Vagaev",
+   "b": "Jacob Malkoun",
+   "books": 4,
+   "winA": 0.5839,
+   "distance": 0.6667,
+   "methods": {
+    "a": {
+     "ko": 0.1311,
+     "sub": 0.0406,
+     "dec": 0.4059
+    },
+    "b": {
+     "ko": 0.1311,
+     "sub": 0.0406,
+     "dec": 0.2507
+    }
+   }
+  },
+  {
+   "event": "UFC 333",
+   "around": "2026-10-24",
+   "a": "Bolaji Oki",
+   "b": "Daniel Santos",
+   "books": 4,
+   "winA": 0.4947,
+   "distance": 0.3545,
+   "methods": {
+    "a": {
+     "ko": 0.2712,
+     "sub": 0.0457,
+     "dec": 0.1702
+    },
+    "b": {
+     "ko": 0.1887,
+     "sub": 0.1471,
+     "dec": 0.1771
+    }
+   }
+  },
+  {
+   "event": "UFC 333",
+   "around": "2026-10-24",
+   "a": "Kody Steele",
+   "b": "Noah Gugnon",
+   "books": 4,
+   "winA": 0.5892,
+   "distance": 0.34,
+   "methods": {
+    "a": {
+     "ko": 0.197,
+     "sub": 0.2245,
+     "dec": 0.1641
+    },
+    "b": {
+     "ko": 0.1673,
+     "sub": 0.0948,
+     "dec": 0.1523
+    }
+   }
+  },
+  {
+   "event": "UFC 333",
+   "around": "2026-10-24",
+   "a": "Lasmin Lucindo",
+   "b": "Nicolle Caliari",
+   "books": 4,
+   "winA": 0.7758,
+   "distance": 0.6586,
+   "methods": {
+    "a": {
+     "ko": 0.1407,
+     "sub": 0.0993,
+     "dec": 0.5064
+    },
+    "b": {
+     "ko": 0.0563,
+     "sub": 0.0675,
+     "dec": 0.1298
+    }
+   }
+  },
+  {
+   "event": "UFC Vegas 123",
+   "around": "2026-11-01",
+   "a": "Renato Moicano",
+   "b": "Tom Nolan",
+   "books": 4,
+   "winA": 0.5362,
+   "distance": 0.2647,
+   "methods": {
+    "a": {
+     "ko": 0.1046,
+     "sub": 0.299,
+     "dec": 0.1196
+    },
+    "b": {
+     "ko": 0.2576,
+     "sub": 0.0797,
+     "dec": 0.1395
+    }
+   }
+  },
+  {
+   "event": "UFC Vegas 123",
+   "around": "2026-11-01",
+   "a": "Jacobe Smith",
+   "b": "Randy Brown",
+   "books": 4,
+   "winA": 0.6973,
+   "distance": 0.2337,
+   "methods": {
+    "a": {
+     "ko": 0.3625,
+     "sub": 0.1875,
+     "dec": 0.1327
+    },
+    "b": {
+     "ko": 0.1725,
+     "sub": 0.0539,
+     "dec": 0.0908
+    }
+   }
+  },
+  {
+   "event": "UFC Vegas 123",
+   "around": "2026-11-01",
+   "a": "Cody Durden",
+   "b": "Ode Osbourne",
+   "books": 4,
+   "winA": 0.5231,
+   "distance": 0.375,
+   "methods": {
+    "a": {
+     "ko": 0.0954,
+     "sub": 0.1716,
+     "dec": 0.2418
+    },
+    "b": {
+     "ko": 0.2861,
+     "sub": 0.078,
+     "dec": 0.1271
+    }
+   }
+  },
+  {
+   "event": "UFC Vegas 123",
+   "around": "2026-11-01",
+   "a": "Luana Santos",
+   "b": "Yana Santos",
+   "books": 4,
+   "winA": 0.7364,
+   "distance": 0.7185,
+   "methods": null
+  },
+  {
+   "event": "UFC Vegas 123",
+   "around": "2026-11-01",
+   "a": "Farman Hasanov",
+   "b": "Jean Paul Lebosnoyani",
+   "books": 4,
+   "winA": 0.2821,
+   "distance": 0.3731,
+   "methods": {
+    "a": {
+     "ko": 0.1138,
+     "sub": 0.0449,
+     "dec": 0.1313
+    },
+    "b": {
+     "ko": 0.1778,
+     "sub": 0.3104,
+     "dec": 0.2217
+    }
+   }
+  },
+  {
+   "event": "UFC Vegas 123",
+   "around": "2026-11-01",
+   "a": "Dakota Hope",
+   "b": "Francis Marshall",
+   "books": 4,
+   "winA": 0.3519,
+   "distance": 0.5379,
+   "methods": {
+    "a": {
+     "ko": 0.144,
+     "sub": 0.0411,
+     "dec": 0.1728
+    },
+    "b": {
+     "ko": 0.1234,
+     "sub": 0.1661,
+     "dec": 0.3526
+    }
+   }
+  },
+  {
+   "event": "UFC Vegas 123",
+   "around": "2026-11-01",
+   "a": "Rodrigo Sezinando",
+   "b": "Theodor Berggren",
+   "books": 4,
+   "winA": 0.6126,
+   "distance": 0.2766,
+   "methods": {
+    "a": {
+     "ko": 0.2614,
+     "sub": 0.1797,
+     "dec": 0.1569
+    },
+    "b": {
+     "ko": 0.2157,
+     "sub": 0.0784,
+     "dec": 0.1078
+    }
+   }
+  },
+  {
+   "event": "UFC Vegas 123",
+   "around": "2026-11-01",
+   "a": "Jeongyeong Lee",
+   "b": "Julian Erosa",
+   "books": 3,
+   "winA": 0.5676,
+   "distance": 0.2339,
+   "methods": {
+    "a": {
+     "ko": 0.3846,
+     "sub": 0.0828,
+     "dec": 0.1177
+    },
+    "b": {
+     "ko": 0.1069,
+     "sub": 0.2045,
+     "dec": 0.1035
+    }
+   }
+  },
+  {
+   "event": "UFC Vegas 123",
+   "around": "2026-11-01",
+   "a": "Mickey Gall",
+   "b": "Zach Reese",
+   "books": 4,
+   "winA": 0.2335,
+   "distance": 0.2123,
+   "methods": {
+    "a": {
+     "ko": 0.0379,
+     "sub": 0.1451,
+     "dec": 0.0792
+    },
+    "b": {
+     "ko": 0.4656,
+     "sub": 0.1598,
+     "dec": 0.1125
+    }
+   }
+  },
+  {
+   "event": "UFC Vegas 123",
+   "around": "2026-11-01",
+   "a": "Joseph Kropschot",
+   "b": "Nick Klein",
+   "books": 4,
+   "winA": 0.7385,
+   "distance": 0.2732,
+   "methods": {
+    "a": {
+     "ko": 0.1871,
+     "sub": 0.3743,
+     "dec": 0.1531
+    },
+    "b": {
+     "ko": 0.0766,
+     "sub": 0.1203,
+     "dec": 0.0886
+    }
+   }
+  },
+  {
+   "event": "UFC Vegas 123",
+   "around": "2026-11-01",
+   "a": "Piera Rodriguez",
+   "b": "Talita Alencar",
+   "books": 4,
+   "winA": 0.7133,
+   "distance": 0.6824,
+   "methods": {
+    "a": {
+     "ko": 0.182,
+     "sub": 0.039,
+     "dec": 0.4629
+    },
+    "b": {
+     "ko": 0.0356,
+     "sub": 0.1024,
+     "dec": 0.1781
+    }
+   }
+  },
+  {
+   "event": "UFC Vegas 123",
+   "around": "2026-11-01",
+   "a": "Lucia Szabova",
+   "b": "Tainara Lisboa",
+   "books": 4,
+   "winA": 0.8451,
+   "distance": 0.3885,
+   "methods": {
+    "a": {
+     "ko": 0.2092,
+     "sub": 0.3043,
+     "dec": 0.2937
+    },
+    "b": {
+     "ko": 0.0644,
+     "sub": 0.0523,
+     "dec": 0.0761
+    }
+   }
+  },
+  {
+   "event": "UFC Vegas 124",
+   "around": "2026-11-07",
+   "a": "Nina Milosevic",
+   "b": "Priscila Cachoeira",
+   "books": 4,
+   "winA": 0.7947,
+   "distance": 0.2337,
+   "methods": {
+    "a": {
+     "ko": 0.3037,
+     "sub": 0.3151,
+     "dec": 0.1452
+    },
+    "b": {
+     "ko": 0.1237,
+     "sub": 0.0363,
+     "dec": 0.0759
+    }
+   }
+  },
+  {
+   "event": "UFC Vegas 124",
+   "around": "2026-11-07",
+   "a": "Keiichiro Nakamura",
+   "b": "Ollie Schmid",
+   "books": 4,
+   "winA": 0.7545,
+   "distance": 0.2796,
+   "methods": {
+    "a": {
+     "ko": 0.5282,
+     "sub": 0.0688,
+     "dec": 0.1398
+    },
+    "b": {
+     "ko": 0.1084,
+     "sub": 0.035,
+     "dec": 0.1199
+    }
+   }
+  },
+  {
+   "event": "UFC Vegas 124",
+   "around": "2026-11-07",
+   "a": "Gabriella Fernandes",
+   "b": "Karine Silva",
+   "books": 4,
+   "winA": 0.3415,
+   "distance": 0.5622,
+   "methods": {
+    "a": {
+     "ko": 0.0703,
+     "sub": 0.0649,
+     "dec": 0.2109
+    },
+    "b": {
+     "ko": 0.0888,
+     "sub": 0.2343,
+     "dec": 0.3308
+    }
+   }
+  },
+  {
+   "event": "UFC Vegas 124",
+   "around": "2026-11-07",
+   "a": "Jose Delano",
+   "b": "Murtazali Magomedov",
+   "books": 4,
+   "winA": 0.5174,
+   "distance": 0.4237,
+   "methods": {
+    "a": {
+     "ko": 0.1642,
+     "sub": 0.1067,
+     "dec": 0.2372
+    },
+    "b": {
+     "ko": 0.1314,
+     "sub": 0.1897,
+     "dec": 0.1708
+    }
+   }
+  },
+  {
+   "event": "UFC Vegas 124",
+   "around": "2026-11-07",
+   "a": "Austin Bashi",
+   "b": "Carlos Calderon",
+   "books": 4,
+   "winA": 0.8287,
+   "distance": 0.3119,
+   "methods": {
+    "a": {
+     "ko": 0.152,
+     "sub": 0.4509,
+     "dec": 0.2091
+    },
+    "b": {
+     "ko": 0.0523,
+     "sub": 0.0597,
+     "dec": 0.076
+    }
+   }
+  },
+  {
+   "event": "UFC Vegas 124",
+   "around": "2026-11-07",
+   "a": "Andre Petroski",
+   "b": "Mantas Kondratavicius",
+   "books": 4,
+   "winA": 0.269,
+   "distance": 0.234,
+   "methods": {
+    "a": {
+     "ko": 0.0807,
+     "sub": 0.1059,
+     "dec": 0.1059
+    },
+    "b": {
+     "ko": 0.5447,
+     "sub": 0.0498,
+     "dec": 0.113
+    }
+   }
+  },
+  {
+   "event": "UFC Vegas 124",
+   "around": "2026-11-07",
+   "a": "Seokhyeon Ko",
+   "b": "Wellington Turman",
+   "books": 4,
+   "winA": 0.8316,
+   "distance": 0.4899,
+   "methods": {
+    "a": {
+     "ko": 0.34,
+     "sub": 0.1133,
+     "dec": 0.3695
+    },
+    "b": {
+     "ko": 0.0405,
+     "sub": 0.0472,
+     "dec": 0.0895
+    }
+   }
+  },
+  {
+   "event": "UFC Vegas 124",
+   "around": "2026-11-07",
+   "a": "Jonny Parsons",
+   "b": "Jose Souza",
+   "books": 3,
+   "winA": 0.3639,
+   "distance": 0.3866,
+   "methods": {
+    "a": {
+     "ko": 0.1758,
+     "sub": 0.041,
+     "dec": 0.153
+    },
+    "b": {
+     "ko": 0.3376,
+     "sub": 0.0836,
+     "dec": 0.209
+    }
+   }
+  },
+  {
+   "event": "UFC Vegas 124",
+   "around": "2026-11-07",
+   "a": "Jonny Parsons",
+   "b": "Jose Henrique",
+   "books": 1,
+   "winA": 0.3444,
+   "distance": 0.3916,
+   "methods": {
+    "a": {
+     "ko": 0.1625,
+     "sub": 0.0353,
+     "dec": 0.1478
+    },
+    "b": {
+     "ko": 0.3251,
+     "sub": 0.0903,
+     "dec": 0.239
+    }
+   }
+  },
+  {
+   "event": "UFC Vegas 124",
+   "around": "2026-11-08",
+   "a": "Johnny Walker",
+   "b": "Waldo Cortes-Acosta",
+   "books": 4,
+   "winA": 0.3456,
+   "distance": 0.2449,
+   "methods": {
+    "a": {
+     "ko": 0.2006,
+     "sub": 0.0719,
+     "dec": 0.0784
+    },
+    "b": {
+     "ko": 0.4575,
+     "sub": 0.0479,
+     "dec": 0.1437
+    }
+   }
+  },
+  {
+   "event": "UFC Vegas 124",
+   "around": "2026-11-08",
+   "a": "Tatiana Suarez",
+   "b": "Virna Jandiroba",
+   "books": 4,
+   "winA": 0.6417,
+   "distance": 0.7001,
+   "methods": {
+    "a": {
+     "ko": 0.0657,
+     "sub": 0.1068,
+     "dec": 0.4661
+    },
+    "b": {
+     "ko": 0.0329,
+     "sub": 0.1005,
+     "dec": 0.2279
+    }
+   }
+  },
+  {
+   "event": "UFC Vegas 124",
+   "around": "2026-11-08",
+   "a": "Davey Grant",
+   "b": "Elijah Smith",
+   "books": 4,
+   "winA": 0.2596,
+   "distance": 0.4106,
+   "methods": {
+    "a": {
+     "ko": 0.1067,
+     "sub": 0.0569,
+     "dec": 0.1139
+    },
+    "b": {
+     "ko": 0.2945,
+     "sub": 0.1611,
+     "dec": 0.2669
+    }
+   }
+  },
+  {
+   "event": "UFC Vegas 124",
+   "around": "2026-11-08",
+   "a": "Billy Elekana",
+   "b": "Lucas Fernando",
+   "books": 4,
+   "winA": 0.2648,
+   "distance": 0.4064,
+   "methods": {
+    "a": {
+     "ko": 0.0744,
+     "sub": 0.095,
+     "dec": 0.1141
+    },
+    "b": {
+     "ko": 0.3354,
+     "sub": 0.1006,
+     "dec": 0.2805
+    }
+   }
+  },
+  {
+   "event": "UFC Vegas 124",
+   "around": "2026-11-08",
+   "a": "Marcos Degli",
+   "b": "Mitch Raposo",
+   "books": 4,
+   "winA": 0.6755,
+   "distance": 0.4899,
+   "methods": {
+    "a": {
+     "ko": 0.2117,
+     "sub": 0.1512,
+     "dec": 0.3024
+    },
+    "b": {
+     "ko": 0.1129,
+     "sub": 0.0651,
+     "dec": 0.1568
+    }
+   }
+  },
+  {
+   "event": "UFC Vegas 124",
+   "around": "2026-11-08",
+   "a": "Gabriel Lorenco",
+   "b": "Thomas Petersen",
+   "books": 4,
+   "winA": 0.4128,
+   "distance": 0.3545,
+   "methods": {
+    "a": {
+     "ko": 0.2541,
+     "sub": 0.0411,
+     "dec": 0.1234
+    },
+    "b": {
+     "ko": 0.2335,
+     "sub": 0.108,
+     "dec": 0.24
+    }
+   }
+  },
+  {
+   "event": "UFC 334",
+   "around": "2026-11-14",
+   "a": "Charles Radtke",
+   "b": "Stephen Thompson",
+   "books": 4,
+   "winA": 0.4601,
+   "distance": 0.5688,
+   "methods": {
+    "a": {
+     "ko": 0.157,
+     "sub": 0.108,
+     "dec": 0.1963
+    },
+    "b": {
+     "ko": 0.16,
+     "sub": 0.0332,
+     "dec": 0.3455
+    }
+   }
+  },
+  {
+   "event": "UFC 334",
+   "around": "2026-11-14",
+   "a": "Chris Duncan",
+   "b": "Drew Dober",
+   "books": 4,
+   "winA": 0.6288,
+   "distance": 0.2475,
+   "methods": {
+    "a": {
+     "ko": 0.2162,
+     "sub": 0.2275,
+     "dec": 0.1663
+    },
+    "b": {
+     "ko": 0.2702,
+     "sub": 0.0412,
+     "dec": 0.0786
+    }
+   }
+  },
+  {
+   "event": "UFC 334",
+   "around": "2026-11-14",
+   "a": "Jim Miller",
+   "b": "Terrance McKinney",
+   "books": 4,
+   "winA": 0.3431,
+   "distance": 0.0942,
+   "methods": {
+    "a": {
+     "ko": 0.1097,
+     "sub": 0.2041,
+     "dec": 0.0516
+    },
+    "b": {
+     "ko": 0.3936,
+     "sub": 0.2027,
+     "dec": 0.0382
+    }
+   }
+  },
+  {
+   "event": "UFC 334",
+   "around": "2026-11-14",
+   "a": "Cesar Almeida",
+   "b": "Donte Johnson",
+   "books": 4,
+   "winA": 0.3501,
+   "distance": 0.3103,
+   "methods": {
+    "a": {
+     "ko": 0.2249,
+     "sub": 0.0377,
+     "dec": 0.0962
+    },
+    "b": {
+     "ko": 0.3765,
+     "sub": 0.0722,
+     "dec": 0.1925
+    }
+   }
+  },
+  {
+   "event": "UFC 334",
+   "around": "2026-11-14",
+   "a": "Jared Gordon",
+   "b": "Melquizael Costa",
+   "books": 4,
+   "winA": 0.2254,
+   "distance": 0.3818,
+   "methods": {
+    "a": {
+     "ko": 0.0816,
+     "sub": 0.0408,
+     "dec": 0.1224
+    },
+    "b": {
+     "ko": 0.3426,
+     "sub": 0.1713,
+     "dec": 0.2413
+    }
+   }
+  },
+  {
+   "event": "UFC 334",
+   "around": "2026-11-14",
+   "a": "Bia Mesquita",
+   "b": "Macy Chiasson",
+   "books": 4,
+   "winA": 0.6918,
+   "distance": 0.322,
+   "methods": {
+    "a": {
+     "ko": 0.0802,
+     "sub": 0.4591,
+     "dec": 0.1451
+    },
+    "b": {
+     "ko": 0.1202,
+     "sub": 0.0366,
+     "dec": 0.1588
+    }
+   }
+  },
+  {
+   "event": "UFC 334",
+   "around": "2026-11-14",
+   "a": "Alatengheili",
+   "b": "Juan Diaz",
+   "books": 4,
+   "winA": 0.2055,
+   "distance": 0.6119,
+   "methods": {
+    "a": {
+     "ko": 0.0653,
+     "sub": 0.0271,
+     "dec": 0.1425
+    },
+    "b": {
+     "ko": 0.1846,
+     "sub": 0.1358,
+     "dec": 0.4447
+    }
+   }
+  },
+  {
+   "event": "UFC 334",
+   "around": "2026-11-14",
+   "a": "Evan Elder",
+   "b": "Samuel Sanches",
+   "books": 4,
+   "winA": 0.4589,
+   "distance": 0.4401,
+   "methods": {
+    "a": {
+     "ko": 0.1321,
+     "sub": 0.101,
+     "dec": 0.2488
+    },
+    "b": {
+     "ko": 0.3012,
+     "sub": 0.0452,
+     "dec": 0.1717
+    }
+   }
+  },
+  {
+   "event": "UFC 334",
+   "around": "2026-11-15",
+   "a": "Ciryl Gane",
+   "b": "Josh Hokit",
+   "books": 4,
+   "winA": 0.6502,
+   "distance": 0.3103,
+   "methods": {
+    "a": {
+     "ko": 0.3834,
+     "sub": 0.0777,
+     "dec": 0.1745
+    },
+    "b": {
+     "ko": 0.1554,
+     "sub": 0.095,
+     "dec": 0.114
+    }
+   }
+  },
+  {
+   "event": "UFC 334",
+   "around": "2026-11-15",
+   "a": "Amanda Nunes",
+   "b": "Kayla Harrison",
+   "books": 4,
+   "winA": 0.4117,
+   "distance": 0.3578,
+   "methods": {
+    "a": {
+     "ko": 0.2196,
+     "sub": 0.0451,
+     "dec": 0.1404
+    },
+    "b": {
+     "ko": 0.1007,
+     "sub": 0.2854,
+     "dec": 0.2088
+    }
+   }
+  },
+  {
+   "event": "UFC 334",
+   "around": "2026-11-15",
+   "a": "Caio Borralho",
+   "b": "Yousri Belgaroui",
+   "books": 4,
+   "winA": 0.5867,
+   "distance": 0.6182,
+   "methods": {
+    "a": {
+     "ko": 0.0924,
+     "sub": 0.1279,
+     "dec": 0.3615
+    },
+    "b": {
+     "ko": 0.1697,
+     "sub": 0.0268,
+     "dec": 0.2217
+    }
+   }
+  },
+  {
+   "event": "UFC 334",
+   "around": "2026-11-15",
+   "a": "Kevin Holland",
+   "b": "Uros Medic",
+   "books": 4,
+   "winA": 0.4079,
+   "distance": 0.1812,
+   "methods": {
+    "a": {
+     "ko": 0.1841,
+     "sub": 0.1411,
+     "dec": 0.0847
+    },
+    "b": {
+     "ko": 0.4234,
+     "sub": 0.0608,
+     "dec": 0.1059
+    }
+   }
+  },
+  {
+   "event": "UFC 334",
+   "around": "2026-11-15",
+   "a": "Bilal Hasan",
+   "b": "Luis Gurule",
+   "books": 4,
+   "winA": 0.8681,
+   "distance": 0.1698,
+   "methods": {
+    "a": {
+     "ko": 0.6491,
+     "sub": 0.0855,
+     "dec": 0.114
+    },
+    "b": {
+     "ko": 0.0777,
+     "sub": 0.0329,
+     "dec": 0.0407
+    }
+   }
+  },
+  {
+   "event": "UFC Doha",
+   "around": "2026-11-21",
+   "a": "Jiri Prochazka",
+   "b": "Navajo Stirling",
+   "books": 4,
+   "winA": 0.3498,
+   "distance": 0.1642,
+   "methods": {
+    "a": {
+     "ko": 0.2574,
+     "sub": 0.0411,
+     "dec": 0.0616
+    },
+    "b": {
+     "ko": 0.4954,
+     "sub": 0.0431,
+     "dec": 0.1014
+    }
+   }
+  },
+  {
+   "event": "UFC Doha",
+   "around": "2026-11-21",
+   "a": "Aljamain Sterling",
+   "b": "Kevin Vallejos",
+   "books": 4,
+   "winA": 0.4653,
+   "distance": 0.5599,
+   "methods": {
+    "a": {
+     "ko": 0.0454,
+     "sub": 0.1079,
+     "dec": 0.3198
+    },
+    "b": {
+     "ko": 0.2698,
+     "sub": 0.0411,
+     "dec": 0.2159
+    }
+   }
+  },
+  {
+   "event": "UFC Doha",
+   "around": "2026-11-21",
+   "a": "Brian Ortega",
+   "b": "Dan Hooker",
+   "books": 4,
+   "winA": 0.3592,
+   "distance": 0.4899,
+   "methods": {
+    "a": {
+     "ko": 0.0648,
+     "sub": 0.1452,
+     "dec": 0.162
+    },
+    "b": {
+     "ko": 0.2762,
+     "sub": 0.0562,
+     "dec": 0.2956
+    }
+   }
+  },
+  {
+   "event": "UFC Doha",
+   "around": "2026-11-21",
+   "a": "Asu Almabayev",
+   "b": "Kyoji Horiguchi",
+   "books": 4,
+   "winA": 0.3623,
+   "distance": 0.6654,
+   "methods": {
+    "a": {
+     "ko": 0.0653,
+     "sub": 0.0809,
+     "dec": 0.236
+    },
+    "b": {
+     "ko": 0.1544,
+     "sub": 0.0772,
+     "dec": 0.3861
+    }
+   }
+  },
+  {
+   "event": "UFC Doha",
+   "around": "2026-11-21",
+   "a": "Ikram Aliskerov",
+   "b": "Jared Cannonier",
+   "books": 4,
+   "winA": 0.7187,
+   "distance": 0.4425,
+   "methods": {
+    "a": {
+     "ko": 0.2858,
+     "sub": 0.1054,
+     "dec": 0.3205
+    },
+    "b": {
+     "ko": 0.1505,
+     "sub": 0.0324,
+     "dec": 0.1054
+    }
+   }
+  },
+  {
+   "event": "UFC Doha",
+   "around": "2026-11-21",
+   "a": "Aleksandre Topuria",
+   "b": "Santiago Luna",
+   "books": 4,
+   "winA": 0.7126,
+   "distance": 0.5331,
+   "methods": {
+    "a": {
+     "ko": 0.1816,
+     "sub": 0.1392,
+     "dec": 0.3746
+    },
+    "b": {
+     "ko": 0.0759,
+     "sub": 0.0796,
+     "dec": 0.1492
+    }
+   }
+  },
+  {
+   "event": "UFC Doha",
+   "around": "2026-11-21",
+   "a": "Shamil Gaziev",
+   "b": "Tallison Teixeira",
+   "books": 4,
+   "winA": 0.6374,
+   "distance": 0.1869,
+   "methods": {
+    "a": {
+     "ko": 0.4974,
+     "sub": 0.0478,
+     "dec": 0.086
+    },
+    "b": {
+     "ko": 0.2531,
+     "sub": 0.0374,
+     "dec": 0.0782
+    }
+   }
+  },
+  {
+   "event": "UFC Doha",
+   "around": "2026-11-21",
+   "a": "Alessandro Costa",
+   "b": "Amir Albazi",
+   "books": 4,
+   "winA": 0.5045,
+   "distance": 0.5575,
+   "methods": {
+    "a": {
+     "ko": 0.2133,
+     "sub": 0.0609,
+     "dec": 0.2245
+    },
+    "b": {
+     "ko": 0.0898,
+     "sub": 0.1067,
+     "dec": 0.3047
+    }
+   }
+  },
+  {
+   "event": "UFC Doha",
+   "around": "2026-11-21",
+   "a": "Jake Matthews",
+   "b": "Tahir Abdullayev",
+   "books": 4,
+   "winA": 0.6899,
+   "distance": 0.5192,
+   "methods": {
+    "a": {
+     "ko": 0.1551,
+     "sub": 0.164,
+     "dec": 0.3482
+    },
+    "b": {
+     "ko": 0.1004,
+     "sub": 0.0853,
+     "dec": 0.1471
+    }
+   }
+  },
+  {
+   "event": "UFC Doha",
+   "around": "2026-11-21",
+   "a": "Dom Mar Fan",
+   "b": "Nikolas Motta",
+   "books": 4,
+   "winA": 0.607,
+   "distance": 0.4059,
+   "methods": {
+    "a": {
+     "ko": 0.1715,
+     "sub": 0.1681,
+     "dec": 0.2522
+    },
+    "b": {
+     "ko": 0.2381,
+     "sub": 0.033,
+     "dec": 0.1372
+    }
+   }
+  },
+  {
+   "event": "UFC Doha",
+   "around": "2026-11-21",
+   "a": "Alik Lorenz",
+   "b": "Diyar Nurgozhay",
+   "books": 4,
+   "winA": 0.3054,
+   "distance": 0.1698,
+   "methods": {
+    "a": {
+     "ko": 0.2225,
+     "sub": 0.0372,
+     "dec": 0.0571
+    },
+    "b": {
+     "ko": 0.4967,
+     "sub": 0.0857,
+     "dec": 0.1008
+    }
+   }
+  },
+  {
+   "event": "UFC Doha",
+   "around": "2026-11-21",
+   "a": "John Mitchell",
+   "b": "Shoaib Yousaf",
+   "books": 4,
+   "winA": 0.5672,
+   "distance": 0.5306,
+   "methods": {
+    "a": {
+     "ko": 0.1894,
+     "sub": 0.0562,
+     "dec": 0.3134
+    },
+    "b": {
+     "ko": 0.1988,
+     "sub": 0.0531,
+     "dec": 0.1891
+    }
+   }
+  },
+  {
+   "event": "UFC Saudi Arabia",
+   "around": "2026-12-05",
+   "a": "Israel Adesanya",
+   "b": "Roman Kopylov",
+   "books": 4,
+   "winA": 0.5978,
+   "distance": 0.4154,
+   "methods": {
+    "a": {
+     "ko": 0.2668,
+     "sub": 0.028,
+     "dec": 0.3056
+    },
+    "b": {
+     "ko": 0.2546,
+     "sub": 0.04,
+     "dec": 0.105
+    }
+   }
+  },
+  {
+   "event": "UFC Saudi Arabia",
+   "around": "2026-12-05",
+   "a": "Ian Machado Garry",
+   "b": "Yaroslav Amosov",
+   "books": 4,
+   "winA": 0.5772,
+   "distance": 0.5917,
+   "methods": {
+    "a": {
+     "ko": 0.177,
+     "sub": 0.0409,
+     "dec": 0.35
+    },
+    "b": {
+     "ko": 0.0645,
+     "sub": 0.1497,
+     "dec": 0.2178
+    }
+   }
+  },
+  {
+   "event": "UFC Saudi Arabia",
+   "around": "2026-12-05",
+   "a": "Gabriel Santos",
+   "b": "Luke Riley",
+   "books": 4,
+   "winA": 0.4634,
+   "distance": 0.4401,
+   "methods": {
+    "a": {
+     "ko": 0.1311,
+     "sub": 0.1363,
+     "dec": 0.2078
+    },
+    "b": {
+     "ko": 0.2748,
+     "sub": 0.037,
+     "dec": 0.213
+    }
+   }
+  },
+  {
+   "event": "UFC Saudi Arabia",
+   "around": "2026-12-05",
+   "a": "Islam Dulatov",
+   "b": "Levan Chokheli",
+   "books": 4,
+   "winA": 0.5934,
+   "distance": 0.2337,
+   "methods": {
+    "a": {
+     "ko": 0.3987,
+     "sub": 0.0704,
+     "dec": 0.1208
+    },
+    "b": {
+     "ko": 0.2642,
+     "sub": 0.0403,
+     "dec": 0.1057
+    }
+   }
+  },
+  {
+   "event": "UFC Saudi Arabia",
+   "around": "2026-12-05",
+   "a": "Akbar Abdullaev",
+   "b": "Mairon Santos",
+   "books": 4,
+   "winA": 0.7133,
+   "distance": 0.4028,
+   "methods": {
+    "a": {
+     "ko": 0.3956,
+     "sub": 0.0559,
+     "dec": 0.2397
+    },
+    "b": {
+     "ko": 0.129,
+     "sub": 0.0399,
+     "dec": 0.1398
+    }
+   }
+  },
+  {
+   "event": "UFC Saudi Arabia",
+   "around": "2026-12-05",
+   "a": "Ion Cutelaba",
+   "b": "Magomed Tuchalov",
+   "books": 4,
+   "winA": 0.3728,
+   "distance": 0.3545,
+   "methods": {
+    "a": {
+     "ko": 0.1434,
+     "sub": 0.0662,
+     "dec": 0.1811
+    },
+    "b": {
+     "ko": 0.2458,
+     "sub": 0.2098,
+     "dec": 0.1536
+    }
+   }
+  },
+  {
+   "event": "UFC Saudi Arabia",
+   "around": "2026-12-05",
+   "a": "Ivan Gnizditskiy",
+   "b": "Uran Satybaldiev",
+   "books": 4,
+   "winA": 0.421,
+   "distance": 0.2992,
+   "methods": {
+    "a": {
+     "ko": 0.226,
+     "sub": 0.0652,
+     "dec": 0.1389
+    },
+    "b": {
+     "ko": 0.2354,
+     "sub": 0.1803,
+     "dec": 0.1541
+    }
+   }
+  },
+  {
+   "event": "UFC Saudi Arabia",
+   "around": "2026-12-05",
+   "a": "Abdul Hussein",
+   "b": "Hecher Sosa",
+   "books": 4,
+   "winA": 0.6532,
+   "distance": 0.5331,
+   "methods": {
+    "a": {
+     "ko": 0.1312,
+     "sub": 0.203,
+     "dec": 0.3045
+    },
+    "b": {
+     "ko": 0.1218,
+     "sub": 0.0501,
+     "dec": 0.1894
+    }
+   }
+  },
+  {
+   "event": "UFC Saudi Arabia",
+   "around": "2026-12-05",
+   "a": "Elves Brener",
+   "b": "Mateusz Rebecki",
+   "books": 4,
+   "winA": 0.4435,
+   "distance": 0.4808,
+   "methods": {
+    "a": {
+     "ko": 0.153,
+     "sub": 0.1122,
+     "dec": 0.1981
+    },
+    "b": {
+     "ko": 0.1451,
+     "sub": 0.1403,
+     "dec": 0.2513
+    }
+   }
+  },
+  {
+   "event": "UFC Saudi Arabia",
+   "around": "2026-12-05",
+   "a": "Matthieu Duclos",
+   "b": "Modestino Rodrigues",
+   "books": 4,
+   "winA": 0.5149,
+   "distance": 0.2163,
+   "methods": {
+    "a": {
+     "ko": 0.3503,
+     "sub": 0.0472,
+     "dec": 0.1271
+    },
+    "b": {
+     "ko": 0.3197,
+     "sub": 0.0498,
+     "dec": 0.1059
+    }
+   }
+  },
+  {
+   "event": "UFC Saudi Arabia",
+   "around": "2026-12-05",
+   "a": "Bruno Silva",
+   "b": "Jafel Filho",
+   "books": 4,
+   "winA": 0.4387,
+   "distance": 0.4425,
+   "methods": {
+    "a": {
+     "ko": 0.1423,
+     "sub": 0.1068,
+     "dec": 0.1898
+    },
+    "b": {
+     "ko": 0.0899,
+     "sub": 0.234,
+     "dec": 0.2372
+    }
+   }
+  },
+  {
+   "event": "UFC Saudi Arabia",
+   "around": "2026-12-05",
+   "a": "Mahammadali Osmanli",
+   "b": "Pavel Andrusca",
+   "books": 4,
+   "winA": 0.4448,
+   "distance": 0.5146,
+   "methods": {
+    "a": {
+     "ko": 0.1089,
+     "sub": 0.1522,
+     "dec": 0.2065
+    },
+    "b": {
+     "ko": 0.2117,
+     "sub": 0.0418,
+     "dec": 0.2788
+    }
+   }
+  },
+  {
+   "event": "UFC Saudi Arabia",
+   "around": "2026-12-05",
+   "a": "Junyong Park",
+   "b": "Marco Tulio",
+   "books": 4,
+   "winA": 0.3682,
+   "distance": 0.4812,
+   "methods": {
+    "a": {
+     "ko": 0.0777,
+     "sub": 0.1069,
+     "dec": 0.1989
+    },
+    "b": {
+     "ko": 0.3167,
+     "sub": 0.0407,
+     "dec": 0.2591
+    }
+   }
+  },
+  {
+   "event": "UFC Saudi Arabia",
+   "around": "2026-12-05",
+   "a": "Anvarbek Daniyalbekov",
+   "b": "Robert Bryczek",
+   "books": 4,
+   "winA": 0.7137,
+   "distance": 0.3545,
+   "methods": {
+    "a": {
+     "ko": 0.3943,
+     "sub": 0.0603,
+     "dec": 0.2482
+    },
+    "b": {
+     "ko": 0.1655,
+     "sub": 0.0325,
+     "dec": 0.0993
+    }
+   }
+  },
+  {
+   "event": "UFC 335",
+   "around": "2026-12-12",
+   "a": "Jared Gordon",
+   "b": "King Green",
+   "books": 4,
+   "winA": 0.3403,
+   "distance": 0.4143,
+   "methods": {
+    "a": {
+     "ko": 0.1522,
+     "sub": 0.0399,
+     "dec": 0.1522
+    },
+    "b": {
+     "ko": 0.2937,
+     "sub": 0.1196,
+     "dec": 0.2426
+    }
+   }
+  },
+  {
+   "event": "UFC 335",
+   "around": "2026-12-12",
+   "a": "Chris Ewert",
+   "b": "Damian Pinas",
+   "books": 4,
+   "winA": 0.1274,
+   "distance": 0.1219,
+   "methods": {
+    "a": {
+     "ko": 0.0752,
+     "sub": 0.0345,
+     "dec": 0.0378
+    },
+    "b": {
+     "ko": 0.6815,
+     "sub": 0.0959,
+     "dec": 0.0751
+    }
+   }
+  },
+  {
+   "event": "UFC 335",
+   "around": "2026-12-12",
+   "a": "Chase Hooper",
+   "b": "Chris Padilla",
+   "books": 4,
+   "winA": 0.3909,
+   "distance": 0.3528,
+   "methods": {
+    "a": {
+     "ko": 0.0647,
+     "sub": 0.2001,
+     "dec": 0.1293
+    },
+    "b": {
+     "ko": 0.3196,
+     "sub": 0.0885,
+     "dec": 0.1978
+    }
+   }
+  },
+  {
+   "event": "UFC 335",
+   "around": "2026-12-12",
+   "a": "Chris Gutierrez",
+   "b": "Cody Haddon",
+   "books": 4,
+   "winA": 0.2477,
+   "distance": 0.5599,
+   "methods": {
+    "a": {
+     "ko": 0.0949,
+     "sub": 0.0329,
+     "dec": 0.1335
+    },
+    "b": {
+     "ko": 0.219,
+     "sub": 0.1314,
+     "dec": 0.3883
+    }
+   }
+  },
+  {
+   "event": "UFC 335",
+   "around": "2026-12-12",
+   "a": "Junior Tafa",
+   "b": "Quentin Pasley",
+   "books": 4,
+   "winA": 0.2492,
+   "distance": 0.1327,
+   "methods": {
+    "a": {
+     "ko": 0.1914,
+     "sub": 0.0253,
+     "dec": 0.0331
+    },
+    "b": {
+     "ko": 0.4006,
+     "sub": 0.2778,
+     "dec": 0.0718
+    }
+   }
+  },
+  {
+   "event": "UFC 335",
+   "around": "2026-12-12",
+   "a": "Jacqueline Cavalcanti",
+   "b": "Michelle Montague",
+   "books": 4,
+   "winA": 0.4095,
+   "distance": 0.6182,
+   "methods": {
+    "a": {
+     "ko": 0.079,
+     "sub": 0.0334,
+     "dec": 0.2998
+    },
+    "b": {
+     "ko": 0.0483,
+     "sub": 0.2288,
+     "dec": 0.3105
+    }
+   }
+  },
+  {
+   "event": "UFC 335",
+   "around": "2026-12-12",
+   "a": "John Yannis",
+   "b": "Malcolm Wellmaker",
+   "books": 4,
+   "winA": 0.4095,
+   "distance": 0.4159,
+   "methods": {
+    "a": {
+     "ko": 0.1914,
+     "sub": 0.0478,
+     "dec": 0.1758
+    },
+    "b": {
+     "ko": 0.319,
+     "sub": 0.0507,
+     "dec": 0.2153
+    }
+   }
+  },
+  {
+   "event": "UFC 335",
+   "around": "2026-12-12",
+   "a": "Angela Hill",
+   "b": "Shanelle Dyer",
+   "books": 4,
+   "winA": 0.2829,
+   "distance": 0.6897,
+   "methods": {
+    "a": {
+     "ko": 0.0506,
+     "sub": 0.0374,
+     "dec": 0.21
+    },
+    "b": {
+     "ko": 0.21,
+     "sub": 0.041,
+     "dec": 0.451
+    }
+   }
+  },
+  {
+   "event": "UFC 335",
+   "around": "2026-12-12",
+   "a": "Nilson Rojas",
+   "b": "Roque Conceicao",
+   "books": 4,
+   "winA": 0.3404,
+   "distance": 0.3731,
+   "methods": {
+    "a": {
+     "ko": 0.1886,
+     "sub": 0.0404,
+     "dec": 0.1306
+    },
+    "b": {
+     "ko": 0.2294,
+     "sub": 0.1845,
+     "dec": 0.2264
+    }
+   }
+  },
+  {
+   "event": "UFC 335",
+   "around": "2026-12-13",
+   "a": "Charles Oliveira",
+   "b": "Diego Lopes",
+   "books": 4,
+   "winA": 0.5808,
+   "distance": 0.2933,
+   "methods": {
+    "a": {
+     "ko": 0.1882,
+     "sub": 0.2065,
+     "dec": 0.1694
+    },
+    "b": {
+     "ko": 0.2171,
+     "sub": 0.1129,
+     "dec": 0.1059
+    }
+   }
+  },
+  {
+   "event": "UFC 335",
+   "around": "2026-12-13",
+   "a": "Alex Pereira",
+   "b": "Sergei Pavlovich",
+   "books": 4,
+   "winA": 0.3953,
+   "distance": 0.1747,
+   "methods": {
+    "a": {
+     "ko": 0.2822,
+     "sub": 0.0326,
+     "dec": 0.0806
+    },
+    "b": {
+     "ko": 0.4434,
+     "sub": 0.0403,
+     "dec": 0.1209
+    }
+   }
+  },
+  {
+   "event": "UFC 335",
+   "around": "2026-12-13",
+   "a": "Brandon Moreno",
+   "b": "Charles Johnson",
+   "books": 4,
+   "winA": 0.6871,
+   "distance": 0.7142,
+   "methods": {
+    "a": {
+     "ko": 0.1059,
+     "sub": 0.0892,
+     "dec": 0.4706
+    },
+    "b": {
+     "ko": 0.0807,
+     "sub": 0.0471,
+     "dec": 0.2066
+    }
+   }
+  },
+  {
+   "event": "UFC 335",
+   "around": "2026-12-13",
+   "a": "Ethyn Ewing",
+   "b": "Kyler Phillips",
+   "books": 4,
+   "winA": 0.6993,
+   "distance": 0.6104,
+   "methods": {
+    "a": {
+     "ko": 0.2502,
+     "sub": 0.0405,
+     "dec": 0.3903
+    },
+    "b": {
+     "ko": 0.0851,
+     "sub": 0.0448,
+     "dec": 0.1891
+    }
+   }
+  }
+ ]
+}

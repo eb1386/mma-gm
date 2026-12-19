@@ -17,9 +17,12 @@
  * Output: src/core/predict/calibration.json, data/raw-ingest/predictor-report.json, and the ledger
  *         with today's ratings added.
  *
+ * When data/raw-ingest/closing-odds.json is there (tools/ingest/odds.mjs), it also scores the
+ * closing betting line on the same fights, which is the bar a forecast of a fight is held to.
+ *
  * Run with:  npx vite-node tools/backtest-predictor.ts [--seed] [--engine]
  *   --seed    also reads the two rosters that predate the ledger out of git history
- *   --engine  also scores the game engine's own simulated odds on the same fights (slow)
+ *   --engine  also fights each scored bout in the game engine (slow the first time; results are kept)
  */
 import { execFileSync } from 'node:child_process';
 import { existsSync, readFileSync, writeFileSync } from 'node:fs';
@@ -28,7 +31,9 @@ import { fileURLToPath } from 'node:url';
 import { divisionFromLabel } from '../src/core/config/divisions';
 import type { SnapshotFile } from '../src/core/data/snapshot';
 import { finishedLastTime, layoffDays, recentForm, walkHistory, type RealFight, type Standing } from '../src/core/predict/history';
-import { FACTOR_NAMES, factorGaps, type Calibration, type CornerFacts, type FactorName } from '../src/core/predict/model';
+import { methodGiven, methodInputs, predictBout, tallyOf, type MethodCalibration, type MethodTally } from '../src/core/predict/method';
+import { FACTOR_NAMES, combine, factorGaps, type Calibration, type CornerFacts, type FactorName } from '../src/core/predict/model';
+import { Rng } from '../src/core/rng';
 import { simulateMatchup } from '../src/core/sim/matchup';
 import { ovrRaw, type Fighter } from '../src/core/types/fighter';
 
@@ -142,7 +147,14 @@ if (rows.length < 30) {
 }
 
 const sigmoid = (z: number) => 1 / (1 + Math.exp(-z));
+const round4 = (v: number) => Math.round(v * 10000) / 10000;
 type Offset = (r: Row) => number;
+/** A score over the scored fights, with the chance given to the red corner in each. */
+interface Score {
+  accuracy: number;
+  logLoss: number;
+  each: number[];
+}
 const none: Offset = () => 0;
 /** Logistic regression with no intercept, by gradient descent. `offset` is a part of the curve held fixed. */
 function fit(data: Row[], names: string[], offset: Offset = none): number[] {
@@ -161,16 +173,18 @@ function fit(data: Row[], names: string[], offset: Offset = none): number[] {
   return w;
 }
 /** The ratings curve with `offset` held fixed, each fight predicted by a curve fitted on all the others. */
-function leaveOneOut(offset: Offset = none): { accuracy: number; logLoss: number } {
+function leaveOneOut(offset: Offset = none): Score {
   let right = 0;
   let loss = 0;
+  const each: number[] = [];
   rows.forEach((r, i) => {
     const [slope] = fit(rows.filter((_, j) => j !== i), ['ratings'], offset);
     const p = Math.min(Math.max(sigmoid(offset(r) + slope * r.x.ratings), 1e-6), 1 - 1e-6);
+    each.push(p);
     right += p > 0.5 === (r.y === 1) ? 1 : 0;
     loss -= r.y ? Math.log(p) : Math.log(1 - p);
   });
-  return { accuracy: right / rows.length, logLoss: loss / rows.length };
+  return { accuracy: right / rows.length, logLoss: loss / rows.length, each };
 }
 
 /**
@@ -233,7 +247,7 @@ for (const name of FACTOR_NAMES) {
  * is held out in turn, the factors are chosen again from the other fights alone, the curve is
  * fitted on those, and only then is the held out fight predicted. This is the number published.
  */
-function heldOutScore(): { accuracy: number; logLoss: number } {
+function heldOutScore(): Score {
   const lossOn = (data: Row[], slope: number, offset: Offset) =>
     data.reduce((sum, r) => {
       const p = Math.min(Math.max(sigmoid(offset(r) + slope * r.x.ratings), 1e-6), 1 - 1e-6);
@@ -255,6 +269,7 @@ function heldOutScore(): { accuracy: number; logLoss: number } {
   const candidates = factors.filter((f) => Math.abs(f.signal) >= 2);
   let right = 0;
   let loss = 0;
+  const each: number[] = [];
   rows.forEach((held, i) => {
     const rest = rows.filter((_, j) => j !== i);
     const plain = fitOn(rest, none);
@@ -268,10 +283,11 @@ function heldOutScore(): { accuracy: number; logLoss: number } {
     const off: Offset = (r) => chosen.reduce((z, f) => z + f.weight * r.x[f.name], 0);
     const slopeHere = fitOn(rest, off);
     const p = Math.min(Math.max(sigmoid(off(held) + slopeHere * held.x.ratings), 1e-6), 1 - 1e-6);
+    each.push(p);
     right += p > 0.5 === (held.y === 1) ? 1 : 0;
     loss -= held.y ? Math.log(p) : Math.log(1 - p);
   });
-  return { accuracy: right / rows.length, logLoss: loss / rows.length };
+  return { accuracy: right / rows.length, logLoss: loss / rows.length, each };
 }
 
 const admitted = factors.filter((f) => f.admitted);
@@ -287,37 +303,290 @@ const honest = useFactors ? heldOutScore() : base;
 console.log(`  with the choice of factors remade for every held out fight: picks ${pctText(honest.accuracy)}   log loss ${honest.logLoss.toFixed(4)}   (this is the published figure)`);
 console.log(`  picks ${pctText(final.accuracy)}   log loss ${final.logLoss.toFixed(4)}   ratings slope ${slope.toFixed(4)}${finalFactors.map((f) => `, ${f.name} ${f.weight.toFixed(4)}`).join('')}`);
 
-let engine: Calibration['engine'] = null;
+// ---------------------------------------------------------------- the game engine on the same fights
+interface Mix {
+  ko: number;
+  sub: number;
+  dec: number;
+}
+/** How one fight went in the engine: each fighter's wins by method, and the draws. */
+interface Sim {
+  fights: number;
+  a: Mix;
+  b: Mix;
+  draws: number;
+}
 const reportPath = join(INGEST, 'predictor-report.json');
-const previous = existsSync(reportPath) ? (JSON.parse(readFileSync(reportPath, 'utf8')) as { engine?: Calibration['engine'] }) : null;
+const previous = existsSync(reportPath)
+  ? (JSON.parse(readFileSync(reportPath, 'utf8')) as { predictions?: { date: string; red: string; blue: string; sim?: Sim }[] })
+  : null;
+const keyOf = (r: { date: string; red: string; blue: string }) => `${r.date}|${r.red}|${r.blue}`;
+// Simulating is slow and a finished fight's pre-fight roster never changes, so results are kept.
+const kept = new Map((previous?.predictions ?? []).filter((x) => x.sim).map((x) => [keyOf(x), x.sim!]));
+const sims: (Sim | null)[] = rows.map((r) => kept.get(keyOf({ date: r.fight.date, red: r.fight.red, blue: r.fight.blue })) ?? null);
 if (ENGINE) {
-  let right = 0;
-  let loss = 0;
-  let n = 0;
   const rosters = new Map<LedgerEntry, Map<string, Fighter>>();
-  for (const r of rows) {
+  rows.forEach((r, i) => {
+    if (sims[i]) return;
     const entry = [...ledger.entries].reverse().find((e) => dayAfter(e.date) < r.fight.date)!;
-    if (!entry.source) continue;
+    if (!entry.source) return;
     if (!rosters.has(entry)) rosters.set(entry, new Map((readGit(entry.source.ref, entry.source.file).fighters as Fighter[]).map((f) => [f.id, f])));
     const roster = rosters.get(entry)!;
     const a = roster.get(`ufc-${r.fight.red}`);
     const b = roster.get(`ufc-${r.fight.blue}`);
-    if (!a || !b) continue;
+    if (!a || !b) return;
     const title = /title/i.test(r.fight.label);
     const divisionId = divisionFromLabel(r.fight.label.replace(/\s*(Interim\s+)?(Title\s+)?Bout\s*$/i, '')) ?? a.divisionId;
-    const o = simulateMatchup(a, b, { divisionId, scheduledRounds: r.fight.order === 0 || title ? 5 : 3, isTitleFight: title, date: r.fight.date, seed: 12345, fights: 300 });
-    const p = Math.min(Math.max((o.a.wins + o.draws / 2) / o.fights, 0.005), 0.995);
+    const o = simulateMatchup(a, b, { divisionId, scheduledRounds: r.fight.order === 0 || title ? 5 : 3, isTitleFight: title, date: r.fight.date, seed: 12345, fights: 1000 });
+    sims[i] = { fights: o.fights, a: { ko: o.a.ko, sub: o.a.sub, dec: o.a.dec }, b: { ko: o.b.ko, sub: o.b.sub, dec: o.b.dec }, draws: o.draws };
+  });
+}
+let engine: Calibration['engine'] = null;
+{
+  let right = 0;
+  let loss = 0;
+  let n = 0;
+  rows.forEach((r, i) => {
+    const o = sims[i];
+    if (!o) return;
+    const wins = o.a.ko + o.a.sub + o.a.dec;
+    const p = Math.min(Math.max((wins + o.draws / 2) / o.fights, 0.005), 0.995);
     right += p > 0.5 === (r.y === 1) ? 1 : 0;
     loss -= r.y ? Math.log(p) : Math.log(1 - p);
     n++;
-  }
-  engine = { accuracy: right / n, logLoss: loss / n, fights: n };
-} else if (previous?.engine) {
-  engine = previous.engine;
+  });
+  if (n) engine = { accuracy: right / n, logLoss: loss / n, fights: n };
 }
 if (engine) console.log(`\n  the game engine's own odds    ${pctText(engine.accuracy)}   log loss ${engine.logLoss.toFixed(4)}   (${engine.fights} fights)`);
 
-const round4 = (v: number) => Math.round(v * 10000) / 10000;
+// ---------------------------------------------------------------- how a fight ends
+/**
+ * Fitted on real results, from each fighter's record going into the fight (src/core/predict/method.ts).
+ * No ratings are involved, so every fight in the history can teach it, and the honest test is the
+ * usual one: fit on the fights before the first roster in the ledger, score on the fights after.
+ */
+type Way = 'ko' | 'sub' | 'dec';
+interface MethodRow {
+  key: string;
+  date: string;
+  division: string | null;
+  rounds: number;
+  red: MethodTally;
+  blue: MethodTally;
+  redWon: boolean;
+  way: Way;
+}
+const methodRows: MethodRow[] = [];
+walkHistory(fights, (fight, red: Standing, blue: Standing) => {
+  if ((fight.winner !== 'red' && fight.winner !== 'blue') || (fight.method !== 'ko' && fight.method !== 'sub' && fight.method !== 'dec')) return;
+  const title = /title/i.test(fight.label);
+  methodRows.push({
+    key: keyOf(fight),
+    date: fight.date,
+    division: divisionFromLabel(fight.label.replace(/\s*(Interim\s+)?(Title\s+)?Bout\s*$/i, '')),
+    rounds: fight.order === 0 || title ? 5 : 3,
+    red: tallyOf(red),
+    blue: tallyOf(blue),
+    redWon: fight.winner === 'red',
+    way: fight.method,
+  });
+});
+const winnerOf = (r: MethodRow) => (r.redWon ? r.red : r.blue);
+const loserOf = (r: MethodRow) => (r.redWon ? r.blue : r.red);
+
+/** Logistic regression with an intercept, by gradient descent. Inputs here are all near unit scale. */
+function fitCurve(xs: number[][], ys: number[]): [number, number, number, number] {
+  const w = [0, 0, 0, 0];
+  for (let it = 0; it < 4000; it++) {
+    const g = [0, 0, 0, 0];
+    xs.forEach((x, i) => {
+      const e = sigmoid(w[0] + w[1] * x[0] + w[2] * x[1] + w[3] * x[2]) - ys[i];
+      g[0] += e;
+      g[1] += e * x[0];
+      g[2] += e * x[1];
+      g[3] += e * x[2];
+    });
+    for (let j = 0; j < 4; j++) w[j] -= (0.5 * g[j]) / xs.length;
+  }
+  return w as [number, number, number, number];
+}
+
+function fitMethod(data: MethodRow[], ownWeight: number): MethodCalibration {
+  const decision: MethodCalibration['decision'] = { all: data.filter((r) => r.way === 'dec').length / data.length, byClass: {} };
+  const finishes = data.filter((r) => r.way !== 'dec');
+  const knockout: MethodCalibration['knockout'] = { all: finishes.filter((r) => r.way === 'ko').length / finishes.length, byClass: {} };
+  for (const r of data) {
+    const cell = (decision.byClass[`${r.division ?? 'other'}|${r.rounds}`] ??= [0, 0]);
+    cell[0] += r.way === 'dec' ? 1 : 0;
+    cell[1]++;
+  }
+  for (const r of finishes) {
+    const cell = (knockout.byClass[r.division ?? 'other'] ??= [0, 0]);
+    cell[0] += r.way === 'ko' ? 1 : 0;
+    cell[1]++;
+  }
+  const c: MethodCalibration = { fights: data.length, ownWeight, classWeight: 30, decision, knockout, decisionWeights: [0, 1, 0, 0], knockoutWeights: [0, 1, 0, 0] };
+  const inputs = (r: MethodRow) => methodInputs(c, winnerOf(r), loserOf(r), r.division, r.rounds);
+  c.decisionWeights = fitCurve(data.map((r) => inputs(r).decision), data.map((r) => (r.way === 'dec' ? 1 : 0)));
+  c.knockoutWeights = fitCurve(finishes.map((r) => inputs(r).knockout), finishes.map((r) => (r.way === 'ko' ? 1 : 0)));
+  return c;
+}
+/** Mean log loss of the way the fight ended, given who won it. */
+const methodLoss = (c: MethodCalibration, data: MethodRow[]) => -data.reduce((t, r) => t + Math.log(methodGiven(c, winnerOf(r), loserOf(r), r.division, r.rounds)[r.way]), 0) / data.length;
+
+const beforeLedger = methodRows.filter((r) => r.date <= firstRoster.date);
+// How much a fighter's own few fights should count against the weight class rate is chosen inside
+// the earlier history, on a split of its own, so the scored fights have no say in it.
+const splitAt = beforeLedger[Math.floor(beforeLedger.length * 0.75)].date;
+const inner = { fit: beforeLedger.filter((r) => r.date < splitAt), check: beforeLedger.filter((r) => r.date >= splitAt) };
+let ownWeight = 2;
+let bestInner = Infinity;
+console.log(`\n  how a fight ends, from the records: ${methodRows.length} fights with a result, ${beforeLedger.length} before the first roster`);
+for (const k of [2, 4, 8, 16]) {
+  const loss = methodLoss(fitMethod(inner.fit, k), inner.check);
+  console.log(`    own fights weighted as ${String(k).padStart(2)}: log loss ${loss.toFixed(4)} on the ${inner.check.length} earlier fights from ${splitAt} that it was not fitted to`);
+  if (loss < bestInner - 1e-4) {
+    bestInner = loss;
+    ownWeight = k;
+  }
+}
+/** Fitted only on fights before the first roster: this is the one that is scored below. */
+const methodEarly = fitMethod(beforeLedger, ownWeight);
+/** Fitted on everything: this is the one that is published. */
+const methodAll = fitMethod(methodRows, ownWeight);
+const methodByKey = new Map(methodRows.map((r) => [r.key, r]));
+console.log(`    chosen ${ownWeight}. decision weights ${methodEarly.decisionWeights.map((v) => v.toFixed(3)).join(', ')}; knockout weights ${methodEarly.knockoutWeights.map((v) => v.toFixed(3)).join(', ')}`);
+
+// ---------------------------------------------------------------- the betting line on the same fights
+/**
+ * The closing betting line is the best public forecast of a fight there is, so it is the bar. The
+ * odds come from tools/ingest/odds.mjs and are used here only to be compared with: nothing in the
+ * model is fitted to them.
+ */
+interface OddsRow {
+  event: string;
+  around: string;
+  a: string;
+  b: string;
+  books: number;
+  winA: number | null;
+  distance: number | null;
+  methods: { a: Mix; b: Mix } | null;
+}
+const plain = (name: string) =>
+  name
+    .normalize('NFKD')
+    .replace(/[̀-ͯ]/g, '')
+    .toLowerCase()
+    .replace(/-/g, ' ')
+    .replace(/[^a-z ]/g, '')
+    .trim();
+const surname = (name: string) => plain(name).split(' ').pop() ?? '';
+const oddsPath = join(INGEST, 'closing-odds.json');
+const oddsRows = existsSync(oddsPath) ? (JSON.parse(readFileSync(oddsPath, 'utf8')) as { matchups: OddsRow[] }).matchups.filter((m) => m.winA !== null) : [];
+/** The closing line for a scored fight, turned to face the red corner, or null with none on record. */
+function oddsFor(r: Row): { win: number; distance: number | null; methods: { red: Mix; blue: Mix } | null } | null {
+  const near = oddsRows.filter((m) => Math.abs(Date.parse(m.around) - Date.parse(r.fight.date)) <= 12 * 86400000);
+  const pair = (f: (n: string) => string) => near.filter((m) => [f(m.a), f(m.b)].sort().join('|') === [f(r.fight.redName), f(r.fight.blueName)].sort().join('|'));
+  const found = pair(plain).length ? pair(plain) : pair(surname);
+  if (!found.length) return null;
+  const m = [...found].sort((x, y) => y.books - x.books)[0];
+  const redIsA = plain(m.a) === plain(r.fight.redName) || (plain(m.b) !== plain(r.fight.redName) && surname(m.a) === surname(r.fight.redName));
+  return {
+    win: redIsA ? m.winA! : 1 - m.winA!,
+    distance: m.distance,
+    methods: m.methods ? { red: redIsA ? m.methods.a : m.methods.b, blue: redIsA ? m.methods.b : m.methods.a } : null,
+  };
+}
+const lineFor = rows.map(oddsFor);
+const logLossOf = (p: number, y: number) => {
+  const q = Math.min(Math.max(p, 1e-6), 1 - 1e-6);
+  return -(y ? Math.log(q) : Math.log(1 - q));
+};
+let market: Calibration['market'] = null;
+const priced = rows.map((_, i) => i).filter((i) => lineFor[i]);
+if (priced.length >= 30) {
+  const score = (p: (i: number) => number) => ({
+    accuracy: priced.filter((i) => p(i) > 0.5 === (rows[i].y === 1)).length / priced.length,
+    logLoss: priced.reduce((t, i) => t + logLossOf(p(i), rows[i].y), 0) / priced.length,
+  });
+  const odds = score((i) => lineFor[i]!.win);
+  const ours = score((i) => honest.each[i]);
+  const ratingsOnly = score((i) => base.each[i]);
+  // How sure the difference is: the fights are drawn again with replacement many times, and the
+  // difference measured on each draw. A fixed seed, so the report does not change between runs.
+  const rng = new Rng(20261218);
+  const gaps = priced.map((i) => logLossOf(honest.each[i], rows[i].y) - logLossOf(lineFor[i]!.win, rows[i].y));
+  const draws: number[] = [];
+  for (let d = 0; d < 5000; d++) {
+    let t = 0;
+    for (let k = 0; k < gaps.length; k++) t += gaps[rng.int(0, gaps.length - 1)];
+    draws.push(t / gaps.length);
+  }
+  draws.sort((x, y) => x - y);
+  const better = draws.filter((x) => x < 0).length / draws.length;
+  const differ = priced.filter((i) => honest.each[i] > 0.5 !== lineFor[i]!.win > 0.5);
+  const oursRight = differ.filter((i) => honest.each[i] > 0.5 === (rows[i].y === 1)).length;
+  console.log(`\n  against the closing betting line, on the ${priced.length} scored fights that had one`);
+  console.log(`  closing odds                  ${pctText(odds.accuracy)}   log loss ${odds.logLoss.toFixed(4)}`);
+  console.log(`  the model                     ${pctText(ours.accuracy)}   log loss ${ours.logLoss.toFixed(4)}`);
+  console.log(`  ratings curve alone           ${pctText(ratingsOnly.accuracy)}   log loss ${ratingsOnly.logLoss.toFixed(4)}`);
+  console.log(`  model minus odds, log loss    ${(ours.logLoss - odds.logLoss >= 0 ? '+' : '') + (ours.logLoss - odds.logLoss).toFixed(4)}   19 draws in 20 fall between ${draws[125].toFixed(4)} and ${draws[4874].toFixed(4)}; the model is ahead in ${pctText(better)} of draws`);
+  console.log(`  the two picked differently in ${differ.length} fights: the model was right in ${oursRight}, the odds in ${differ.length - oursRight}`);
+  // Ahead only if nearly every draw says so. Otherwise the honest word is level.
+  const verdict = better >= 0.975 ? 'ahead' : better <= 0.025 ? 'behind' : 'level';
+  console.log(`  verdict: ${verdict}${verdict === 'level' ? ' (the difference is within what chance gives on this many fights)' : ''}`);
+  market = { fights: priced.length, odds, model: ours, verdict };
+
+  // How the fight ends, where the line priced each way of winning: the six outcomes of who wins
+  // and how. The model's winner is used throughout, so only the split differs between our two.
+  const methodScored = priced.filter((i) => sims[i] && lineFor[i]!.methods && methodByKey.has(keyOf(rows[i].fight)));
+  if (methodScored.length >= 30) {
+    const tally: Record<Way, number> = { ko: 0, sub: 0, dec: 0 };
+    for (const i of methodScored) tally[methodByKey.get(keyOf(rows[i].fight))!.way]++;
+    const n = methodScored.length;
+    const blank = () => ({ loss: 0, exact: 0, distance: 0 });
+    const tot = { odds: blank(), engine: blank(), records: blank() };
+    let plainLoss = 0;
+    for (const i of methodScored) {
+      const m = methodByKey.get(keyOf(rows[i].fight))!;
+      const line = lineFor[i]!;
+      const redWon = rows[i].y === 1;
+      const add = (into: { loss: number; exact: number; distance: number }, red: Mix, blue: Mix, saidDistance?: number | null) => {
+        const sum = red.ko + red.sub + red.dec + blue.ko + blue.sub + blue.dec;
+        const all = [red.ko, red.sub, red.dec, blue.ko, blue.sub, blue.dec].map((v) => v / sum);
+        const hit = (redWon ? red : blue)[m.way] / sum;
+        const distance = saidDistance ?? (red.dec + blue.dec) / sum;
+        into.loss -= Math.log(Math.max(hit, 1e-6));
+        into.exact += hit >= Math.max(...all) - 1e-12 ? 1 : 0;
+        into.distance += logLossOf(distance, m.way === 'dec' ? 1 : 0);
+      };
+      add(tot.odds, line.methods!.red, line.methods!.blue, line.distance);
+      const old = combine(honest.each[i], sims[i]!.a, sims[i]!.b);
+      add(tot.engine, old.a, old.b);
+      const ours = predictBout(methodEarly, honest.each[i], m.red, m.blue, m.division, m.rounds);
+      add(tot.records, ours.a, ours.b);
+      // The bar with no knowledge of the fight: a coin for the winner, the usual split of methods.
+      plainLoss -= Math.log((0.5 * tally[m.way]) / n);
+    }
+    const line = (name: string, t: { loss: number; exact: number; distance: number }) =>
+      console.log(`  ${name.padEnd(30)}log loss ${(t.loss / n).toFixed(4)}   exact result called ${pctText(t.exact / n)}   goes to the judges ${(t.distance / n).toFixed(4)}`);
+    console.log(`\n  who wins and how (six outcomes), on the ${n} fights where the line priced each one`);
+    console.log(`  ${'no knowledge of the fight'.padEnd(30)}log loss ${(plainLoss / n).toFixed(4)}                                goes to the judges 0.6931`);
+    line('closing odds', tot.odds);
+    line('the engine split (old)', tot.engine);
+    line('the records (published)', tot.records);
+    market.methods = {
+      fights: n,
+      odds: { logLoss: round4(tot.odds.loss / n), exact: round4(tot.odds.exact / n) },
+      model: { logLoss: round4(tot.records.loss / n), exact: round4(tot.records.exact / n) },
+      distance: { odds: round4(tot.odds.distance / n), model: round4(tot.records.distance / n) },
+    };
+  }
+} else if (oddsRows.length) {
+  console.log(`\n  only ${priced.length} scored fights have a closing line on record; too few to compare`);
+}
+
 const calibration: Calibration = {
   slope: round4(slope),
   factors: Object.fromEntries(finalFactors.map((f) => [f.name, round4(f.weight)])),
@@ -325,10 +594,35 @@ const calibration: Calibration = {
   accuracy: Math.round(honest.accuracy * 1000) / 1000,
   logLoss: round4(honest.logLoss),
   engine: engine ? { accuracy: Math.round(engine.accuracy * 1000) / 1000, logLoss: round4(engine.logLoss), fights: engine.fights } : null,
+  market: market ? { fights: market.fights, odds: { accuracy: Math.round(market.odds.accuracy * 1000) / 1000, logLoss: round4(market.odds.logLoss) }, model: { accuracy: Math.round(market.model.accuracy * 1000) / 1000, logLoss: round4(market.model.logLoss) }, verdict: market.verdict, ...(market.methods ? { methods: market.methods } : {}) } : null,
+  method: {
+    ...methodAll,
+    decisionWeights: methodAll.decisionWeights.map(round4) as MethodCalibration['decisionWeights'],
+    knockoutWeights: methodAll.knockoutWeights.map(round4) as MethodCalibration['knockoutWeights'],
+    decision: { ...methodAll.decision, all: round4(methodAll.decision.all) },
+    knockout: { ...methodAll.knockout, all: round4(methodAll.knockout.all) },
+  },
   from,
   to,
   builtAt: new Date().toISOString(),
 };
 writeFileSync(join(ROOT, 'src', 'core', 'predict', 'calibration.json'), `${JSON.stringify(calibration, null, 2)}\n`);
-writeFileSync(reportPath, JSON.stringify({ ...calibration, higherRatedWon: higherWon, ratingsAlone: base, redCorner: rows.filter((r) => r.y === 1).length / rows.length, earlierFights: earlier.length, factors }, null, 2));
+const predictions = rows.map((r, i) => ({
+  date: r.fight.date,
+  red: r.fight.red,
+  blue: r.fight.blue,
+  redName: r.fight.redName,
+  blueName: r.fight.blueName,
+  redWon: r.y === 1,
+  method: r.fight.method,
+  ratings: round4(base.each[i]),
+  model: round4(honest.each[i]),
+  odds: lineFor[i] ? lineFor[i]!.win : null,
+  ...(sims[i] ? { sim: sims[i]! } : {}),
+}));
+const summary = (sc: Score) => ({ accuracy: sc.accuracy, logLoss: sc.logLoss });
+writeFileSync(
+  reportPath,
+  JSON.stringify({ ...calibration, higherRatedWon: higherWon, ratingsAlone: summary(base), redCorner: rows.filter((r) => r.y === 1).length / rows.length, earlierFights: earlier.length, factors, market, predictions }, null, 2)
+);
 console.log(`\nwritten: src/core/predict/calibration.json, data/raw-ingest/predictor-report.json`);

@@ -69,15 +69,3481 @@
   "fights": 125,
   "accuracy": 0.712,
   "logLoss": 0.6103,
-  "engine": null,
+  "engine": {
+    "accuracy": 0.632,
+    "logLoss": 0.6683,
+    "fights": 125
+  },
+  "market": {
+    "fights": 123,
+    "odds": {
+      "accuracy": 0.6829268292682927,
+      "logLoss": 0.6284093300941402
+    },
+    "model": {
+      "accuracy": 0.7073170731707317,
+      "logLoss": 0.6136906211560845
+    },
+    "verdict": "level",
+    "methods": {
+      "fights": 122,
+      "odds": {
+        "logLoss": 1.4791,
+        "exact": 0.4098
+      },
+      "model": {
+        "logLoss": 1.5097,
+        "exact": 0.418
+      },
+      "distance": {
+        "odds": 0.6217,
+        "model": 0.6577
+      }
+    }
+  },
+  "method": {
+    "fights": 3378,
+    "ownWeight": 2,
+    "classWeight": 30,
+    "decision": {
+      "all": 0.4882,
+      "byClass": {
+        "womens-flyweight|3": [
+          114,
+          185
+        ],
+        "middleweight|3": [
+          152,
+          368
+        ],
+        "welterweight|3": [
+          174,
+          366
+        ],
+        "bantamweight|3": [
+          191,
+          349
+        ],
+        "flyweight|3": [
+          104,
+          206
+        ],
+        "lightweight|3": [
+          179,
+          406
+        ],
+        "light-heavyweight|3": [
+          72,
+          213
+        ],
+        "womens-strawweight|3": [
+          129,
+          204
+        ],
+        "featherweight|3": [
+          191,
+          374
+        ],
+        "womens-strawweight|5": [
+          12,
+          17
+        ],
+        "welterweight|5": [
+          18,
+          34
+        ],
+        "heavyweight|3": [
+          89,
+          207
+        ],
+        "featherweight|5": [
+          18,
+          33
+        ],
+        "womens-flyweight|5": [
+          11,
+          15
+        ],
+        "light-heavyweight|5": [
+          10,
+          31
+        ],
+        "womens-bantamweight|3": [
+          67,
+          111
+        ],
+        "lightweight|5": [
+          8,
+          37
+        ],
+        "bantamweight|5": [
+          20,
+          34
+        ],
+        "other|3": [
+          28,
+          57
+        ],
+        "womens-featherweight|5": [
+          2,
+          3
+        ],
+        "heavyweight|5": [
+          6,
+          33
+        ],
+        "middleweight|5": [
+          24,
+          43
+        ],
+        "womens-bantamweight|5": [
+          7,
+          11
+        ],
+        "flyweight|5": [
+          11,
+          25
+        ],
+        "womens-featherweight|3": [
+          10,
+          13
+        ],
+        "other|5": [
+          2,
+          3
+        ]
+      }
+    },
+    "knockout": {
+      "all": 0.6553,
+      "byClass": {
+        "welterweight": [
+          144,
+          208
+        ],
+        "bantamweight": [
+          112,
+          172
+        ],
+        "flyweight": [
+          58,
+          116
+        ],
+        "lightweight": [
+          172,
+          256
+        ],
+        "light-heavyweight": [
+          126,
+          162
+        ],
+        "womens-strawweight": [
+          39,
+          80
+        ],
+        "featherweight": [
+          134,
+          198
+        ],
+        "heavyweight": [
+          117,
+          145
+        ],
+        "womens-flyweight": [
+          37,
+          75
+        ],
+        "middleweight": [
+          159,
+          235
+        ],
+        "other": [
+          15,
+          30
+        ],
+        "womens-bantamweight": [
+          19,
+          48
+        ],
+        "womens-featherweight": [
+          1,
+          4
+        ]
+      }
+    },
+    "decisionWeights": [
+      0.0183,
+      1.2052,
+      0.3458,
+      0.3147
+    ],
+    "knockoutWeights": [
+      -0.2177,
+      1.2778,
+      0.9389,
+      0.271
+    ]
+  },
   "from": "2026-08-01",
   "to": "2026-12-12",
-  "builtAt": "2026-12-18T23:12:32.106Z",
+  "builtAt": "2026-12-19T00:01:59.809Z",
   "higherRatedWon": 0.6747967479674797,
   "ratingsAlone": {
     "accuracy": 0.68,
     "logLoss": 0.6429795541273995
   },
   "redCorner": 0.488,
-  "earlierFights": 3145
+  "earlierFights": 3145,
+  "predictions": [
+    {
+      "date": "2026-08-01",
+      "red": "aleksandar-rakic",
+      "blue": "marcin-tybura",
+      "redName": "Aleksandar Rakić",
+      "blueName": "Marcin Tybura",
+      "redWon": true,
+      "method": "dec",
+      "ratings": 0.6185,
+      "model": 0.6748,
+      "odds": 0.7659,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 384,
+          "sub": 42,
+          "dec": 340
+        },
+        "b": {
+          "ko": 78,
+          "sub": 15,
+          "dec": 138
+        },
+        "draws": 3
+      }
+    },
+    {
+      "date": "2026-08-01",
+      "red": "jan-blachowicz",
+      "blue": "navajo-stirling",
+      "redName": "Jan Błachowicz",
+      "blueName": "Navajo Stirling",
+      "redWon": false,
+      "method": "ko",
+      "ratings": 0.5128,
+      "model": 0.316,
+      "odds": null,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 155,
+          "sub": 74,
+          "dec": 204
+        },
+        "b": {
+          "ko": 415,
+          "sub": 25,
+          "dec": 124
+        },
+        "draws": 3
+      }
+    },
+    {
+      "date": "2026-08-01",
+      "red": "uros-medic",
+      "blue": "daniel-rodriguez",
+      "redName": "Uroš Medić",
+      "blueName": "Daniel Rodriguez",
+      "redWon": true,
+      "method": "ko",
+      "ratings": 0.6185,
+      "model": 0.6748,
+      "odds": 0.7652,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 519,
+          "sub": 20,
+          "dec": 16
+        },
+        "b": {
+          "ko": 391,
+          "sub": 23,
+          "dec": 31
+        },
+        "draws": 0
+      }
+    },
+    {
+      "date": "2026-08-08",
+      "red": "amanda-lemos",
+      "blue": "alexia-thainara",
+      "redName": "Amanda Lemos",
+      "blueName": "Alexia Thainara",
+      "redWon": false,
+      "method": "dec",
+      "ratings": 0.2344,
+      "model": 0.1854,
+      "odds": 0.27470000000000006,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 6,
+          "sub": 21,
+          "dec": 69
+        },
+        "b": {
+          "ko": 171,
+          "sub": 188,
+          "dec": 543
+        },
+        "draws": 2
+      }
+    },
+    {
+      "date": "2026-08-08",
+      "red": "mateusz-gamrot",
+      "blue": "quillan-salkilld",
+      "redName": "Mateusz Gamrot",
+      "blueName": "Quillan Salkilld",
+      "redWon": false,
+      "method": "sub",
+      "ratings": 0.5522,
+      "model": 0.4221,
+      "odds": 0.4006,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 120,
+          "sub": 125,
+          "dec": 250
+        },
+        "b": {
+          "ko": 196,
+          "sub": 133,
+          "dec": 175
+        },
+        "draws": 1
+      }
+    },
+    {
+      "date": "2026-08-15",
+      "red": "mackenzie-dern",
+      "blue": "gillian-robertson",
+      "redName": "Mackenzie Dern",
+      "blueName": "Gillian Robertson",
+      "redWon": true,
+      "method": "dec",
+      "ratings": 0.642,
+      "model": 0.593,
+      "odds": 0.6502,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 133,
+          "sub": 226,
+          "dec": 306
+        },
+        "b": {
+          "ko": 13,
+          "sub": 87,
+          "dec": 234
+        },
+        "draws": 1
+      }
+    },
+    {
+      "date": "2026-08-15",
+      "red": "islam-makhachev",
+      "blue": "ian-machado-garry",
+      "redName": "Islam Makhachev",
+      "blueName": "Ian Machado Garry",
+      "redWon": true,
+      "method": "dec",
+      "ratings": 0.8541,
+      "model": 0.754,
+      "odds": 0.7376,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 123,
+          "sub": 405,
+          "dec": 253
+        },
+        "b": {
+          "ko": 93,
+          "sub": 32,
+          "dec": 92
+        },
+        "draws": 2
+      }
+    },
+    {
+      "date": "2026-08-22",
+      "red": "reinier-de-ridder",
+      "blue": "roman-dolidze",
+      "redName": "Reinier de Ridder",
+      "blueName": "Roman Dolidze",
+      "redWon": true,
+      "method": "ko",
+      "ratings": 0.7424,
+      "model": 0.7396,
+      "odds": 0.7659,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 429,
+          "sub": 111,
+          "dec": 327
+        },
+        "b": {
+          "ko": 40,
+          "sub": 24,
+          "dec": 69
+        },
+        "draws": 0
+      }
+    },
+    {
+      "date": "2026-08-22",
+      "red": "anthony-hernandez",
+      "blue": "gregory-rodrigues",
+      "redName": "Anthony Hernandez",
+      "blueName": "Gregory Rodrigues",
+      "redWon": false,
+      "method": "dec",
+      "ratings": 0.8695,
+      "model": 0.8467,
+      "odds": 0.6519,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 159,
+          "sub": 576,
+          "dec": 94
+        },
+        "b": {
+          "ko": 117,
+          "sub": 14,
+          "dec": 40
+        },
+        "draws": 0
+      }
+    },
+    {
+      "date": "2026-08-29",
+      "red": "umar-nurmagomedov",
+      "blue": "song-yadong",
+      "redName": "Umar Nurmagomedov",
+      "blueName": "Song Yadong",
+      "redWon": false,
+      "method": "ko",
+      "ratings": 0.8085,
+      "model": 0.7499,
+      "odds": 0.8341000000000001,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 508,
+          "sub": 96,
+          "dec": 286
+        },
+        "b": {
+          "ko": 29,
+          "sub": 22,
+          "dec": 59
+        },
+        "draws": 0
+      }
+    },
+    {
+      "date": "2026-09-12",
+      "red": "tim-elliott",
+      "blue": "edgar-chairez",
+      "redName": "Tim Elliott",
+      "blueName": "Edgar Chairez",
+      "redWon": true,
+      "method": "dec",
+      "ratings": 0.6185,
+      "model": 0.4778,
+      "odds": 0.3497,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 59,
+          "sub": 121,
+          "dec": 355
+        },
+        "b": {
+          "ko": 122,
+          "sub": 98,
+          "dec": 242
+        },
+        "draws": 3
+      }
+    },
+    {
+      "date": "2026-09-12",
+      "red": "waldo-cortes-acosta",
+      "blue": "curtis-blaydes",
+      "redName": "Waldo Cortes Acosta",
+      "blueName": "Curtis Blaydes",
+      "redWon": false,
+      "method": "dec",
+      "ratings": 0.578,
+      "model": 0.5787,
+      "odds": 0.6364000000000001,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 343,
+          "sub": 53,
+          "dec": 197
+        },
+        "b": {
+          "ko": 187,
+          "sub": 11,
+          "dec": 208
+        },
+        "draws": 1
+      }
+    },
+    {
+      "date": "2026-09-12",
+      "red": "manon-fiorot",
+      "blue": "alexa-grasso",
+      "redName": "Manon Fiorot",
+      "blueName": "Alexa Grasso",
+      "redWon": false,
+      "method": "dec",
+      "ratings": 0.5,
+      "model": 0.4459,
+      "odds": 0.7018,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 67,
+          "sub": 46,
+          "dec": 253
+        },
+        "b": {
+          "ko": 136,
+          "sub": 87,
+          "dec": 409
+        },
+        "draws": 2
+      }
+    },
+    {
+      "date": "2026-09-19",
+      "red": "casey-oneill",
+      "blue": "eduarda-moura",
+      "redName": "Casey O'Neill",
+      "blueName": "Eduarda Moura",
+      "redWon": true,
+      "method": "sub",
+      "ratings": 0.5258,
+      "model": 0.5753,
+      "odds": 0.6733,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 149,
+          "sub": 44,
+          "dec": 414
+        },
+        "b": {
+          "ko": 24,
+          "sub": 33,
+          "dec": 331
+        },
+        "draws": 5
+      }
+    },
+    {
+      "date": "2026-09-19",
+      "red": "arman-tsarukyan",
+      "blue": "mauricio-ruffy",
+      "redName": "Arman Tsarukyan",
+      "blueName": "Mauricio Ruffy",
+      "redWon": true,
+      "method": "ko",
+      "ratings": 0.6645,
+      "model": 0.6509,
+      "odds": 0.7132,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 97,
+          "sub": 28,
+          "dec": 452
+        },
+        "b": {
+          "ko": 195,
+          "sub": 27,
+          "dec": 198
+        },
+        "draws": 3
+      }
+    },
+    {
+      "date": "2026-09-19",
+      "red": "joshua-van",
+      "blue": "alexandre-pantoja",
+      "redName": "Joshua Van",
+      "blueName": "Alexandre Pantoja",
+      "redWon": true,
+      "method": "dec",
+      "ratings": 0.723,
+      "model": 0.8112,
+      "odds": 0.5806,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 633,
+          "sub": 71,
+          "dec": 114
+        },
+        "b": {
+          "ko": 42,
+          "sub": 61,
+          "dec": 78
+        },
+        "draws": 1
+      }
+    },
+    {
+      "date": "2026-09-26",
+      "red": "norma-dumont",
+      "blue": "ailin-perez",
+      "redName": "Norma Dumont",
+      "blueName": "Ailin Perez",
+      "redWon": false,
+      "method": "dec",
+      "ratings": 0.4746,
+      "model": 0.425,
+      "odds": 0.399,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 95,
+          "sub": 20,
+          "dec": 387
+        },
+        "b": {
+          "ko": 54,
+          "sub": 14,
+          "dec": 425
+        },
+        "draws": 5
+      }
+    },
+    {
+      "date": "2026-09-26",
+      "red": "raul-rosas-jr",
+      "blue": "raoni-barcelos",
+      "redName": "Raul Rosas Jr.",
+      "blueName": "Raoni Barcelos",
+      "redWon": true,
+      "method": "ko",
+      "ratings": 0.4806,
+      "model": 0.7137,
+      "odds": 0.5809,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 30,
+          "sub": 115,
+          "dec": 240
+        },
+        "b": {
+          "ko": 224,
+          "sub": 168,
+          "dec": 223
+        },
+        "draws": 0
+      }
+    },
+    {
+      "date": "2026-10-03",
+      "red": "court-mcgee",
+      "blue": "eric-nolan",
+      "redName": "Court McGee",
+      "blueName": "Eric Nolan",
+      "redWon": false,
+      "method": "ko",
+      "ratings": 0.4742,
+      "model": 0.2238,
+      "odds": 0.3304,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 164,
+          "sub": 49,
+          "dec": 320
+        },
+        "b": {
+          "ko": 154,
+          "sub": 22,
+          "dec": 288
+        },
+        "draws": 3
+      }
+    },
+    {
+      "date": "2026-10-03",
+      "red": "marvin-vettori",
+      "blue": "ismail-naurdiev",
+      "redName": "Marvin Vettori",
+      "blueName": "Ismail Naurdiev",
+      "redWon": false,
+      "method": "dec",
+      "ratings": 0.4177,
+      "model": 0.3917,
+      "odds": 0.46830000000000005,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 153,
+          "sub": 49,
+          "dec": 188
+        },
+        "b": {
+          "ko": 277,
+          "sub": 34,
+          "dec": 296
+        },
+        "draws": 3
+      }
+    },
+    {
+      "date": "2026-10-03",
+      "red": "rafael-dos-anjos",
+      "blue": "alexander-hernandez",
+      "redName": "Rafael Dos Anjos",
+      "blueName": "Alexander Hernandez",
+      "redWon": false,
+      "method": "ko",
+      "ratings": 0.4491,
+      "model": 0.2477,
+      "odds": 0.3005,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 60,
+          "sub": 39,
+          "dec": 147
+        },
+        "b": {
+          "ko": 462,
+          "sub": 29,
+          "dec": 259
+        },
+        "draws": 4
+      }
+    },
+    {
+      "date": "2026-10-03",
+      "red": "jacobe-smith",
+      "blue": "bruce-whitehead",
+      "redName": "Jacobe Smith",
+      "blueName": "Bruce Whitehead",
+      "redWon": true,
+      "method": "ko",
+      "ratings": 0.6475,
+      "model": 0.6109,
+      "odds": 0.8875,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 206,
+          "sub": 68,
+          "dec": 427
+        },
+        "b": {
+          "ko": 70,
+          "sub": 76,
+          "dec": 149
+        },
+        "draws": 4
+      }
+    },
+    {
+      "date": "2026-10-03",
+      "red": "johnny-walker",
+      "blue": "mick-parkin",
+      "redName": "Johnny Walker",
+      "blueName": "Mick Parkin",
+      "redWon": true,
+      "method": "ko",
+      "ratings": 0.7833,
+      "model": 0.7956,
+      "odds": 0.5045,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 348,
+          "sub": 126,
+          "dec": 344
+        },
+        "b": {
+          "ko": 103,
+          "sub": 6,
+          "dec": 72
+        },
+        "draws": 1
+      }
+    },
+    {
+      "date": "2026-10-03",
+      "red": "anthony-wint",
+      "blue": "lucas-armand",
+      "redName": "Anthony Wint",
+      "blueName": "Lucas Armand",
+      "redWon": true,
+      "method": "ko",
+      "ratings": 0.5944,
+      "model": 0.5656,
+      "odds": 0.8177,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 198,
+          "sub": 152,
+          "dec": 182
+        },
+        "b": {
+          "ko": 214,
+          "sub": 43,
+          "dec": 206
+        },
+        "draws": 5
+      }
+    },
+    {
+      "date": "2026-10-03",
+      "red": "marcus-mcghee",
+      "blue": "anthony-romero-0",
+      "redName": "Marcus McGhee",
+      "blueName": "Anthony Romero",
+      "redWon": true,
+      "method": "ko",
+      "ratings": 0.7656,
+      "model": 0.6436,
+      "odds": 0.8071,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 628,
+          "sub": 41,
+          "dec": 240
+        },
+        "b": {
+          "ko": 26,
+          "sub": 14,
+          "dec": 51
+        },
+        "draws": 0
+      }
+    },
+    {
+      "date": "2026-10-03",
+      "red": "damian-pinas",
+      "blue": "andrey-pulyaev",
+      "redName": "Damian Pinas",
+      "blueName": "Andrey Pulyaev",
+      "redWon": true,
+      "method": "ko",
+      "ratings": 0.6067,
+      "model": 0.6533,
+      "odds": 0.8296,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 384,
+          "sub": 18,
+          "dec": 173
+        },
+        "b": {
+          "ko": 219,
+          "sub": 18,
+          "dec": 188
+        },
+        "draws": 0
+      }
+    },
+    {
+      "date": "2026-10-03",
+      "red": "imanol-rodriguez",
+      "blue": "alden-coria",
+      "redName": "Imanol Rodriguez",
+      "blueName": "Alden Coria",
+      "redWon": true,
+      "method": "ko",
+      "ratings": 0.4934,
+      "model": 0.5216,
+      "odds": 0.5589999999999999,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 154,
+          "sub": 5,
+          "dec": 174
+        },
+        "b": {
+          "ko": 258,
+          "sub": 75,
+          "dec": 332
+        },
+        "draws": 2
+      }
+    },
+    {
+      "date": "2026-10-03",
+      "red": "ateba-gautier",
+      "blue": "roman-kopylov",
+      "redName": "Ateba Gautier",
+      "blueName": "Roman Kopylov",
+      "redWon": false,
+      "method": "ko",
+      "ratings": 0.6674,
+      "model": 0.756,
+      "odds": 0.671,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 554,
+          "sub": 26,
+          "dec": 200
+        },
+        "b": {
+          "ko": 99,
+          "sub": 14,
+          "dec": 107
+        },
+        "draws": 0
+      }
+    },
+    {
+      "date": "2026-10-03",
+      "red": "roberto-soldic",
+      "blue": "khaos-williams",
+      "redName": "Roberto Soldić",
+      "blueName": "Khaos Williams",
+      "redWon": true,
+      "method": "dec",
+      "ratings": 0.6916,
+      "model": 0.6739,
+      "odds": 0.6535,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 201,
+          "sub": 160,
+          "dec": 230
+        },
+        "b": {
+          "ko": 179,
+          "sub": 32,
+          "dec": 197
+        },
+        "draws": 1
+      }
+    },
+    {
+      "date": "2026-10-03",
+      "red": "king-green",
+      "blue": "esteban-ribovics",
+      "redName": "King Green",
+      "blueName": "Esteban Ribovics",
+      "redWon": false,
+      "method": "ko",
+      "ratings": 0.43,
+      "model": 0.3145,
+      "odds": 0.369,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 231,
+          "sub": 23,
+          "dec": 156
+        },
+        "b": {
+          "ko": 378,
+          "sub": 31,
+          "dec": 178
+        },
+        "draws": 3
+      }
+    },
+    {
+      "date": "2026-10-03",
+      "red": "deiveson-figueiredo",
+      "blue": "payton-talbott",
+      "redName": "Deiveson Figueiredo",
+      "blueName": "Payton Talbott",
+      "redWon": false,
+      "method": "ko",
+      "ratings": 0.3937,
+      "model": 0.288,
+      "odds": 0.1615,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 18,
+          "sub": 69,
+          "dec": 153
+        },
+        "b": {
+          "ko": 439,
+          "sub": 36,
+          "dec": 283
+        },
+        "draws": 2
+      }
+    },
+    {
+      "date": "2026-10-03",
+      "red": "natalia-silva",
+      "blue": "wang-cong",
+      "redName": "Natalia Silva",
+      "blueName": "Wang Cong",
+      "redWon": true,
+      "method": "dec",
+      "ratings": 0.6971,
+      "model": 0.7246,
+      "odds": 0.6447,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 482,
+          "sub": 85,
+          "dec": 245
+        },
+        "b": {
+          "ko": 84,
+          "sub": 16,
+          "dec": 88
+        },
+        "draws": 0
+      }
+    },
+    {
+      "date": "2026-10-10",
+      "red": "alice-pereira",
+      "blue": "dariya-zheleznyakova",
+      "redName": "Alice Pereira",
+      "blueName": "Daria Zhelezniakova",
+      "redWon": true,
+      "method": "ko",
+      "ratings": 0.5319,
+      "model": 0.6571,
+      "odds": null,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 135,
+          "sub": 16,
+          "dec": 316
+        },
+        "b": {
+          "ko": 162,
+          "sub": 19,
+          "dec": 347
+        },
+        "draws": 5
+      }
+    },
+    {
+      "date": "2026-10-10",
+      "red": "allen-frye-jr",
+      "blue": "rj-harris",
+      "redName": "Allen Frye Jr.",
+      "blueName": "RJ Harris",
+      "redWon": true,
+      "method": "ko",
+      "ratings": 0.4154,
+      "model": 0.429,
+      "odds": 0.2479,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 213,
+          "sub": 19,
+          "dec": 205
+        },
+        "b": {
+          "ko": 374,
+          "sub": 13,
+          "dec": 174
+        },
+        "draws": 2
+      }
+    },
+    {
+      "date": "2026-10-10",
+      "red": "felipe-franco",
+      "blue": "brendson-ribeiro",
+      "redName": "Felipe Franco",
+      "blueName": "Brendson Ribeiro",
+      "redWon": false,
+      "method": "sub",
+      "ratings": 0.7565,
+      "model": 0.7636,
+      "odds": 0.7637,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 105,
+          "sub": 8,
+          "dec": 437
+        },
+        "b": {
+          "ko": 180,
+          "sub": 53,
+          "dec": 215
+        },
+        "draws": 2
+      }
+    },
+    {
+      "date": "2026-10-10",
+      "red": "niko-price",
+      "blue": "leon-shahbazyan",
+      "redName": "Niko Price",
+      "blueName": "Leon Shahbazyan",
+      "redWon": true,
+      "method": "ko",
+      "ratings": 0.3078,
+      "model": 0.2673,
+      "odds": 0.43600000000000005,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 54,
+          "sub": 23,
+          "dec": 111
+        },
+        "b": {
+          "ko": 570,
+          "sub": 30,
+          "dec": 208
+        },
+        "draws": 4
+      }
+    },
+    {
+      "date": "2026-10-10",
+      "red": "francisco-prado",
+      "blue": "ismael-bonfim",
+      "redName": "Francisco Prado",
+      "blueName": "Ismael Bonfim",
+      "redWon": true,
+      "method": "ko",
+      "ratings": 0.4482,
+      "model": 0.538,
+      "odds": 0.5918,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 82,
+          "sub": 59,
+          "dec": 170
+        },
+        "b": {
+          "ko": 380,
+          "sub": 20,
+          "dec": 285
+        },
+        "draws": 4
+      }
+    },
+    {
+      "date": "2026-10-10",
+      "red": "julius-walker",
+      "blue": "gerald-meerschaert",
+      "redName": "Julius Walker",
+      "blueName": "Gerald Meerschaert",
+      "redWon": true,
+      "method": "ko",
+      "ratings": 0.7375,
+      "model": 0.8122,
+      "odds": 0.7264999999999999,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 310,
+          "sub": 28,
+          "dec": 356
+        },
+        "b": {
+          "ko": 25,
+          "sub": 160,
+          "dec": 120
+        },
+        "draws": 1
+      }
+    },
+    {
+      "date": "2026-10-10",
+      "red": "malcolm-wellmaker",
+      "blue": "otari-tanzilovi",
+      "redName": "Malcolm Wellmaker",
+      "blueName": "Otari Tanzilovi",
+      "redWon": false,
+      "method": "ko",
+      "ratings": 0.3583,
+      "model": 0.3311,
+      "odds": 0.6435,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 141,
+          "sub": 32,
+          "dec": 218
+        },
+        "b": {
+          "ko": 123,
+          "sub": 35,
+          "dec": 451
+        },
+        "draws": 0
+      }
+    },
+    {
+      "date": "2026-10-10",
+      "red": "andre-fili",
+      "blue": "kai-kamaka",
+      "redName": "Andre Fili",
+      "blueName": "Kai Kamaka III",
+      "redWon": true,
+      "method": "ko",
+      "ratings": 0.3705,
+      "model": 0.3281,
+      "odds": 0.5486,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 163,
+          "sub": 29,
+          "dec": 302
+        },
+        "b": {
+          "ko": 240,
+          "sub": 32,
+          "dec": 230
+        },
+        "draws": 4
+      }
+    },
+    {
+      "date": "2026-10-10",
+      "red": "loopy-godinez",
+      "blue": "ketlen-souza",
+      "redName": "Loopy Godinez",
+      "blueName": "Ketlen Souza",
+      "redWon": true,
+      "method": "dec",
+      "ratings": 0.9304,
+      "model": 0.8893,
+      "odds": 0.6785,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 193,
+          "sub": 226,
+          "dec": 559
+        },
+        "b": {
+          "ko": 4,
+          "sub": 0,
+          "dec": 17
+        },
+        "draws": 1
+      }
+    },
+    {
+      "date": "2026-10-10",
+      "red": "matheus-camilo",
+      "blue": "jai-herbert",
+      "redName": "Matheus Camilo",
+      "blueName": "Jai Herbert",
+      "redWon": false,
+      "method": "dec",
+      "ratings": 0.636,
+      "model": 0.7644,
+      "odds": 0.6264000000000001,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 63,
+          "sub": 95,
+          "dec": 280
+        },
+        "b": {
+          "ko": 196,
+          "sub": 40,
+          "dec": 325
+        },
+        "draws": 1
+      }
+    },
+    {
+      "date": "2026-10-10",
+      "red": "brendan-allen",
+      "blue": "christian-leroy-duncan",
+      "redName": "Brendan Allen",
+      "blueName": "Christian Leroy Duncan",
+      "redWon": true,
+      "method": "sub",
+      "ratings": 0.5885,
+      "model": 0.5873,
+      "odds": 0.5156,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 134,
+          "sub": 228,
+          "dec": 119
+        },
+        "b": {
+          "ko": 439,
+          "sub": 17,
+          "dec": 62
+        },
+        "draws": 1
+      }
+    },
+    {
+      "date": "2026-10-17",
+      "red": "cody-chovancek",
+      "blue": "suyoung-you",
+      "redName": "Cody Chovancek",
+      "blueName": "SuYoung You",
+      "redWon": false,
+      "method": "sub",
+      "ratings": 0.4869,
+      "model": 0.5162,
+      "odds": 0.5316,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 156,
+          "sub": 24,
+          "dec": 375
+        },
+        "b": {
+          "ko": 48,
+          "sub": 57,
+          "dec": 338
+        },
+        "draws": 2
+      }
+    },
+    {
+      "date": "2026-10-17",
+      "red": "melissa-croden",
+      "blue": "chelsea-chandler",
+      "redName": "Melissa Croden",
+      "blueName": "Chelsea Chandler",
+      "redWon": false,
+      "method": "sub",
+      "ratings": 0.9184,
+      "model": 0.8855,
+      "odds": 0.747,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 207,
+          "sub": 91,
+          "dec": 625
+        },
+        "b": {
+          "ko": 16,
+          "sub": 7,
+          "dec": 54
+        },
+        "draws": 0
+      }
+    },
+    {
+      "date": "2026-10-17",
+      "red": "meyson-dzhons-0",
+      "blue": "steven-koslow",
+      "redName": "Chad Anheliger",
+      "blueName": "Steven Koslow",
+      "redWon": false,
+      "method": "sub",
+      "ratings": 0.3639,
+      "model": 0.246,
+      "odds": 0.3836,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 52,
+          "sub": 45,
+          "dec": 189
+        },
+        "b": {
+          "ko": 38,
+          "sub": 177,
+          "dec": 496
+        },
+        "draws": 3
+      }
+    },
+    {
+      "date": "2026-10-17",
+      "red": "tanner-boser",
+      "blue": "jhonata-diniz",
+      "redName": "Tanner Boser",
+      "blueName": "Jhonata Diniz",
+      "redWon": true,
+      "method": "ko",
+      "ratings": 0.4872,
+      "model": 0.4757,
+      "odds": 0.347,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 188,
+          "sub": 14,
+          "dec": 106
+        },
+        "b": {
+          "ko": 466,
+          "sub": 25,
+          "dec": 196
+        },
+        "draws": 5
+      }
+    },
+    {
+      "date": "2026-10-17",
+      "red": "mandel-nallo",
+      "blue": "nate-landwehr",
+      "redName": "Mandel Nallo",
+      "blueName": "Nate Landwehr",
+      "redWon": true,
+      "method": "ko",
+      "ratings": 0.6124,
+      "model": 0.6072,
+      "odds": 0.7085,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 643,
+          "sub": 24,
+          "dec": 146
+        },
+        "b": {
+          "ko": 59,
+          "sub": 30,
+          "dec": 95
+        },
+        "draws": 3
+      }
+    },
+    {
+      "date": "2026-10-17",
+      "red": "kyle-nelson",
+      "blue": "cristian-perez-gonzalez",
+      "redName": "Kyle Nelson",
+      "blueName": "Cristian Perez",
+      "redWon": false,
+      "method": "ko",
+      "ratings": 0.3755,
+      "model": 0.2973,
+      "odds": 0.25449999999999995,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 128,
+          "sub": 55,
+          "dec": 296
+        },
+        "b": {
+          "ko": 193,
+          "sub": 69,
+          "dec": 256
+        },
+        "draws": 3
+      }
+    },
+    {
+      "date": "2026-10-17",
+      "red": "erin-blanchfield",
+      "blue": "jasmine-jasudavicius",
+      "redName": "Erin Blanchfield",
+      "blueName": "Jasmine Jasudavicius",
+      "redWon": false,
+      "method": "dec",
+      "ratings": 0.6738,
+      "model": 0.7605,
+      "odds": 0.7332,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 97,
+          "sub": 129,
+          "dec": 417
+        },
+        "b": {
+          "ko": 25,
+          "sub": 38,
+          "dec": 292
+        },
+        "draws": 2
+      }
+    },
+    {
+      "date": "2026-10-17",
+      "red": "joaquin-buckley",
+      "blue": "mike-malott",
+      "redName": "Joaquin Buckley",
+      "blueName": "Mike Malott",
+      "redWon": false,
+      "method": "ko",
+      "ratings": 0.5327,
+      "model": 0.5543,
+      "odds": 0.4521,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 505,
+          "sub": 43,
+          "dec": 133
+        },
+        "b": {
+          "ko": 140,
+          "sub": 70,
+          "dec": 107
+        },
+        "draws": 2
+      }
+    },
+    {
+      "date": "2026-10-24",
+      "red": "iasmin-lucindo",
+      "blue": "nicolle-caliari",
+      "redName": "Iasmin Lucindo",
+      "blueName": "Nicolle Caliari",
+      "redWon": true,
+      "method": "dec",
+      "ratings": 0.6185,
+      "model": 0.5419,
+      "odds": 0.7758,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 104,
+          "sub": 50,
+          "dec": 542
+        },
+        "b": {
+          "ko": 13,
+          "sub": 94,
+          "dec": 197
+        },
+        "draws": 0
+      }
+    },
+    {
+      "date": "2026-10-24",
+      "red": "kody-steele",
+      "blue": "noah-gugnon",
+      "redName": "Kody Steele",
+      "blueName": "Noah Gugnon",
+      "redWon": true,
+      "method": "ko",
+      "ratings": 0.4154,
+      "model": 0.3515,
+      "odds": 0.5892,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 141,
+          "sub": 75,
+          "dec": 312
+        },
+        "b": {
+          "ko": 140,
+          "sub": 134,
+          "dec": 193
+        },
+        "draws": 5
+      }
+    },
+    {
+      "date": "2026-10-24",
+      "red": "bolaji-oki",
+      "blue": "daniel-santos",
+      "redName": "Bolaji Oki",
+      "blueName": "Daniel Santos",
+      "redWon": false,
+      "method": "dec",
+      "ratings": 0.4873,
+      "model": 0.5029,
+      "odds": 0.4947,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 361,
+          "sub": 14,
+          "dec": 254
+        },
+        "b": {
+          "ko": 106,
+          "sub": 17,
+          "dec": 247
+        },
+        "draws": 1
+      }
+    },
+    {
+      "date": "2026-10-24",
+      "red": "abubakar-vagaev",
+      "blue": "jacob-malkoun",
+      "redName": "Abubakar Vagaev",
+      "blueName": "Jacob Malkoun",
+      "redWon": true,
+      "method": "dec",
+      "ratings": 0.4287,
+      "model": 0.4136,
+      "odds": 0.5839,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 50,
+          "sub": 41,
+          "dec": 297
+        },
+        "b": {
+          "ko": 114,
+          "sub": 98,
+          "dec": 398
+        },
+        "draws": 2
+      }
+    },
+    {
+      "date": "2026-10-24",
+      "red": "grant-dawson",
+      "blue": "nurullo-aliev",
+      "redName": "Grant Dawson",
+      "blueName": "Nurullo Aliev",
+      "redWon": true,
+      "method": "dec",
+      "ratings": 0.5193,
+      "model": 0.4217,
+      "odds": 0.5,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 36,
+          "sub": 188,
+          "dec": 423
+        },
+        "b": {
+          "ko": 35,
+          "sub": 36,
+          "dec": 282
+        },
+        "draws": 0
+      }
+    },
+    {
+      "date": "2026-10-24",
+      "red": "nikita-krylov",
+      "blue": "abdulrakhman-yakhyaev",
+      "redName": "Nikita Krylov",
+      "blueName": "Abdul Rakhman Yakhyaev",
+      "redWon": false,
+      "method": "ko",
+      "ratings": 0.5846,
+      "model": 0.4491,
+      "odds": 0.18600000000000005,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 443,
+          "sub": 62,
+          "dec": 155
+        },
+        "b": {
+          "ko": 235,
+          "sub": 26,
+          "dec": 70
+        },
+        "draws": 9
+      }
+    },
+    {
+      "date": "2026-10-24",
+      "red": "azamat-murzakanov",
+      "blue": "dominick-reyes",
+      "redName": "Azamat Murzakanov",
+      "blueName": "Dominick Reyes",
+      "redWon": false,
+      "method": "ko",
+      "ratings": 0.5846,
+      "model": 0.5576,
+      "odds": 0.6502,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 251,
+          "sub": 40,
+          "dec": 192
+        },
+        "b": {
+          "ko": 370,
+          "sub": 23,
+          "dec": 123
+        },
+        "draws": 1
+      }
+    },
+    {
+      "date": "2026-10-24",
+      "red": "aaron-pico",
+      "blue": "losene-keita",
+      "redName": "Aaron Pico",
+      "blueName": "Losene Keita",
+      "redWon": true,
+      "method": "ko",
+      "ratings": 0.8194,
+      "model": 0.7676,
+      "odds": 0.5684,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 303,
+          "sub": 44,
+          "dec": 475
+        },
+        "b": {
+          "ko": 80,
+          "sub": 17,
+          "dec": 81
+        },
+        "draws": 0
+      }
+    },
+    {
+      "date": "2026-10-24",
+      "red": "alexander-volkov",
+      "blue": "rizvan-kuniev",
+      "redName": "Alexander Volkov",
+      "blueName": "Rizvan Kuniev",
+      "redWon": true,
+      "method": "dec",
+      "ratings": 0.4478,
+      "model": 0.4162,
+      "odds": 0.5554,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 374,
+          "sub": 27,
+          "dec": 235
+        },
+        "b": {
+          "ko": 249,
+          "sub": 12,
+          "dec": 103
+        },
+        "draws": 0
+      }
+    },
+    {
+      "date": "2026-10-24",
+      "red": "loneer-kavanagh",
+      "blue": "ramazan-temirov",
+      "redName": "Lone’er Kavanagh",
+      "blueName": "Ramazan Temirov",
+      "redWon": true,
+      "method": "ko",
+      "ratings": 0.57,
+      "model": 0.5852,
+      "odds": 0.5065,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 109,
+          "sub": 31,
+          "dec": 406
+        },
+        "b": {
+          "ko": 202,
+          "sub": 13,
+          "dec": 238
+        },
+        "draws": 1
+      }
+    },
+    {
+      "date": "2026-10-24",
+      "red": "petr-yan",
+      "blue": "merab-dvalishvili",
+      "redName": "Petr Yan",
+      "blueName": "Merab Dvalishvili",
+      "redWon": true,
+      "method": "dec",
+      "ratings": 0.6124,
+      "model": 0.6201,
+      "odds": 0.5873999999999999,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 317,
+          "sub": 91,
+          "dec": 229
+        },
+        "b": {
+          "ko": 76,
+          "sub": 63,
+          "dec": 223
+        },
+        "draws": 1
+      }
+    },
+    {
+      "date": "2026-10-24",
+      "red": "alexander-volkanovski",
+      "blue": "movsar-evloev",
+      "redName": "Alexander Volkanovski",
+      "blueName": "Movsar Evloev",
+      "redWon": true,
+      "method": "ko",
+      "ratings": 0.6533,
+      "model": 0.5495,
+      "odds": 0.5,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 473,
+          "sub": 61,
+          "dec": 173
+        },
+        "b": {
+          "ko": 137,
+          "sub": 37,
+          "dec": 118
+        },
+        "draws": 1
+      }
+    },
+    {
+      "date": "2026-10-31",
+      "red": "lucia-szabova",
+      "blue": "tainara-lisboa",
+      "redName": "Lucia Szabová",
+      "blueName": "Tainara Lisboa",
+      "redWon": true,
+      "method": "ko",
+      "ratings": 0.6185,
+      "model": 0.6866,
+      "odds": 0.8451,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 131,
+          "sub": 73,
+          "dec": 416
+        },
+        "b": {
+          "ko": 40,
+          "sub": 37,
+          "dec": 299
+        },
+        "draws": 4
+      }
+    },
+    {
+      "date": "2026-10-31",
+      "red": "talita-alencar",
+      "blue": "piera-rodriguez",
+      "redName": "Talita Alencar",
+      "blueName": "Piera Rodriguez",
+      "redWon": false,
+      "method": "dec",
+      "ratings": 0.43,
+      "model": 0.4148,
+      "odds": 0.28669999999999995,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 12,
+          "sub": 36,
+          "dec": 253
+        },
+        "b": {
+          "ko": 144,
+          "sub": 29,
+          "dec": 524
+        },
+        "draws": 2
+      }
+    },
+    {
+      "date": "2026-10-31",
+      "red": "nick-klein",
+      "blue": "joseph-kropschot",
+      "redName": "Nick Klein",
+      "blueName": "Joe Kropschot",
+      "redWon": false,
+      "method": "sub",
+      "ratings": 0.4056,
+      "model": 0.3164,
+      "odds": 0.26149999999999995,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 29,
+          "sub": 133,
+          "dec": 138
+        },
+        "b": {
+          "ko": 324,
+          "sub": 147,
+          "dec": 226
+        },
+        "draws": 3
+      }
+    },
+    {
+      "date": "2026-10-31",
+      "red": "zachary-reese",
+      "blue": "mickey-gall",
+      "redName": "Zachary Reese",
+      "blueName": "Mickey Gall",
+      "redWon": true,
+      "method": "dec",
+      "ratings": 0.5697,
+      "model": 0.7002,
+      "odds": 0.7665,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 249,
+          "sub": 92,
+          "dec": 284
+        },
+        "b": {
+          "ko": 78,
+          "sub": 154,
+          "dec": 141
+        },
+        "draws": 2
+      }
+    },
+    {
+      "date": "2026-10-31",
+      "red": "julian-erosa",
+      "blue": "jeongyeong-lee",
+      "redName": "Julian Erosa",
+      "blueName": "JeongYeong Lee",
+      "redWon": true,
+      "method": "ko",
+      "ratings": 0.3016,
+      "model": 0.3595,
+      "odds": 0.4324,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 97,
+          "sub": 33,
+          "dec": 163
+        },
+        "b": {
+          "ko": 297,
+          "sub": 63,
+          "dec": 344
+        },
+        "draws": 3
+      }
+    },
+    {
+      "date": "2026-10-31",
+      "red": "rodrigo-sezinando",
+      "blue": "theodor-berggren",
+      "redName": "Rodrigo Sezinando",
+      "blueName": "Theodor Berggren",
+      "redWon": true,
+      "method": "ko",
+      "ratings": 0.5384,
+      "model": 0.5185,
+      "odds": 0.6126,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 73,
+          "sub": 22,
+          "dec": 299
+        },
+        "b": {
+          "ko": 222,
+          "sub": 39,
+          "dec": 343
+        },
+        "draws": 2
+      }
+    },
+    {
+      "date": "2026-10-31",
+      "red": "francis-marshall",
+      "blue": "dakota-hope",
+      "redName": "Francis Marshall",
+      "blueName": "Dakota Hope",
+      "redWon": false,
+      "method": "dec",
+      "ratings": 0.4491,
+      "model": 0.4846,
+      "odds": 0.6481,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 201,
+          "sub": 90,
+          "dec": 389
+        },
+        "b": {
+          "ko": 170,
+          "sub": 12,
+          "dec": 133
+        },
+        "draws": 5
+      }
+    },
+    {
+      "date": "2026-10-31",
+      "red": "jean-paul-lebosnoyani",
+      "blue": "farman-hasanov",
+      "redName": "Jean-Paul Lebosnoyani",
+      "blueName": "Farman Hasanov",
+      "redWon": true,
+      "method": "ko",
+      "ratings": 0.4806,
+      "model": 0.538,
+      "odds": 0.7179,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 46,
+          "sub": 198,
+          "dec": 165
+        },
+        "b": {
+          "ko": 175,
+          "sub": 26,
+          "dec": 389
+        },
+        "draws": 1
+      }
+    },
+    {
+      "date": "2026-10-31",
+      "red": "yana-santos",
+      "blue": "luana-santos",
+      "redName": "Yana Santos",
+      "blueName": "Luana Santos",
+      "redWon": false,
+      "method": "dec",
+      "ratings": 0.3299,
+      "model": 0.2428,
+      "odds": 0.26359999999999995,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 76,
+          "sub": 13,
+          "dec": 298
+        },
+        "b": {
+          "ko": 66,
+          "sub": 139,
+          "dec": 404
+        },
+        "draws": 4
+      }
+    },
+    {
+      "date": "2026-10-31",
+      "red": "ode-osbourne",
+      "blue": "cody-durden",
+      "redName": "Ode' Osbourne",
+      "blueName": "Cody Durden",
+      "redWon": false,
+      "method": "dec",
+      "ratings": 0.5456,
+      "model": 0.5516,
+      "odds": 0.4769,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 126,
+          "sub": 73,
+          "dec": 412
+        },
+        "b": {
+          "ko": 42,
+          "sub": 57,
+          "dec": 287
+        },
+        "draws": 3
+      }
+    },
+    {
+      "date": "2026-10-31",
+      "red": "randy-brown",
+      "blue": "jacobe-smith",
+      "redName": "Randy Brown",
+      "blueName": "Jacobe Smith",
+      "redWon": false,
+      "method": "dec",
+      "ratings": 0.2821,
+      "model": 0.2486,
+      "odds": 0.30269999999999997,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 129,
+          "sub": 55,
+          "dec": 230
+        },
+        "b": {
+          "ko": 187,
+          "sub": 67,
+          "dec": 328
+        },
+        "draws": 4
+      }
+    },
+    {
+      "date": "2026-10-31",
+      "red": "renato-moicano",
+      "blue": "tom-nolan",
+      "redName": "Renato Moicano",
+      "blueName": "Tom Nolan",
+      "redWon": false,
+      "method": "ko",
+      "ratings": 0.5,
+      "model": 0.3549,
+      "odds": 0.5362,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 156,
+          "sub": 105,
+          "dec": 138
+        },
+        "b": {
+          "ko": 356,
+          "sub": 121,
+          "dec": 124
+        },
+        "draws": 0
+      }
+    },
+    {
+      "date": "2026-11-07",
+      "red": "seokhyeon-ko",
+      "blue": "wellington-turman",
+      "redName": "Seokhyeon Ko",
+      "blueName": "Wellington Turman",
+      "redWon": true,
+      "method": "dec",
+      "ratings": 0.692,
+      "model": 0.7452,
+      "odds": 0.8316,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 200,
+          "sub": 38,
+          "dec": 445
+        },
+        "b": {
+          "ko": 61,
+          "sub": 70,
+          "dec": 184
+        },
+        "draws": 2
+      }
+    },
+    {
+      "date": "2026-11-07",
+      "red": "mantas-kondratavicius",
+      "blue": "andre-petroski",
+      "redName": "Mantas Kondratavičius",
+      "blueName": "Andre Petroski",
+      "redWon": false,
+      "method": "ko",
+      "ratings": 0.578,
+      "model": 0.6678,
+      "odds": 0.731,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 404,
+          "sub": 97,
+          "dec": 201
+        },
+        "b": {
+          "ko": 38,
+          "sub": 79,
+          "dec": 172
+        },
+        "draws": 9
+      }
+    },
+    {
+      "date": "2026-11-07",
+      "red": "jose-delano",
+      "blue": "murtazali-magomedov",
+      "redName": "Jose Delano",
+      "blueName": "Murtazali Magomedov",
+      "redWon": false,
+      "method": "dec",
+      "ratings": 0.5975,
+      "model": 0.5551,
+      "odds": 0.5174,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 480,
+          "sub": 24,
+          "dec": 260
+        },
+        "b": {
+          "ko": 104,
+          "sub": 34,
+          "dec": 96
+        },
+        "draws": 2
+      }
+    },
+    {
+      "date": "2026-11-07",
+      "red": "karine-silva",
+      "blue": "gabriella-fernandes",
+      "redName": "Karine Silva",
+      "blueName": "Gabriella Fernandes",
+      "redWon": true,
+      "method": "dec",
+      "ratings": 0.5258,
+      "model": 0.5351,
+      "odds": 0.6585,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 43,
+          "sub": 220,
+          "dec": 263
+        },
+        "b": {
+          "ko": 56,
+          "sub": 23,
+          "dec": 390
+        },
+        "draws": 5
+      }
+    },
+    {
+      "date": "2026-11-07",
+      "red": "gabriel-lorenco",
+      "blue": "thomas-petersen",
+      "redName": "Gabriel Lorenço",
+      "blueName": "Thomas Petersen",
+      "redWon": false,
+      "method": "ko",
+      "ratings": 0.4807,
+      "model": 0.5516,
+      "odds": 0.4128,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 373,
+          "sub": 25,
+          "dec": 120
+        },
+        "b": {
+          "ko": 114,
+          "sub": 43,
+          "dec": 324
+        },
+        "draws": 1
+      }
+    },
+    {
+      "date": "2026-11-07",
+      "red": "keiichiro-nakamura-0",
+      "blue": "ollie-schmid",
+      "redName": "Keiichiro Nakamura",
+      "blueName": "Ollie Schmid",
+      "redWon": false,
+      "method": "dec",
+      "ratings": 0.526,
+      "model": 0.4946,
+      "odds": 0.7545,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 206,
+          "sub": 19,
+          "dec": 271
+        },
+        "b": {
+          "ko": 126,
+          "sub": 27,
+          "dec": 349
+        },
+        "draws": 2
+      }
+    },
+    {
+      "date": "2026-11-07",
+      "red": "priscila-cachoeira",
+      "blue": "nina-milosevic",
+      "redName": "Priscila Cachoeira",
+      "blueName": "Nina Milošević",
+      "redWon": false,
+      "method": "ko",
+      "ratings": 0.2479,
+      "model": 0.2037,
+      "odds": 0.20530000000000004,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 46,
+          "sub": 8,
+          "dec": 104
+        },
+        "b": {
+          "ko": 541,
+          "sub": 30,
+          "dec": 270
+        },
+        "draws": 1
+      }
+    },
+    {
+      "date": "2026-11-07",
+      "red": "billy-elekana",
+      "blue": "lucas-fernando",
+      "redName": "Billy Elekana",
+      "blueName": "Lucas Fernando",
+      "redWon": false,
+      "method": "dec",
+      "ratings": 0.4555,
+      "model": 0.436,
+      "odds": 0.2648,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 93,
+          "sub": 78,
+          "dec": 184
+        },
+        "b": {
+          "ko": 362,
+          "sub": 37,
+          "dec": 245
+        },
+        "draws": 1
+      }
+    },
+    {
+      "date": "2026-11-07",
+      "red": "davey-grant",
+      "blue": "elijah-smith",
+      "redName": "Davey Grant",
+      "blueName": "Elijah Smith",
+      "redWon": false,
+      "method": "ko",
+      "ratings": 0.3525,
+      "model": 0.1923,
+      "odds": 0.2596,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 62,
+          "sub": 33,
+          "dec": 220
+        },
+        "b": {
+          "ko": 236,
+          "sub": 56,
+          "dec": 391
+        },
+        "draws": 2
+      }
+    },
+    {
+      "date": "2026-11-07",
+      "red": "tatiana-suarez",
+      "blue": "virna-jandiroba",
+      "redName": "Tatiana Suarez",
+      "blueName": "Virna Jandiroba",
+      "redWon": true,
+      "method": "dec",
+      "ratings": 0.6475,
+      "model": 0.6615,
+      "odds": 0.6417,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 40,
+          "sub": 81,
+          "dec": 635
+        },
+        "b": {
+          "ko": 14,
+          "sub": 76,
+          "dec": 152
+        },
+        "draws": 2
+      }
+    },
+    {
+      "date": "2026-11-07",
+      "red": "waldo-cortes-acosta",
+      "blue": "johnny-walker",
+      "redName": "Waldo Cortes Acosta",
+      "blueName": "Johnny Walker",
+      "redWon": false,
+      "method": "ko",
+      "ratings": 0.7505,
+      "model": 0.7158,
+      "odds": 0.6544,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 740,
+          "sub": 33,
+          "dec": 44
+        },
+        "b": {
+          "ko": 102,
+          "sub": 43,
+          "dec": 35
+        },
+        "draws": 3
+      }
+    },
+    {
+      "date": "2026-11-14",
+      "red": "heili-alateng",
+      "blue": "juan-diaz",
+      "redName": "Alatengheili",
+      "blueName": "Juan Diaz",
+      "redWon": false,
+      "method": "dec",
+      "ratings": 0.253,
+      "model": 0.2167,
+      "odds": 0.2055,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 20,
+          "sub": 18,
+          "dec": 123
+        },
+        "b": {
+          "ko": 234,
+          "sub": 137,
+          "dec": 465
+        },
+        "draws": 3
+      }
+    },
+    {
+      "date": "2026-11-14",
+      "red": "macy-chiasson",
+      "blue": "bia-mesquita",
+      "redName": "Macy Chiasson",
+      "blueName": "Bia Mesquita",
+      "redWon": false,
+      "method": "sub",
+      "ratings": 0.4056,
+      "model": 0.4211,
+      "odds": 0.30820000000000003,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 114,
+          "sub": 61,
+          "dec": 415
+        },
+        "b": {
+          "ko": 17,
+          "sub": 179,
+          "dec": 211
+        },
+        "draws": 3
+      }
+    },
+    {
+      "date": "2026-11-14",
+      "red": "jared-gordon",
+      "blue": "melquizael-costa",
+      "redName": "Jared Gordon",
+      "blueName": "Melquizael Costa",
+      "redWon": false,
+      "method": "dec",
+      "ratings": 0.1427,
+      "model": 0.1265,
+      "odds": 0.2254,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 27,
+          "sub": 2,
+          "dec": 25
+        },
+        "b": {
+          "ko": 383,
+          "sub": 172,
+          "dec": 390
+        },
+        "draws": 1
+      }
+    },
+    {
+      "date": "2026-11-14",
+      "red": "donte-johnson",
+      "blue": "cesar-almeida",
+      "redName": "Donte Johnson",
+      "blueName": "Cesar Almeida",
+      "redWon": false,
+      "method": "ko",
+      "ratings": 0.6797,
+      "model": 0.7744,
+      "odds": 0.6498999999999999,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 418,
+          "sub": 34,
+          "dec": 193
+        },
+        "b": {
+          "ko": 198,
+          "sub": 6,
+          "dec": 149
+        },
+        "draws": 2
+      }
+    },
+    {
+      "date": "2026-11-14",
+      "red": "jim-miller",
+      "blue": "terrance-mckinney",
+      "redName": "Jim Miller",
+      "blueName": "Terrance McKinney",
+      "redWon": false,
+      "method": "ko",
+      "ratings": 0.2344,
+      "model": 0.1693,
+      "odds": 0.3431,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 8,
+          "sub": 56,
+          "dec": 52
+        },
+        "b": {
+          "ko": 615,
+          "sub": 131,
+          "dec": 137
+        },
+        "draws": 1
+      }
+    },
+    {
+      "date": "2026-11-14",
+      "red": "drew-dober",
+      "blue": "chris-duncan",
+      "redName": "Drew Dober",
+      "blueName": "Chris Duncan",
+      "redWon": false,
+      "method": "dec",
+      "ratings": 0.319,
+      "model": 0.2995,
+      "odds": 0.3712,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 86,
+          "sub": 14,
+          "dec": 141
+        },
+        "b": {
+          "ko": 342,
+          "sub": 88,
+          "dec": 328
+        },
+        "draws": 1
+      }
+    },
+    {
+      "date": "2026-11-14",
+      "red": "stephen-thompson",
+      "blue": "charles-radtke",
+      "redName": "Stephen Thompson",
+      "blueName": "Charles Radtke",
+      "redWon": true,
+      "method": "ko",
+      "ratings": 0.4353,
+      "model": 0.2593,
+      "odds": 0.5399,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 271,
+          "sub": 37,
+          "dec": 289
+        },
+        "b": {
+          "ko": 74,
+          "sub": 27,
+          "dec": 300
+        },
+        "draws": 2
+      }
+    },
+    {
+      "date": "2026-11-14",
+      "red": "bilal-hasan",
+      "blue": "luis-gurule",
+      "redName": "Bilal Hasan",
+      "blueName": "Luis Gurule",
+      "redWon": false,
+      "method": "dec",
+      "ratings": 0.6486,
+      "model": 0.7101,
+      "odds": 0.8681,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 426,
+          "sub": 26,
+          "dec": 316
+        },
+        "b": {
+          "ko": 64,
+          "sub": 22,
+          "dec": 142
+        },
+        "draws": 4
+      }
+    },
+    {
+      "date": "2026-11-14",
+      "red": "caio-borralho",
+      "blue": "yousri-belgaroui",
+      "redName": "Caio Borralho",
+      "blueName": "Yousri Belgaroui",
+      "redWon": true,
+      "method": "dec",
+      "ratings": 0.834,
+      "model": 0.8008,
+      "odds": 0.5867,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 313,
+          "sub": 90,
+          "dec": 327
+        },
+        "b": {
+          "ko": 158,
+          "sub": 12,
+          "dec": 100
+        },
+        "draws": 0
+      }
+    },
+    {
+      "date": "2026-11-14",
+      "red": "kayla-harrison",
+      "blue": "amanda-nunes",
+      "redName": "Kayla Harrison",
+      "blueName": "Amanda Nunes",
+      "redWon": true,
+      "method": "sub",
+      "ratings": 0.9737,
+      "model": 0.9546,
+      "odds": 0.5883,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 550,
+          "sub": 156,
+          "dec": 257
+        },
+        "b": {
+          "ko": 12,
+          "sub": 2,
+          "dec": 22
+        },
+        "draws": 1
+      }
+    },
+    {
+      "date": "2026-11-14",
+      "red": "ciryl-gane",
+      "blue": "josh-hokit",
+      "redName": "Ciryl Gane",
+      "blueName": "Josh Hokit",
+      "redWon": true,
+      "method": "dec",
+      "ratings": 0.6181,
+      "model": 0.4911,
+      "odds": 0.6502,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 728,
+          "sub": 102,
+          "dec": 15
+        },
+        "b": {
+          "ko": 121,
+          "sub": 21,
+          "dec": 10
+        },
+        "draws": 3
+      }
+    },
+    {
+      "date": "2026-11-21",
+      "red": "nikolas-motta",
+      "blue": "dom-mar-fan",
+      "redName": "Nikolas Motta",
+      "blueName": "Dom Mar Fan",
+      "redWon": false,
+      "method": "dec",
+      "ratings": 0.4118,
+      "model": 0.2442,
+      "odds": 0.393,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 141,
+          "sub": 24,
+          "dec": 170
+        },
+        "b": {
+          "ko": 180,
+          "sub": 47,
+          "dec": 436
+        },
+        "draws": 2
+      }
+    },
+    {
+      "date": "2026-11-21",
+      "red": "jake-matthews",
+      "blue": "tahir-abdullayev",
+      "redName": "Jake Matthews",
+      "blueName": "Tahir Abdullayev",
+      "redWon": false,
+      "method": "dec",
+      "ratings": 0.4807,
+      "model": 0.4434,
+      "odds": 0.6899,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 111,
+          "sub": 94,
+          "dec": 360
+        },
+        "b": {
+          "ko": 36,
+          "sub": 4,
+          "dec": 391
+        },
+        "draws": 4
+      }
+    },
+    {
+      "date": "2026-11-21",
+      "red": "amir-albazi",
+      "blue": "alessandro-costa",
+      "redName": "Amir Albazi",
+      "blueName": "Alessandro Costa",
+      "redWon": true,
+      "method": "sub",
+      "ratings": 0.8038,
+      "model": 0.7418,
+      "odds": 0.49550000000000005,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 170,
+          "sub": 146,
+          "dec": 568
+        },
+        "b": {
+          "ko": 22,
+          "sub": 8,
+          "dec": 86
+        },
+        "draws": 0
+      }
+    },
+    {
+      "date": "2026-11-21",
+      "red": "shamil-gaziev",
+      "blue": "tallison-teixeira",
+      "redName": "Shamil Gaziev",
+      "blueName": "Tallison Teixeira",
+      "redWon": false,
+      "method": "dec",
+      "ratings": 0.4367,
+      "model": 0.3194,
+      "odds": 0.6374,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 97,
+          "sub": 21,
+          "dec": 127
+        },
+        "b": {
+          "ko": 567,
+          "sub": 8,
+          "dec": 177
+        },
+        "draws": 3
+      }
+    },
+    {
+      "date": "2026-11-21",
+      "red": "aleksandre-topuria",
+      "blue": "santiago-luna",
+      "redName": "Aleksandre Topuria",
+      "blueName": "Santiago Luna",
+      "redWon": false,
+      "method": "dec",
+      "ratings": 0.4807,
+      "model": 0.3906,
+      "odds": 0.7126,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 59,
+          "sub": 17,
+          "dec": 195
+        },
+        "b": {
+          "ko": 262,
+          "sub": 53,
+          "dec": 412
+        },
+        "draws": 2
+      }
+    },
+    {
+      "date": "2026-11-21",
+      "red": "jared-cannonier",
+      "blue": "ikram-aliskerov",
+      "redName": "Jared Cannonier",
+      "blueName": "Ikram Aliskerov",
+      "redWon": false,
+      "method": "dec",
+      "ratings": 0.253,
+      "model": 0.1985,
+      "odds": 0.2813,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 71,
+          "sub": 23,
+          "dec": 85
+        },
+        "b": {
+          "ko": 385,
+          "sub": 123,
+          "dec": 313
+        },
+        "draws": 0
+      }
+    },
+    {
+      "date": "2026-11-21",
+      "red": "kyoji-horiguchi",
+      "blue": "asu-almabayev",
+      "redName": "Kyoji Horiguchi",
+      "blueName": "Asu Almabayev",
+      "redWon": true,
+      "method": "dec",
+      "ratings": 0.5384,
+      "model": 0.4913,
+      "odds": 0.6376999999999999,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 192,
+          "sub": 63,
+          "dec": 390
+        },
+        "b": {
+          "ko": 13,
+          "sub": 88,
+          "dec": 254
+        },
+        "draws": 0
+      }
+    },
+    {
+      "date": "2026-11-21",
+      "red": "dan-hooker",
+      "blue": "brian-ortega",
+      "redName": "Dan Hooker",
+      "blueName": "Brian Ortega",
+      "redWon": true,
+      "method": "dec",
+      "ratings": 0.5127,
+      "model": 0.6209,
+      "odds": 0.6408,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 333,
+          "sub": 61,
+          "dec": 319
+        },
+        "b": {
+          "ko": 95,
+          "sub": 59,
+          "dec": 133
+        },
+        "draws": 0
+      }
+    },
+    {
+      "date": "2026-11-21",
+      "red": "aljamain-sterling",
+      "blue": "kevin-vallejos",
+      "redName": "Aljamain Sterling",
+      "blueName": "Kevin Vallejos",
+      "redWon": false,
+      "method": "dec",
+      "ratings": 0.5975,
+      "model": 0.4066,
+      "odds": 0.4653,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 183,
+          "sub": 116,
+          "dec": 396
+        },
+        "b": {
+          "ko": 172,
+          "sub": 9,
+          "dec": 121
+        },
+        "draws": 3
+      }
+    },
+    {
+      "date": "2026-11-21",
+      "red": "jiri-prochazka",
+      "blue": "navajo-stirling",
+      "redName": "Jiří Procházka",
+      "blueName": "Navajo Stirling",
+      "redWon": false,
+      "method": "ko",
+      "ratings": 0.3525,
+      "model": 0.3144,
+      "odds": 0.3498,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 191,
+          "sub": 31,
+          "dec": 48
+        },
+        "b": {
+          "ko": 641,
+          "sub": 28,
+          "dec": 61
+        },
+        "draws": 0
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "red": "pavel-andrusca",
+      "blue": "mahammadali-osmanli",
+      "redName": "Pavel Andrusca",
+      "blueName": "Mahammadali Osmanli",
+      "redWon": true,
+      "method": "dec",
+      "ratings": 0.5697,
+      "model": 0.5312,
+      "odds": 0.5552,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 59,
+          "sub": 98,
+          "dec": 266
+        },
+        "b": {
+          "ko": 132,
+          "sub": 45,
+          "dec": 399
+        },
+        "draws": 1
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "red": "bruno-silva",
+      "blue": "jafel-filho",
+      "redName": "Bruno Silva",
+      "blueName": "Jafel Filho",
+      "redWon": false,
+      "method": "sub",
+      "ratings": 0.3413,
+      "model": 0.3293,
+      "odds": 0.4387,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 66,
+          "sub": 11,
+          "dec": 119
+        },
+        "b": {
+          "ko": 45,
+          "sub": 370,
+          "dec": 387
+        },
+        "draws": 2
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "red": "mateusz-rebecki",
+      "blue": "elves-brener",
+      "redName": "Mateusz Rębecki",
+      "blueName": "Elves Brener",
+      "redWon": false,
+      "method": "ko",
+      "ratings": 0.5456,
+      "model": 0.4838,
+      "odds": 0.5565,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 129,
+          "sub": 56,
+          "dec": 239
+        },
+        "b": {
+          "ko": 197,
+          "sub": 37,
+          "dec": 340
+        },
+        "draws": 2
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "red": "abdul-hussein",
+      "blue": "hecher-sosa",
+      "redName": "Abdul Hussein",
+      "blueName": "Hecher Sosa",
+      "redWon": true,
+      "method": "dec",
+      "ratings": 0.4154,
+      "model": 0.4559,
+      "odds": 0.6532,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 69,
+          "sub": 139,
+          "dec": 111
+        },
+        "b": {
+          "ko": 220,
+          "sub": 78,
+          "dec": 380
+        },
+        "draws": 3
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "red": "magomed-tuchalov",
+      "blue": "ion-cutelaba",
+      "redName": "Magomed Tuchalov",
+      "blueName": "Ion Cutelaba",
+      "redWon": true,
+      "method": "dec",
+      "ratings": 0.6533,
+      "model": 0.7017,
+      "odds": 0.6272,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 125,
+          "sub": 149,
+          "dec": 329
+        },
+        "b": {
+          "ko": 82,
+          "sub": 47,
+          "dec": 267
+        },
+        "draws": 1
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "red": "levan-chokheli",
+      "blue": "islam-dulatov",
+      "redName": "Levan Chokheli",
+      "blueName": "Islam Dulatov",
+      "redWon": true,
+      "method": "dec",
+      "ratings": 0.4806,
+      "model": 0.5953,
+      "odds": 0.40659999999999996,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 293,
+          "sub": 11,
+          "dec": 71
+        },
+        "b": {
+          "ko": 529,
+          "sub": 13,
+          "dec": 82
+        },
+        "draws": 1
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "red": "luke-riley",
+      "blue": "gabriel-santos",
+      "redName": "Luke Riley",
+      "blueName": "Gabriel Santos",
+      "redWon": true,
+      "method": "dec",
+      "ratings": 0.4025,
+      "model": 0.5574,
+      "odds": 0.5366,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 194,
+          "sub": 26,
+          "dec": 147
+        },
+        "b": {
+          "ko": 116,
+          "sub": 181,
+          "dec": 332
+        },
+        "draws": 4
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "red": "ian-machado-garry",
+      "blue": "yaroslav-amosov",
+      "redName": "Ian Machado Garry",
+      "blueName": "Yaroslav Amosov",
+      "redWon": true,
+      "method": "ko",
+      "ratings": 0.6701,
+      "model": 0.6918,
+      "odds": 0.5772,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 433,
+          "sub": 45,
+          "dec": 349
+        },
+        "b": {
+          "ko": 25,
+          "sub": 60,
+          "dec": 87
+        },
+        "draws": 1
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "red": "israel-adesanya",
+      "blue": "roman-kopylov",
+      "redName": "Israel Adesanya",
+      "blueName": "Roman Kopylov",
+      "redWon": false,
+      "method": "dec",
+      "ratings": 0.8945,
+      "model": 0.8365,
+      "odds": 0.5978,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 884,
+          "sub": 73,
+          "dec": 24
+        },
+        "b": {
+          "ko": 17,
+          "sub": 2,
+          "dec": 0
+        },
+        "draws": 0
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "red": "angela-hill",
+      "blue": "shanelle-dyer",
+      "redName": "Angela Hill",
+      "blueName": "Shanelle Dyer",
+      "redWon": true,
+      "method": "dec",
+      "ratings": 0.6533,
+      "model": 0.4136,
+      "odds": 0.2829,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 165,
+          "sub": 52,
+          "dec": 423
+        },
+        "b": {
+          "ko": 146,
+          "sub": 8,
+          "dec": 200
+        },
+        "draws": 6
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "red": "malcolm-wellmaker",
+      "blue": "john-yannis",
+      "redName": "Malcolm Wellmaker",
+      "blueName": "John Yannis",
+      "redWon": false,
+      "method": "dec",
+      "ratings": 0.4303,
+      "model": 0.4418,
+      "odds": 0.5905,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 280,
+          "sub": 14,
+          "dec": 220
+        },
+        "b": {
+          "ko": 187,
+          "sub": 12,
+          "dec": 285
+        },
+        "draws": 2
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "red": "jacqueline-cavalcanti",
+      "blue": "michelle-montague",
+      "redName": "Jacqueline Cavalcanti",
+      "blueName": "Michelle Montague",
+      "redWon": false,
+      "method": "sub",
+      "ratings": 0.5257,
+      "model": 0.5619,
+      "odds": 0.4095,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 159,
+          "sub": 51,
+          "dec": 378
+        },
+        "b": {
+          "ko": 12,
+          "sub": 7,
+          "dec": 386
+        },
+        "draws": 7
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "red": "chris-gutierrez",
+      "blue": "cody-haddon",
+      "redName": "Chris Gutierrez",
+      "blueName": "Cody Haddon",
+      "redWon": false,
+      "method": "sub",
+      "ratings": 0.3876,
+      "model": 0.2193,
+      "odds": 0.2477,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 154,
+          "sub": 21,
+          "dec": 214
+        },
+        "b": {
+          "ko": 319,
+          "sub": 26,
+          "dec": 265
+        },
+        "draws": 1
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "red": "kyler-phillips",
+      "blue": "ethyn-ewing",
+      "redName": "Kyler Phillips",
+      "blueName": "Ethyn Ewing",
+      "redWon": false,
+      "method": "dec",
+      "ratings": 0.347,
+      "model": 0.334,
+      "odds": 0.30069999999999997,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 133,
+          "sub": 48,
+          "dec": 307
+        },
+        "b": {
+          "ko": 227,
+          "sub": 23,
+          "dec": 260
+        },
+        "draws": 2
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "red": "king-green",
+      "blue": "jared-gordon",
+      "redName": "King Green",
+      "blueName": "Jared Gordon",
+      "redWon": false,
+      "method": "dec",
+      "ratings": 0.4807,
+      "model": 0.4434,
+      "odds": 0.6597,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 237,
+          "sub": 38,
+          "dec": 254
+        },
+        "b": {
+          "ko": 258,
+          "sub": 26,
+          "dec": 185
+        },
+        "draws": 2
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "red": "brandon-moreno",
+      "blue": "charles-johnson",
+      "redName": "Brandon Moreno",
+      "blueName": "Charles Johnson",
+      "redWon": true,
+      "method": "dec",
+      "ratings": 0.8858,
+      "model": 0.8656,
+      "odds": 0.6871,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 282,
+          "sub": 147,
+          "dec": 513
+        },
+        "b": {
+          "ko": 17,
+          "sub": 4,
+          "dec": 35
+        },
+        "draws": 2
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "red": "alex-pereira",
+      "blue": "sergei-pavlovich",
+      "redName": "Alex Pereira",
+      "blueName": "Sergei Pavlovich",
+      "redWon": true,
+      "method": "ko",
+      "ratings": 0.5823,
+      "model": 0.5147,
+      "odds": 0.3953,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 207,
+          "sub": 34,
+          "dec": 130
+        },
+        "b": {
+          "ko": 497,
+          "sub": 14,
+          "dec": 115
+        },
+        "draws": 3
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "red": "charles-oliveira",
+      "blue": "diego-lopes",
+      "redName": "Charles Oliveira",
+      "blueName": "Diego Lopes",
+      "redWon": false,
+      "method": "ko",
+      "ratings": 0.4807,
+      "model": 0.4168,
+      "odds": 0.5808,
+      "sim": {
+        "fights": 1000,
+        "a": {
+          "ko": 55,
+          "sub": 343,
+          "dec": 47
+        },
+        "b": {
+          "ko": 209,
+          "sub": 185,
+          "dec": 160
+        },
+        "draws": 1
+      }
+    }
+  ]
 }

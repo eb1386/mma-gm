@@ -20,7 +20,12 @@ test.beforeEach(async ({ page }) => {
 
 test.afterEach(() => {
   // A console error on the happy path is a release blocker.
-  const ignorable = consoleErrors.filter((e) => !e.includes('favicon') && !e.includes('manifest'));
+  // Safari reports a request that was cut off by leaving the page as an error, in these words.
+  // The landing screen's optional cards file is the one request a test leaves behind that way
+  // (a test that opens the landing screen and goes straight elsewhere); the screen itself treats
+  // a missing cards file as nothing to show.
+  const leftBehind = (e: string) => e.includes('/data/cards.json') && e.includes('access control checks');
+  const ignorable = consoleErrors.filter((e) => !e.includes('favicon') && !e.includes('manifest') && !leftBehind(e));
   expect(ignorable, `console errors: ${ignorable.join(' | ')}`).toEqual([]);
 });
 

@@ -11,7 +11,7 @@
     "dev": "vite",
     "build": "tsc -b && vite build && vite-node tools/build-pages.ts",
     "cards": "vite-node tools/build-cards.ts",
-    "predict": "node tools/ingest/history.mjs && vite-node tools/build-fight-history.ts && vite-node tools/backtest-predictor.ts && vite-node tools/build-cards.ts",
+    "predict": "node tools/ingest/history.mjs && node tools/ingest/odds.mjs && vite-node tools/build-fight-history.ts && vite-node tools/backtest-predictor.ts --engine && vite-node tools/build-cards.ts",
     "preview": "vite preview",
     "test": "vitest run",
     "test:fast": "VITEST_TIER=fast vitest run",

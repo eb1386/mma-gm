@@ -110,6 +110,7 @@ export function PredictionsPage() {
   const cards = [...(file?.cards ?? [])].sort((a, b) => (a.date < b.date ? -1 : 1));
   const card = cards.find((c) => c.slug === slug) ?? cards[0] ?? null;
   const record = file?.trackRecord ?? null;
+  const settled = file?.settled ?? [];
 
   return (
     <div className="main">
@@ -201,8 +202,35 @@ export function PredictionsPage() {
               <DataTable rows={cornerRows(card)} columns={cornerColumns(t)} rowKey={(r) => r.key} initialSort="win" />
             </Panel>
 
+            {settled.length > 0 && (
+              <Panel title={t('pred.past')} flush>
+                <p className="small dim" style={{ padding: '7px 9px 0', margin: 0 }}>
+                  {t('pred.past.sum', {
+                    cards: settled.length,
+                    right: settled.reduce((n, c) => n + c.right, 0),
+                    total: settled.reduce((n, c) => n + c.total, 0),
+                  })}
+                </p>
+                <DataTable
+                  rows={settled}
+                  rowKey={(c) => c.slug}
+                  columns={[
+                    { key: 'date', label: t('pred.past.date'), sort: (c) => c.date, render: (c) => dateIn(locale, c.date) },
+                    { key: 'name', label: t('pred.past.card'), sort: (c) => c.name, render: (c) => c.name },
+                    {
+                      key: 'right',
+                      label: t('pred.past.right'),
+                      numeric: true,
+                      sort: (c) => c.right / c.total,
+                      render: (c) => t('pred.past.of', { right: c.right, total: c.total }),
+                    },
+                  ]}
+                />
+              </Panel>
+            )}
+
             <Panel title={t('pred.made')}>
-              <p>{t('pred.made1', { game: GAME_NAME, n: file!.fightsPerBout.toLocaleString(DATE_TAG[locale]) })}</p>
+              <p>{t('pred.made1', { game: GAME_NAME })}</p>
               {record && (
                 <p>
                   {t('pred.made2', {
@@ -210,6 +238,15 @@ export function PredictionsPage() {
                     from: dateIn(locale, record.from),
                     to: dateIn(locale, record.to),
                     accuracy: pct(record.accuracy),
+                  })}
+                </p>
+              )}
+              {record?.market && (
+                <p>
+                  {t(`pred.market.${record.market.verdict}`, {
+                    fights: record.market.fights,
+                    odds: pct(record.market.oddsAccuracy),
+                    model: pct(record.market.modelAccuracy),
                   })}
                 </p>
               )}

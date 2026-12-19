@@ -1,4 +1,5 @@
 import type { DivisionId } from '../config/divisions';
+import type { RealFight } from '../predict/history';
 import type { BoutPrediction } from '../predict/model';
 import { dataBase } from './snapshot';
 
@@ -39,15 +40,69 @@ export interface TrackRecord {
   accuracy: number;
   from: string;
   to: string;
+  /** The closing betting line and the model on the same fights, when the odds are on record. */
+  market?: { fights: number; oddsAccuracy: number; modelAccuracy: number; verdict: 'ahead' | 'level' | 'behind' } | null;
+}
+
+/** A card's picks as they stood the last time they were published before the card was fought. */
+export interface PublishedCard {
+  slug: string;
+  name: string;
+  date: string;
+  publishedAt: string;
+  bouts: { aId: string; bId: string; aName: string; bName: string; winA: number }[];
+}
+
+export interface SettledBout {
+  aName: string;
+  bName: string;
+  /** Who was picked, and the chance they were given. */
+  pick: string;
+  win: number;
+  winner: string;
+  right: boolean;
+}
+
+/** A published card after it was fought: every pick against what happened. */
+export interface SettledCard {
+  slug: string;
+  name: string;
+  date: string;
+  right: number;
+  total: number;
+  bouts: SettledBout[];
+}
+
+/**
+ * Marks a published card against the real results.
+ *
+ * Only bouts that were fought as announced and had a winner count: a bout that fell off the card,
+ * a late replacement, a draw or a no contest is left out of both the picks right and the total,
+ * because no pick was made on the fight that happened. Returns null until the card has a result.
+ */
+export function settleCard(card: PublishedCard, fights: RealFight[]): SettledCard | null {
+  const slugOf = (id: string) => id.replace(/^ufc-/, '');
+  const onCard = fights.filter((f) => f.event === card.slug);
+  const bouts: SettledBout[] = [];
+  for (const b of card.bouts) {
+    const pair = [slugOf(b.aId), slugOf(b.bId)];
+    const f = onCard.find((x) => pair.includes(x.red) && pair.includes(x.blue));
+    if (!f || (f.winner !== 'red' && f.winner !== 'blue')) continue;
+    const aWon = (f.winner === 'red' ? f.red : f.blue) === pair[0];
+    const pickA = b.winA >= 0.5;
+    bouts.push({ aName: b.aName, bName: b.bName, pick: pickA ? b.aName : b.bName, win: pickA ? b.winA : 1 - b.winA, winner: aWon ? b.aName : b.bName, right: pickA === aWon });
+  }
+  if (!bouts.length) return null;
+  return { slug: card.slug, name: card.name, date: card.date, right: bouts.filter((b) => b.right).length, total: bouts.length, bouts };
 }
 
 export interface CardsFile {
   generatedAt: string;
   snapshotDate: string;
-  /** Simulated fights per bout behind the split between knockout, submission and decision. */
-  fightsPerBout: number;
   trackRecord: TrackRecord | null;
   cards: SimulatedCard[];
+  /** Cards these predictions were published for and that have since been fought, newest first. */
+  settled?: SettledCard[];
 }
 
 /** The first card that has not happened yet, or null. Dates are compared as plain ISO days. */

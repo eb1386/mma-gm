@@ -62,9 +62,21 @@ const en = {
   'method.dec': 'decision',
   'pred.made': 'How these are made',
   'pred.made1':
-    "Who wins comes from the gap between the two fighters' ratings in {game}, their ages and how long each has been out, turned into a chance by a curve fitted to real results. How it ends comes from fighting each bout {n} times in the game's fight engine.",
+    "Who wins comes from the gap between the two fighters' ratings in {game}, their ages and how long each has been out, turned into a chance by a curve fitted to real results. How it ends comes from the two fighters' real records: how each one's wins and the other's losses have ended, set against what is usual in the weight class.",
   'pred.made2':
     'Checked against {fights} real fights from {from} to {to}, each one called with ratings made before it was fought, the pick won {accuracy} of the time. Nobody calls this sport much better than two fights in three, so expect the pick to be wrong about that often.',
+  'pred.market.level':
+    'On the {fights} of those fights that had closing betting odds on record, the favourite in the odds won {odds} and this model\'s pick won {model}. Over this many fights that gap is within chance, so the fair reading is that the two are level, not that this beats the line.',
+  'pred.market.ahead':
+    'On the {fights} of those fights that had closing betting odds on record, the favourite in the odds won {odds} and this model\'s pick won {model}, a gap wider than chance usually gives on this many fights.',
+  'pred.market.behind':
+    'On the {fights} of those fights that had closing betting odds on record, the favourite in the odds won {odds} and this model\'s pick won {model}. The betting line was the better forecast.',
+  'pred.past': 'How the published picks went',
+  'pred.past.sum': 'Across the {cards} cards fought since these predictions were first published, the pick won {right} of {total} fights. Each card is marked against what was published before it was fought.',
+  'pred.past.date': 'Date',
+  'pred.past.card': 'Card',
+  'pred.past.right': 'Picks right',
+  'pred.past.of': '{right} of {total}',
   'pred.made3':
     "Ratings are this game's own model values as of {date}, not measurements of a real person. Bouts are as announced on that date and can change. This is a game's opinion, not a betting line and not advice.",
 };
@@ -112,9 +124,21 @@ const pt: Record<StringKey, string> = {
   'method.dec': 'decisão',
   'pred.made': 'Como isto é feito',
   'pred.made1':
-    'Quem vence vem da diferença entre as avaliações dos dois lutadores no {game}, da idade de cada um e de quanto tempo cada um está parado, transformada em chance por uma curva ajustada a resultados reais. Como a luta termina vem de simular cada luta {n} vezes no motor de lutas do jogo.',
+    'Quem vence vem da diferença entre as avaliações dos dois lutadores no {game}, da idade de cada um e de quanto tempo cada um está parado, transformada em chance por uma curva ajustada a resultados reais. Como a luta termina vem do histórico real dos dois lutadores: como terminaram as vitórias de um e as derrotas do outro, comparado com o que é habitual na categoria.',
   'pred.made2':
     'Conferido em {fights} lutas reais de {from} a {to}, cada uma prevista com avaliações feitas antes da luta, o palpite acertou {accuracy} das vezes. Ninguém acerta este esporte muito além de duas lutas em cada três, então espere que o palpite erre mais ou menos nessa proporção.',
+  'pred.market.level':
+    'Nas {fights} dessas lutas que tinham cotações de fechamento registradas, o favorito das cotações venceu {odds} e o palpite deste modelo venceu {model}. Em tão poucas lutas essa diferença está dentro do acaso, então a leitura justa é que os dois estão empatados, não que isto supera as cotações.',
+  'pred.market.ahead':
+    'Nas {fights} dessas lutas que tinham cotações de fechamento registradas, o favorito das cotações venceu {odds} e o palpite deste modelo venceu {model}, uma diferença maior do que o acaso costuma dar em tantas lutas.',
+  'pred.market.behind':
+    'Nas {fights} dessas lutas que tinham cotações de fechamento registradas, o favorito das cotações venceu {odds} e o palpite deste modelo venceu {model}. As cotações foram a melhor previsão.',
+  'pred.past': 'Como foram os palpites publicados',
+  'pred.past.sum': 'Nos {cards} cards disputados desde que estas previsões começaram a ser publicadas, o palpite acertou {right} de {total} lutas. Cada card é conferido com o que foi publicado antes das lutas.',
+  'pred.past.date': 'Data',
+  'pred.past.card': 'Card',
+  'pred.past.right': 'Palpites certos',
+  'pred.past.of': '{right} de {total}',
   'pred.made3':
     'As avaliações são valores do modelo do próprio jogo em {date}, não medidas de uma pessoa real. As lutas são as anunciadas nessa data e podem mudar. Isto é a opinião de um jogo, não uma cotação de apostas nem uma recomendação.',
 };
@@ -160,9 +184,21 @@ const es: Record<StringKey, string> = {
   'method.dec': 'decisión',
   'pred.made': 'Cómo se hacen',
   'pred.made1':
-    'Quién gana sale de la diferencia entre las valoraciones de los dos peleadores en {game}, de la edad de cada uno y de cuánto tiempo lleva sin pelear, convertida en probabilidad por una curva ajustada a resultados reales. Cómo termina sale de simular cada pelea {n} veces en el motor de combate del juego.',
+    'Quién gana sale de la diferencia entre las valoraciones de los dos peleadores en {game}, de la edad de cada uno y de cuánto tiempo lleva sin pelear, convertida en probabilidad por una curva ajustada a resultados reales. Cómo termina sale del historial real de los dos peleadores: cómo terminaron las victorias de uno y las derrotas del otro, comparado con lo habitual en la división.',
   'pred.made2':
     'Comprobado con {fights} peleas reales del {from} al {to}, cada una pronosticada con valoraciones hechas antes de la pelea, el pronóstico acertó el {accuracy} de las veces. Nadie acierta este deporte mucho más allá de dos peleas de cada tres, así que espera que el pronóstico falle más o menos en esa proporción.',
+  'pred.market.level':
+    'En las {fights} de esas peleas que tenían cuotas de cierre registradas, el favorito de las cuotas ganó el {odds} y el pronóstico de este modelo acertó el {model}. Con tan pocas peleas esa diferencia entra dentro del azar, así que la lectura justa es que los dos están a la par, no que esto supere a las cuotas.',
+  'pred.market.ahead':
+    'En las {fights} de esas peleas que tenían cuotas de cierre registradas, el favorito de las cuotas ganó el {odds} y el pronóstico de este modelo acertó el {model}, una diferencia mayor de la que suele dar el azar con tantas peleas.',
+  'pred.market.behind':
+    'En las {fights} de esas peleas que tenían cuotas de cierre registradas, el favorito de las cuotas ganó el {odds} y el pronóstico de este modelo acertó el {model}. Las cuotas fueron el mejor pronóstico.',
+  'pred.past': 'Cómo salieron los pronósticos publicados',
+  'pred.past.sum': 'En las {cards} carteleras disputadas desde que se publican estos pronósticos, el pronóstico acertó {right} de {total} peleas. Cada cartelera se compara con lo publicado antes de las peleas.',
+  'pred.past.date': 'Fecha',
+  'pred.past.card': 'Cartelera',
+  'pred.past.right': 'Aciertos',
+  'pred.past.of': '{right} de {total}',
   'pred.made3':
     'Las valoraciones son valores del modelo del propio juego al {date}, no mediciones de una persona real. Las peleas son las anunciadas en esa fecha y pueden cambiar. Esto es la opinión de un juego, no una cuota de apuestas ni un consejo.',
 };

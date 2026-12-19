@@ -1,4 +1,5 @@
 import calibration from './calibration.json';
+import type { MethodCalibration } from './method';
 
 /**
  * Who wins a real fight.
@@ -8,6 +9,7 @@ import calibration from './calibration.json';
  * fights held after the ratings were made, the fighter it gave better than four in five won about
  * three in four. A prediction only has to say who wins and how often, so it is one calibrated
  * curve over the gap between the two fighters' ratings, fitted to and scored on real results.
+ * How the fight ends is a second question with its own answer, in method.ts.
  *
  * Other factors are let in by test, not by taste. tools/backtest-predictor.ts tries each candidate
  * (age, reach, height, layoff, recent form, a results rating built from who beat whom, the corner a
@@ -78,12 +80,27 @@ export interface Calibration {
   logLoss: number;
   /** The same two measures for the game engine's own odds on the same fights, when it was run. */
   engine: { accuracy: number; logLoss: number; fights: number } | null;
+  /**
+   * The closing betting line and the model, scored on the same fights: the scored fights that had
+   * a line on record. `verdict` is 'ahead' or 'behind' only when nearly every resampling of those
+   * fights agrees; otherwise 'level', which is the honest word for a difference chance could give.
+   */
+  market: {
+    fights: number;
+    odds: { accuracy: number; logLoss: number };
+    model: { accuracy: number; logLoss: number };
+    verdict: 'ahead' | 'level' | 'behind';
+    methods?: { fights: number; odds: { logLoss: number; exact: number }; model: { logLoss: number; exact: number }; distance: { odds: number; model: number } };
+  } | null;
+  /** How a fight ends, read off the fighters' records. See method.ts. */
+  method: MethodCalibration;
   from: string;
   to: string;
   builtAt: string;
 }
 
-export const CALIBRATION = calibration as Calibration;
+// Read as unknown first: a JSON import types its pairs as arrays of any length.
+export const CALIBRATION = calibration as unknown as Calibration;
 
 /** Chance that the first fighter wins. */
 export function winProbability(a: CornerFacts, b: CornerFacts, c: Calibration = CALIBRATION): number {
@@ -115,11 +132,13 @@ export interface BoutPrediction {
 const MIX_CONFIDENCE = 40;
 
 /**
- * Puts the two halves together: who wins from the calibrated curve, how from the fight engine.
+ * Who wins from the calibrated curve, how from the fight engine's simulated fights.
  *
- * `simA` and `simB` are how each fighter's simulated wins ended. The engine's split between
- * knockout, submission and decision holds up against real results where its win odds do not, so
- * each fighter's wins are divided the way the engine divided them. A heavy underdog wins too few
+ * This was the published form of a prediction until the engine's split was scored against real
+ * fights and the betting line, and lost to both and to a fighter's own record (see method.ts,
+ * which replaced it). It is kept so tools/backtest-predictor.ts can go on showing that comparison.
+ *
+ * `simA` and `simB` are how each fighter's simulated wins ended. A heavy underdog wins too few
  * simulated fights for their own split to mean much, so it is pulled toward the split of the whole
  * matchup in proportion to how few there are.
  */

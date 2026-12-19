@@ -1,0 +1,266 @@
+{
+ "cards": {
+  "ufc-fight-night-january-16-2027": {
+   "slug": "ufc-fight-night-january-16-2027",
+   "name": "UFC Fight Night: Rodriguez vs Garcia",
+   "date": "2027-01-16",
+   "publishedAt": "2026-12-19T00:03:19.911Z",
+   "bouts": [
+    {
+     "aId": "ufc-yair-rodriguez",
+     "bId": "ufc-steve-garcia",
+     "aName": "Yair Rodriguez",
+     "bName": "Steve Garcia",
+     "winA": 0.2995
+    },
+    {
+     "aId": "ufc-daniel-rodriguez",
+     "bId": "ufc-roberto-soldic",
+     "aName": "Daniel Rodriguez",
+     "bName": "Roberto Soldić",
+     "winA": 0.5045
+    },
+    {
+     "aId": "ufc-bruno-korea-0",
+     "bId": "ufc-ignacio-bahamondes",
+     "aName": "Chidi Njokuani",
+     "bName": "Ignacio Bahamondes",
+     "winA": 0.3626
+    },
+    {
+     "aId": "ufc-geoff-neal",
+     "bId": "ufc-chris-curtis",
+     "aName": "Geoff Neal",
+     "bName": "Chris Curtis",
+     "winA": 0.7035
+    },
+    {
+     "aId": "ufc-diego-ferreira",
+     "bId": "ufc-marquel-mederos",
+     "aName": "Diego Ferreira",
+     "bName": "MarQuel Mederos",
+     "winA": 0.2331
+    },
+    {
+     "aId": "ufc-magomed-zaynukov",
+     "bId": "ufc-piero-guaylupo",
+     "aName": "Magomed Zaynukov",
+     "bName": "Piero Guaylupo",
+     "winA": 0.5418
+    },
+    {
+     "aId": "ufc-steven-asplund",
+     "bId": "ufc-gokhan-saricam",
+     "aName": "Steven Asplund",
+     "bName": "Gokhan Saricam",
+     "winA": 0.6298
+    },
+    {
+     "aId": "ufc-kiruhato-uruhina",
+     "bId": "ufc-robert-valentin-frey",
+     "aName": "Gilbert Urbina",
+     "bName": "Robert Valentin",
+     "winA": 0.5564
+    },
+    {
+     "aId": "ufc-ryan-spann",
+     "bId": "ufc-louie-sutherland",
+     "aName": "Ryan Spann",
+     "bName": "Louie Sutherland",
+     "winA": 0.4117
+    },
+    {
+     "aId": "ufc-alden-coria",
+     "bId": "ufc-michael-aljarouj",
+     "aName": "Alden Coria",
+     "bName": "Michael Aljarouj",
+     "winA": 0.5458
+    },
+    {
+     "aId": "ufc-kennedy-nzechukwu",
+     "bId": "ufc-elisha-ellison",
+     "aName": "Kennedy Nzechukwu",
+     "bName": "Elisha Ellison",
+     "winA": 0.4645
+    },
+    {
+     "aId": "ufc-samu-hiyusu",
+     "bId": "ufc-karolina-kowalkiewicz",
+     "aName": "Sam Hughes",
+     "bName": "Karolina Kowalkiewicz",
+     "winA": 0.7737
+    },
+    {
+     "aId": "ufc-john-garza",
+     "bId": "ufc-toshiomi-kazama",
+     "aName": "John Garza",
+     "bName": "Toshiomi Kazama",
+     "winA": 0.7379
+    }
+   ]
+  },
+  "ufc-fight-night-january-23-2027": {
+   "slug": "ufc-fight-night-january-23-2027",
+   "name": "UFC Fight Night: Bonfim vs Brady",
+   "date": "2027-01-23",
+   "publishedAt": "2026-12-19T00:03:19.911Z",
+   "bouts": [
+    {
+     "aId": "ufc-sean-brady",
+     "bId": "ufc-gabriel-bonfim",
+     "aName": "Sean Brady",
+     "bName": "Gabriel Bonfim",
+     "winA": 0.4378
+    },
+    {
+     "aId": "ufc-pat-sabatini",
+     "bId": "ufc-vinicius-oliveira",
+     "aName": "Pat Sabatini",
+     "bName": "Vinicius Oliveira",
+     "winA": 0.7615
+    },
+    {
+     "aId": "ufc-neil-magny",
+     "bId": "ufc-daniil-donchenko",
+     "aName": "Neil Magny",
+     "bName": "Daniil Donchenko",
+     "winA": 0.1648
+    },
+    {
+     "aId": "ufc-azamat-bekoev",
+     "bId": "ufc-eric-mcconico",
+     "aName": "Azamat Bekoev",
+     "bName": "Eric McConico",
+     "winA": 0.5597
+    },
+    {
+     "aId": "ufc-yadier-del-valle",
+     "bId": "ufc-ezra-elliot",
+     "aName": "Yadier del Valle",
+     "bName": "Ezra Elliot",
+     "winA": 0.3242
+    },
+    {
+     "aId": "ufc-damian-piwowarczyk",
+     "bId": "ufc-felipe-franco",
+     "aName": "Damian Piwowarczyk",
+     "bName": "Felipe Franco",
+     "winA": 0.3986
+    },
+    {
+     "aId": "ufc-trent-miller",
+     "bId": "ufc-nick-klein",
+     "aName": "Trent Miller",
+     "bName": "Nick Klein",
+     "winA": 0.5511
+    },
+    {
+     "aId": "ufc-ramon-taveras",
+     "bId": "ufc-roman-puga",
+     "aName": "Ramon Taveras",
+     "bName": "Roman Puga",
+     "winA": 0.244
+    },
+    {
+     "aId": "ufc-jamall-emmers",
+     "bId": "ufc-ramiro-jimenez",
+     "aName": "Jamall Emmers",
+     "bName": "Ramiro Jimenez",
+     "winA": 0.2915
+    },
+    {
+     "aId": "ufc-anna-melisano",
+     "bId": "ufc-marina-spasic",
+     "aName": "Anna Melisano",
+     "bName": "Marina Spasić",
+     "winA": 0.5299
+    },
+    {
+     "aId": "ufc-ty-miller",
+     "bId": "ufc-christopher-alvidrez",
+     "aName": "Ty Miller",
+     "bName": "Christopher Alvidrez",
+     "winA": 0.5831
+    },
+    {
+     "aId": "ufc-smilla-sundell",
+     "bId": "ufc-melissa-mullins",
+     "aName": "Smilla Sundell",
+     "bName": "Melissa Mullins",
+     "winA": 0.6721
+    }
+   ]
+  },
+  "ufc-336": {
+   "slug": "ufc-336",
+   "name": "UFC 336: Van vs Kape",
+   "date": "2027-01-30",
+   "publishedAt": "2026-12-19T00:03:19.911Z",
+   "bouts": [
+    {
+     "aId": "ufc-joshua-van",
+     "bId": "ufc-manel-kape",
+     "aName": "Joshua Van",
+     "bName": "Manel Kape",
+     "winA": 0.7704
+    },
+    {
+     "aId": "ufc-carlos-prates",
+     "bId": "ufc-michael-morales",
+     "aName": "Carlos Prates",
+     "bName": "Michael Morales",
+     "winA": 0.355
+    },
+    {
+     "aId": "ufc-gable-steveson",
+     "bId": "ufc-terrance-chatman",
+     "aName": "Gable Steveson",
+     "bName": "Terrance Chatman",
+     "winA": 0.562
+    },
+    {
+     "aId": "ufc-lance-gibson-jr",
+     "bId": "ufc-michael-johnson",
+     "aName": "Lance Gibson Jr.",
+     "bName": "Michael Johnson",
+     "winA": 0.7686
+    },
+    {
+     "aId": "ufc-marc-andre-barriault",
+     "bId": "ufc-tresean-gore",
+     "aName": "Marc-Andre Barriault",
+     "bName": "Tresean Gore",
+     "winA": 0.3434
+    },
+    {
+     "aId": "ufc-serhiy-sidey",
+     "bId": "ufc-louis-lee-scott",
+     "aName": "Serhiy Sidey",
+     "bName": "Louis Lee Scott",
+     "winA": 0.2136
+    },
+    {
+     "aId": "ufc-tanner-boser",
+     "bId": "ufc-jose-montanha-da-silva",
+     "aName": "Tanner Boser",
+     "bName": "José Montanha",
+     "winA": 0.3881
+    },
+    {
+     "aId": "ufc-cam-nelson",
+     "bId": "ufc-sean-clancy-jr",
+     "aName": "Cam Nelson",
+     "bName": "Sean Clancy Jr.",
+     "winA": 0.4752
+    },
+    {
+     "aId": "ufc-julien-leblanc",
+     "bId": "ufc-vlasto-cepo",
+     "aName": "Julien Leblanc",
+     "bName": "Vlasto Čepo",
+     "winA": 0.4647
+    }
+   ]
+  }
+ }
+}

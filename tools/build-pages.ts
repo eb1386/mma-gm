@@ -347,6 +347,11 @@ function boutRow(b: CardBout): string {
 }
 
 const record = cardsFile?.trackRecord ?? null;
+const marketText = record?.market
+  ? record.market.verdict === 'level'
+    ? ` On the ${record.market.fights} of those fights with closing betting odds on record, the favourite in the odds won ${pct(record.market.oddsAccuracy)}% and this model's pick won ${pct(record.market.modelAccuracy)}%; over this many fights that gap is within chance, so the two are level.`
+    : ` On the ${record.market.fights} of those fights with closing betting odds on record, the favourite in the odds won ${pct(record.market.oddsAccuracy)}% and this model's pick won ${pct(record.market.modelAccuracy)}%.`
+  : '';
 const trackText = record
   ? `Checked against ${record.fights} real fights, each called with ratings made before it was fought, the pick won ${pct(record.accuracy)}% of the time.`
   : '';
@@ -381,7 +386,7 @@ ${card.bouts.map(boutRow).join('\n')}
 <p><strong>Think it has this wrong?</strong> Take over either fighter's career in ${GAME_NAME}, a free MMA career simulator, and fight it yourself: plan the camp, make the weight and pick the game plan.</p>
 ${mainIds.map((f) => `<a class="play" href="/new?fighter=${encodeURIComponent(f.id)}&amp;utm_source=card-page">Play as ${esc(f.firstName || f.name)}</a>`).join('\n')}
 </div>
-<section class="panel"><h2>How these are made</h2><div class="body"><p style="margin:0">Who wins comes from the gap between the two fighters' ratings in ${GAME_NAME}, their ages and how long each has been out, turned into a chance by a curve fitted to real results. How it ends comes from fighting each bout ${cardsFile!.fightsPerBout.toLocaleString('en-US')} times in the game's fight engine. ${esc(trackText)} Nobody calls this sport much better than two fights in three. Ratings are the game's own model of each fighter as of ${esc(asOfText)}; bouts are as announced then and can change. This is a game's opinion, not a betting line and not advice.</p></div></section>`;
+<section class="panel"><h2>How these are made</h2><div class="body"><p style="margin:0">Who wins comes from the gap between the two fighters' ratings in ${GAME_NAME}, their ages and how long each has been out, turned into a chance by a curve fitted to real results. How it ends comes from the two fighters' real records: how each one's wins and the other's losses have ended, set against what is usual in the weight class. ${esc(trackText)}${esc(marketText)} Nobody calls this sport much better than two fights in three. Ratings are the game's own model of each fighter as of ${esc(asOfText)}; bouts are as announced then and can change. This is a game's opinion, not a betting line and not advice.</p></div></section>`;
   write(`cards/${card.slug}.html`, page({ path: cardUrl(card), title, description, body, jsonLd: breadcrumb([[GAME_NAME, '/'], ['Cards', '/cards'], [card.name, cardUrl(card)]]) }));
   urls.push(cardUrl(card));
 }

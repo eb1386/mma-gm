@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { ELO_START, finishedLastTime, layoffDays, methodOf, recentForm, walkHistory, type RealFight } from './history';
+import { classDecisionRate, classKnockoutRate, methodGiven, predictBout, tallyOf, type MethodTally } from './method';
 import { CALIBRATION, combine, factorGaps, winProbability, type Calibration, type CornerFacts } from './model';
 
 const corner = (over: Partial<CornerFacts> = {}): CornerFacts => ({ ovr: 75, age: 29, heightIn: 70, reachIn: 72, elo: ELO_START, form: 0, layoffDays: 150, finishedLast: false, ...over });
@@ -99,5 +100,87 @@ describe('standing from real results', () => {
     expect(methodOf('Decision - Split')).toBe('dec');
     expect(methodOf('DQ')).toBe('other');
     expect(methodOf('')).toBeNull();
+  });
+});
+
+describe('how a fight ends, from the records', () => {
+  const none: MethodTally = { wins: { ko: 0, sub: 0, dec: 0 }, losses: { ko: 0, sub: 0, dec: 0 } };
+  const tally = (wins: Partial<MethodTally['wins']>, losses: Partial<MethodTally['losses']> = {}): MethodTally => ({
+    wins: { ...none.wins, ...wins },
+    losses: { ...none.losses, ...losses },
+  });
+  const c = CALIBRATION.method;
+
+  it('counts a record by how the wins and the losses ended, leaving out draws and odd results', () => {
+    const t = tallyOf({
+      elo: ELO_START,
+      results: [
+        { date: '2025-01-01', won: true, method: 'ko', opponent: 'x' },
+        { date: '2025-05-01', won: true, method: 'dec', opponent: 'y' },
+        { date: '2025-09-01', won: false, method: 'sub', opponent: 'z' },
+        { date: '2026-01-01', won: null, method: 'dec', opponent: 'w' },
+        { date: '2026-05-01', won: true, method: 'other', opponent: 'v' },
+      ],
+    });
+    expect(t).toEqual({ wins: { ko: 1, sub: 0, dec: 1 }, losses: { ko: 0, sub: 1, dec: 0 } });
+    expect(tallyOf(null)).toEqual(none);
+  });
+
+  it('gives a fighter with no record the usual split for the weight class', () => {
+    const m = methodGiven(c, none, none, 'heavyweight', 3);
+    expect(m.ko + m.sub + m.dec).toBeCloseTo(1, 9);
+    const usual = classDecisionRate(c, 'heavyweight', 3);
+    // The curve's weight on the class rate is near one, so no record lands close to the usual rate.
+    expect(Math.abs(m.dec - usual)).toBeLessThan(0.06);
+  });
+
+  it('knows the weight classes apart: heavyweights finish, strawweights go to the judges', () => {
+    expect(classDecisionRate(c, 'womens-strawweight', 3)).toBeGreaterThan(classDecisionRate(c, 'heavyweight', 3) + 0.1);
+    expect(classKnockoutRate(c, 'heavyweight')).toBeGreaterThan(classKnockoutRate(c, 'womens-strawweight') + 0.1);
+    // A class it has never seen falls back to the rate across all of them.
+    expect(classDecisionRate(c, 'no-such-class', 3)).toBeCloseTo(c.decision.all, 9);
+  });
+
+  it('moves with the records: a finisher against the often finished ends early, two decision fighters go long', () => {
+    const finisher = tally({ ko: 9, dec: 1 });
+    const chinny = tally({ dec: 3 }, { ko: 6 });
+    const grinder = tally({ dec: 9, sub: 1 }, { dec: 4 });
+    const early = methodGiven(c, finisher, chinny, 'lightweight', 3);
+    const long = methodGiven(c, grinder, grinder, 'lightweight', 3);
+    const plain = methodGiven(c, none, none, 'lightweight', 3);
+    expect(early.dec).toBeLessThan(plain.dec - 0.1);
+    expect(long.dec).toBeGreaterThan(plain.dec + 0.1);
+    expect(early.ko).toBeGreaterThan(early.sub);
+    // A submission artist's finishes are submissions.
+    const grappler = tally({ sub: 8, dec: 2 });
+    const sub = methodGiven(c, grappler, tally({}, { sub: 4 }), 'lightweight', 3);
+    expect(sub.sub).toBeGreaterThan(sub.ko);
+  });
+
+  it('does not let two fights outweigh the weight class', () => {
+    const two = methodGiven(c, tally({ ko: 2 }), none, 'lightweight', 3);
+    const twenty = methodGiven(c, tally({ ko: 20 }), none, 'lightweight', 3);
+    const plain = methodGiven(c, none, none, 'lightweight', 3);
+    expect(two.dec).toBeLessThan(plain.dec);
+    expect(twenty.dec).toBeLessThan(two.dec);
+    expect(two.dec).toBeGreaterThan(0.15);
+  });
+
+  it('puts the two halves together so each fighter\'s three ways add up to their chance', () => {
+    const p = predictBout(c, 0.64, tally({ ko: 5, dec: 2 }), tally({ dec: 6 }, { ko: 2 }), 'welterweight', 5);
+    expect(p.a.win).toBeCloseTo(0.64, 9);
+    expect(p.a.ko + p.a.sub + p.a.dec).toBeCloseTo(0.64, 9);
+    expect(p.b.ko + p.b.sub + p.b.dec).toBeCloseTo(0.36, 9);
+    expect(p.distance).toBeCloseTo(p.a.dec + p.b.dec, 9);
+  });
+
+  it('ships weights that were fitted on real fights, and a score against the betting line', () => {
+    expect(c.fights).toBeGreaterThan(3000);
+    // The class rate carries about its own weight, and a fighter's own record adds to it.
+    expect(c.decisionWeights[1]).toBeGreaterThan(0.8);
+    expect(c.decisionWeights[2]).toBeGreaterThan(0);
+    expect(c.decisionWeights[3]).toBeGreaterThan(0);
+    expect(CALIBRATION.market?.fights ?? 0).toBeGreaterThanOrEqual(100);
+    expect(['ahead', 'level', 'behind']).toContain(CALIBRATION.market?.verdict);
   });
 });

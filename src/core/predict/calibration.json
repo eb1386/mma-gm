@@ -7,8 +7,222 @@
   "fights": 125,
   "accuracy": 0.712,
   "logLoss": 0.6103,
-  "engine": null,
+  "engine": {
+    "accuracy": 0.632,
+    "logLoss": 0.6683,
+    "fights": 125
+  },
+  "market": {
+    "fights": 123,
+    "odds": {
+      "accuracy": 0.683,
+      "logLoss": 0.6284
+    },
+    "model": {
+      "accuracy": 0.707,
+      "logLoss": 0.6137
+    },
+    "verdict": "level",
+    "methods": {
+      "fights": 122,
+      "odds": {
+        "logLoss": 1.4791,
+        "exact": 0.4098
+      },
+      "model": {
+        "logLoss": 1.5097,
+        "exact": 0.418
+      },
+      "distance": {
+        "odds": 0.6217,
+        "model": 0.6577
+      }
+    }
+  },
+  "method": {
+    "fights": 3378,
+    "ownWeight": 2,
+    "classWeight": 30,
+    "decision": {
+      "all": 0.4882,
+      "byClass": {
+        "womens-flyweight|3": [
+          114,
+          185
+        ],
+        "middleweight|3": [
+          152,
+          368
+        ],
+        "welterweight|3": [
+          174,
+          366
+        ],
+        "bantamweight|3": [
+          191,
+          349
+        ],
+        "flyweight|3": [
+          104,
+          206
+        ],
+        "lightweight|3": [
+          179,
+          406
+        ],
+        "light-heavyweight|3": [
+          72,
+          213
+        ],
+        "womens-strawweight|3": [
+          129,
+          204
+        ],
+        "featherweight|3": [
+          191,
+          374
+        ],
+        "womens-strawweight|5": [
+          12,
+          17
+        ],
+        "welterweight|5": [
+          18,
+          34
+        ],
+        "heavyweight|3": [
+          89,
+          207
+        ],
+        "featherweight|5": [
+          18,
+          33
+        ],
+        "womens-flyweight|5": [
+          11,
+          15
+        ],
+        "light-heavyweight|5": [
+          10,
+          31
+        ],
+        "womens-bantamweight|3": [
+          67,
+          111
+        ],
+        "lightweight|5": [
+          8,
+          37
+        ],
+        "bantamweight|5": [
+          20,
+          34
+        ],
+        "other|3": [
+          28,
+          57
+        ],
+        "womens-featherweight|5": [
+          2,
+          3
+        ],
+        "heavyweight|5": [
+          6,
+          33
+        ],
+        "middleweight|5": [
+          24,
+          43
+        ],
+        "womens-bantamweight|5": [
+          7,
+          11
+        ],
+        "flyweight|5": [
+          11,
+          25
+        ],
+        "womens-featherweight|3": [
+          10,
+          13
+        ],
+        "other|5": [
+          2,
+          3
+        ]
+      }
+    },
+    "knockout": {
+      "all": 0.6553,
+      "byClass": {
+        "welterweight": [
+          144,
+          208
+        ],
+        "bantamweight": [
+          112,
+          172
+        ],
+        "flyweight": [
+          58,
+          116
+        ],
+        "lightweight": [
+          172,
+          256
+        ],
+        "light-heavyweight": [
+          126,
+          162
+        ],
+        "womens-strawweight": [
+          39,
+          80
+        ],
+        "featherweight": [
+          134,
+          198
+        ],
+        "heavyweight": [
+          117,
+          145
+        ],
+        "womens-flyweight": [
+          37,
+          75
+        ],
+        "middleweight": [
+          159,
+          235
+        ],
+        "other": [
+          15,
+          30
+        ],
+        "womens-bantamweight": [
+          19,
+          48
+        ],
+        "womens-featherweight": [
+          1,
+          4
+        ]
+      }
+    },
+    "decisionWeights": [
+      0.0183,
+      1.2052,
+      0.3458,
+      0.3147
+    ],
+    "knockoutWeights": [
+      -0.2177,
+      1.2778,
+      0.9389,
+      0.271
+    ]
+  },
   "from": "2026-08-01",
   "to": "2026-12-12",
-  "builtAt": "2026-12-18T23:12:32.106Z"
+  "builtAt": "2026-12-19T00:01:59.809Z"
 }

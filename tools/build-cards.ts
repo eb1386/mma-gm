@@ -2,19 +2,21 @@
  * Builds the predicted upcoming cards.
  *
  * Reads the real fight cards the roster crawl already cached and keeps the announced ones that have
- * not happened yet. Who wins each bout comes from the prediction model (src/core/predict/model.ts),
- * which is fitted to and scored on real results. How it ends comes from fighting the bout a
- * thousand times in the game's own engine, whose split between knockout, submission and decision
- * holds up against real fights where its win odds do not.
+ * not happened yet. Who wins each bout comes from the prediction model (src/core/predict/model.ts).
+ * How it ends comes from the two fighters' real records (src/core/predict/method.ts). Both are
+ * fitted to and scored on real results by tools/backtest-predictor.ts; neither uses the fight engine.
+ *
+ * It also keeps what was published for each card before it was fought, and marks those picks
+ * against the results once they are in.
  *
  * Input:  data/raw-ingest/roster-discovery.json, the cached event pages under data/raw/ufc-com,
- *         and the latest snapshot in public/data.
- * Output: public/data/cards.json
+ *         data/raw-ingest/fights.json, and the latest snapshot in public/data.
+ * Output: public/data/cards.json and data/raw-ingest/published-predictions.json
  *
- * Run with:  npx vite-node tools/build-cards.ts [--fights=1000] [--cards=3]
+ * Run with:  npx vite-node tools/build-cards.ts [--cards=3]
  *
  * Nothing is fetched here. Run tools/ingest/roster.mjs first to pick up newly announced cards.
- * A bout is only simulated when both fighters are in the snapshot; one that is not is listed as
+ * A bout is only predicted when both fighters are in the snapshot; one that is not is listed as
  * announced with no numbers, never filled in with a guess.
  */
 import { createHash } from 'node:crypto';
@@ -23,10 +25,10 @@ import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { divisionFromLabel } from '../src/core/config/divisions';
 import type { SnapshotFile } from '../src/core/data/snapshot';
-import type { CardBout, CardsFile, SimulatedCard } from '../src/core/data/cards';
+import { settleCard, type CardBout, type CardsFile, type PublishedCard, type SettledCard, type SimulatedCard } from '../src/core/data/cards';
 import { ELO_START, finishedLastTime, layoffDays, recentForm, walkHistory, type RealFight } from '../src/core/predict/history';
-import { CALIBRATION, combine, winProbability, type CornerFacts } from '../src/core/predict/model';
-import { simulateMatchup } from '../src/core/sim/matchup';
+import { predictBout, tallyOf } from '../src/core/predict/method';
+import { CALIBRATION, winProbability, type CornerFacts } from '../src/core/predict/model';
 import { ovrRaw, type Fighter } from '../src/core/types/fighter';
 
 const ROOT = fileURLToPath(new URL('..', import.meta.url));
@@ -36,7 +38,6 @@ const arg = (name: string, fallback: number) => {
   const a = process.argv.find((x) => x.startsWith(`--${name}=`));
   return a ? Number(a.split('=')[1]) : fallback;
 };
-const FIGHTS = arg('fights', 1000);
 const MAX_CARDS = arg('cards', 3);
 
 const index = JSON.parse(readFileSync(join(DATA, 'snapshots.json'), 'utf8')) as { snapshots: { file: string; isLatest?: boolean }[] };
@@ -49,9 +50,8 @@ const discovery = JSON.parse(readFileSync(join(ROOT, 'data', 'raw-ingest', 'rost
 
 // Where every fighter stands on results, layoff and form, from the real fights on record.
 const historyPath = join(ROOT, 'data', 'raw-ingest', 'fights.json');
-const standings = existsSync(historyPath)
-  ? walkHistory((JSON.parse(readFileSync(historyPath, 'utf8')) as { fights: RealFight[] }).fights, () => undefined)
-  : new Map();
+const realFights = existsSync(historyPath) ? (JSON.parse(readFileSync(historyPath, 'utf8')) as { fights: RealFight[] }).fights : [];
+const standings = walkHistory(realFights, () => undefined);
 function factsFor(f: Fighter, date: string): CornerFacts {
   const s = standings.get(f.id.replace(/^ufc-/, '')) ?? { elo: ELO_START, results: [] };
   return {
@@ -66,6 +66,8 @@ function factsFor(f: Fighter, date: string): CornerFacts {
   };
 }
 
+const tallyFor = (f: Fighter) => tallyOf(standings.get(f.id.replace(/^ufc-/, '')));
+
 const decode = (s: string) =>
   s
     .replace(/<[^>]+>/g, ' ')
@@ -79,10 +81,6 @@ function cached(slug: string): string | null {
   const h = createHash('sha1').update(`https://www.ufc.com/event/${slug}`).digest('hex');
   const path = join(CACHE, h.slice(0, 2), `${h}.html`);
   return existsSync(path) ? readFileSync(path, 'utf8') : null;
-}
-
-function seedFor(text: string): number {
-  return createHash('sha1').update(text).digest().readUInt32BE(0);
 }
 
 const today = new Date().toISOString().slice(0, 10);
@@ -135,8 +133,8 @@ for (const [slug] of upcoming) {
     const divisionId = divisionFromLabel(label.replace(/\s*(Title\s+)?Bout\s*$/i, '')) ?? a?.divisionId ?? b?.divisionId ?? null;
     let prediction = null;
     if (a && b && divisionId) {
-      const sim = simulateMatchup(a, b, { divisionId, scheduledRounds: rounds, isTitleFight, date, seed: seedFor(`${slug}:${a.id}:${b.id}`), fights: FIGHTS });
-      prediction = combine(winProbability(factsFor(a, date), factsFor(b, date)), sim.a, sim.b);
+      // Who wins from the win model; how from the two fighters' records. Neither uses the fight engine.
+      prediction = predictBout(CALIBRATION.method, winProbability(factsFor(a, date), factsFor(b, date)), tallyFor(a), tallyFor(b), divisionId, rounds);
     }
     bouts.push({ label, divisionId, rounds, isTitleFight, aId: a?.id ?? null, bId: b?.id ?? null, aName: a?.name ?? red.name, bName: b?.name ?? blue.name, prediction });
   });
@@ -146,7 +144,38 @@ for (const [slug] of upcoming) {
   console.log(`${date} ${title}: ${bouts.length} bouts, ${bouts.filter((b) => b.prediction).length} predicted`);
 }
 
-const trackRecord = CALIBRATION.fights > 0 ? { fights: CALIBRATION.fights, accuracy: CALIBRATION.accuracy, from: CALIBRATION.from, to: CALIBRATION.to } : null;
-const out: CardsFile = { generatedAt: new Date().toISOString(), snapshotDate: snapshot.meta.snapshotDate, fightsPerBout: FIGHTS, trackRecord, cards };
+// ---------------------------------------------------------------- the running record
+// What was published for each card before it was fought is kept, so that once the results are in
+// the picks can be marked in public. A card's entry is rewritten on every run until its date, then
+// never again: the record is of what was said beforehand, not of a model refitted afterwards.
+const PUBLISHED = join(ROOT, 'data', 'raw-ingest', 'published-predictions.json');
+const published: { cards: Record<string, PublishedCard> } = existsSync(PUBLISHED) ? JSON.parse(readFileSync(PUBLISHED, 'utf8')) : { cards: {} };
+for (const card of cards) {
+  if (card.date < today) continue;
+  published.cards[card.slug] = {
+    slug: card.slug,
+    name: card.name,
+    date: card.date,
+    publishedAt: new Date().toISOString(),
+    bouts: card.bouts.filter((b) => b.prediction && b.aId && b.bId).map((b) => ({ aId: b.aId!, bId: b.bId!, aName: b.aName, bName: b.bName, winA: Math.round(b.prediction!.a.win * 10000) / 10000 })),
+  };
+}
+writeFileSync(PUBLISHED, JSON.stringify(published, null, 1));
+const settled = Object.values(published.cards)
+  .filter((c) => c.date < today)
+  .map((c) => settleCard(c, realFights))
+  .filter((c): c is SettledCard => c !== null)
+  .sort((x, y) => (x.date < y.date ? 1 : -1));
+if (settled.length) {
+  const right = settled.reduce((t, c) => t + c.right, 0);
+  const total = settled.reduce((t, c) => t + c.total, 0);
+  console.log(`published cards since fought: ${settled.length}, picks right ${right} of ${total}`);
+}
+
+const market = CALIBRATION.market
+  ? { fights: CALIBRATION.market.fights, oddsAccuracy: CALIBRATION.market.odds.accuracy, modelAccuracy: CALIBRATION.market.model.accuracy, verdict: CALIBRATION.market.verdict }
+  : null;
+const trackRecord = CALIBRATION.fights > 0 ? { fights: CALIBRATION.fights, accuracy: CALIBRATION.accuracy, from: CALIBRATION.from, to: CALIBRATION.to, market } : null;
+const out: CardsFile = { generatedAt: new Date().toISOString(), snapshotDate: snapshot.meta.snapshotDate, trackRecord, cards, settled };
 writeFileSync(join(DATA, 'cards.json'), JSON.stringify(out));
 console.log(`cards: ${cards.length} written to public/data/cards.json`);
